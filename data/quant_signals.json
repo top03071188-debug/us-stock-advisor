@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T13:54:26.129590Z",
-  "data_cutoff_at": "2026-11-28T12:50:00Z",
-  "signal_published_at": "2026-11-28T13:54:22Z",
+  "generated_at": "2026-11-28T22:37:24.356867Z",
+  "data_cutoff_at": "2026-11-28T22:00:00Z",
+  "signal_published_at": "2026-11-28T22:37:20Z",
   "order_cutoff_at": "2026-11-30T14:25:00Z",
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "params_version": "params_v001",
-  "snapshot_id": "sha256:cd73755235ae9fe5c82a4fd2d77d49d490b3025ae515305183b954336f79a1a4",
-  "code_commit": "a127fd4",
+  "snapshot_id": "sha256:f2ad6f4e3b8a87c1dd58f66ba45763c9af794489252124506d4ef0034d30c3c5",
+  "code_commit": "a920da6",
   "status": "normal",
-  "mode": "premarket",
+  "mode": "postclose",
   "source": "live",
   "regime": {
     "regime": "neutral",
@@ -34,7 +34,7 @@
     "regime": "neutral",
     "n": 0,
     "min_n": 30,
-    "matured_as_of": "2026-11-28",
+    "matured_as_of": "2026-11-29",
     "horizon": "3m",
     "source": "ledger_records",
     "reason": null,
@@ -53,20 +53,20 @@
       }
     },
     "counts": {
-      "records": 90,
+      "records": 93,
       "matured": 0,
       "duplicate": 0,
       "no_regime": 28,
-      "not_matured": 62,
+      "not_matured": 65,
       "no_price": 0
     }
   },
   "ingest": {
     "policy": "cutoff_vintage_point_query",
     "mode": "live",
-    "data_cutoff_at": "2026-11-28T12:50:00Z",
-    "inputs_ingested_at": "2026-11-28T13:53:44.525520Z",
-    "lag_seconds": 3824.5,
+    "data_cutoff_at": "2026-11-28T22:00:00Z",
+    "inputs_ingested_at": "2026-11-28T22:36:35.897822Z",
+    "lag_seconds": 2195.9,
     "after_cutoff": true,
     "available_at_source": "vintage_point_query",
     "vintage": "2026-11-27",
@@ -77,15 +77,15 @@
   "signals": [
     {
       "schema_version": 1,
-      "signal_id": "2026-11-28-NVDA-WATCH-002",
+      "signal_id": "2026-11-29-NVDA-WATCH-001",
       "ticker": "NVDA",
       "type": "WATCH",
       "grade": "B",
       "entry_score": 56.63,
-      "as_of": "2026-11-28",
-      "data_cutoff_at": "2026-11-28T12:50:00Z",
-      "signal_published_at": "2026-11-28T13:54:22Z",
-      "signal_published_planned_at": "2026-11-28T12:52:11Z",
+      "as_of": "2026-11-29",
+      "data_cutoff_at": "2026-11-28T22:00:00Z",
+      "signal_published_at": "2026-11-28T22:37:20Z",
+      "signal_published_planned_at": "2026-11-28T22:02:11Z",
       "order_cutoff_at": "2026-11-30T14:25:00Z",
       "target_session": "2026-11-30",
       "generated_price": 150.49000549316406,
@@ -186,11 +186,11 @@
       "track": "quant_only",
       "veto": [],
       "params_version": "params_v001",
-      "snapshot_id": "sha256:cd73755235ae9fe5c82a4fd2d77d49d490b3025ae515305183b954336f79a1a4",
-      "code_commit": "a127fd4",
-      "revision": 2,
-      "supersedes": "2026-11-28-NVDA-WATCH-001",
-      "inputs_hash": "sha256:f57e3b02028ce00d00e4187c15210b7e60a77a1e6986aa30d12db6c3d25e9fce",
+      "snapshot_id": "sha256:f2ad6f4e3b8a87c1dd58f66ba45763c9af794489252124506d4ef0034d30c3c5",
+      "code_commit": "a920da6",
+      "revision": 1,
+      "supersedes": null,
+      "inputs_hash": "sha256:d2db0012bf82233a3d7d9dcf50dee86c726c302204ca94d66a2b662a5ca1be84",
       "trade_grade": "WATCH",
       "components": {
         "quality": 77.54,
@@ -215,7 +215,7 @@
         "regime_sample_n": 0,
         "regime_sample_min_n": 30,
         "regime_sample_horizon": "3m",
-        "matured_as_of": "2026-11-28",
+        "matured_as_of": "2026-11-29",
         "regime_sample_source": "ledger_records"
       },
       "regime": "neutral",
@@ -272,6 +272,24 @@
       "news_state": "not_read",
       "news": [
         {
+          "headline": "Nvidia's $950 billion comeback hides a 2028 retirement test",
+          "source": "Yahoo",
+          "published_at": "2026-11-28T18:33:00Z",
+          "url": "https://finnhub.io/api/news?id=9ba9ac11d16d4d36eed07e83eaa44742078420ae699abdfef7ddfb219cdca777",
+          "impact": null,
+          "durability": null,
+          "quote_verified": null
+        },
+        {
+          "headline": "Jensen Huang's Return as CEO Doesn't Fix All of Nvidia's Problems, but It Gives It a Fighting Chance",
+          "source": "Yahoo",
+          "published_at": "2026-11-28T18:31:02Z",
+          "url": "https://finnhub.io/api/news?id=f41e9b439196cc6387eb65793868d560a49f1ed33638738c524f5920c7a84d71",
+          "impact": null,
+          "durability": null,
+          "quote_verified": null
+        },
+        {
           "headline": "Jensen Huang Is Back. Nvidia’s (NVDA) Bull Case Remains",
           "source": "Yahoo",
           "published_at": "2026-11-27T21:06:00Z",
@@ -281,19 +299,10 @@
           "quote_verified": null
         },
         {
-          "headline": "Jensen Huang’s Return Doesn’t Make Nvidia Stock (NVDA) a Buy",
+          "headline": "Jensen Huang Won Over His Wife of 41 Years When He Was Only 17 With 'Do You Want to See My Homework?' and a CEO Promise",
           "source": "Yahoo",
-          "published_at": "2026-11-26T21:22:00Z",
-          "url": "https://finnhub.io/api/news?id=b0ac8bb3dace73cd41b4bef182a77951706cdc8225f5b141c4ff618953132724",
-          "impact": null,
-          "durability": null,
-          "quote_verified": null
-        },
-        {
-          "headline": "Nvidia (NVDA) Stock Fair Value Falls After Analysts Reassess Leadership And Regulatory Risks",
-          "source": "Yahoo",
-          "published_at": "2026-11-27T04:23:01Z",
-          "url": "https://finnhub.io/api/news?id=a379bd04041b159f4371c933a2ede013632185a2d03e0a51c59c24b6a3543d67",
+          "published_at": "2026-11-28T19:34:43Z",
+          "url": "https://finnhub.io/api/news?id=2ab0f1a62bf8f54efc97a2ba16c9ce63d53c99271f83c732c6241fa567a98d0b",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -303,15 +312,6 @@
           "source": "Yahoo",
           "published_at": "2026-11-27T18:39:02Z",
           "url": "https://finnhub.io/api/news?id=66986135b4c9b220e8424e7e29a498a77e30ab6eba64cf17c5162d5d5eeee730",
-          "impact": null,
-          "durability": null,
-          "quote_verified": null
-        },
-        {
-          "headline": "Jensen Huang Said Nvidia’s Blackwell Chips Were Too Big to Smuggle. Bloomberg Just Found Them in China.",
-          "source": "Yahoo",
-          "published_at": "2026-11-27T15:50:22Z",
-          "url": "https://finnhub.io/api/news?id=4669238e816f612b1aacf906fd70e91e75887c9b69683e5d2214ee957eeb6dca",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -390,15 +390,15 @@
     },
     {
       "schema_version": 1,
-      "signal_id": "2026-11-28-ADBE-WATCH-002",
+      "signal_id": "2026-11-29-ADBE-WATCH-001",
       "ticker": "ADBE",
       "type": "WATCH",
       "grade": "B",
       "entry_score": 55.81,
-      "as_of": "2026-11-28",
-      "data_cutoff_at": "2026-11-28T12:50:00Z",
-      "signal_published_at": "2026-11-28T13:54:22Z",
-      "signal_published_planned_at": "2026-11-28T12:52:11Z",
+      "as_of": "2026-11-29",
+      "data_cutoff_at": "2026-11-28T22:00:00Z",
+      "signal_published_at": "2026-11-28T22:37:20Z",
+      "signal_published_planned_at": "2026-11-28T22:02:11Z",
       "order_cutoff_at": "2026-11-30T14:25:00Z",
       "target_session": "2026-11-30",
       "generated_price": 234.7899932861328,
@@ -499,11 +499,11 @@
       "track": "quant_only",
       "veto": [],
       "params_version": "params_v001",
-      "snapshot_id": "sha256:cd73755235ae9fe5c82a4fd2d77d49d490b3025ae515305183b954336f79a1a4",
-      "code_commit": "a127fd4",
-      "revision": 2,
-      "supersedes": "2026-11-28-ADBE-WATCH-001",
-      "inputs_hash": "sha256:f57e3b02028ce00d00e4187c15210b7e60a77a1e6986aa30d12db6c3d25e9fce",
+      "snapshot_id": "sha256:f2ad6f4e3b8a87c1dd58f66ba45763c9af794489252124506d4ef0034d30c3c5",
+      "code_commit": "a920da6",
+      "revision": 1,
+      "supersedes": null,
+      "inputs_hash": "sha256:d2db0012bf82233a3d7d9dcf50dee86c726c302204ca94d66a2b662a5ca1be84",
       "trade_grade": "WATCH",
       "components": {
         "quality": 85.0,
@@ -528,7 +528,7 @@
         "regime_sample_n": 0,
         "regime_sample_min_n": 30,
         "regime_sample_horizon": "3m",
-        "matured_as_of": "2026-11-28",
+        "matured_as_of": "2026-11-29",
         "regime_sample_source": "ledger_records"
       },
       "regime": "neutral",
@@ -603,10 +603,10 @@
           "quote_verified": null
         },
         {
-          "headline": "Adobe (ADBE) Stock Looks Like A Bargain On Earnings",
+          "headline": "FIG Stock Could Surprise Wall Street as Figma Pushes Deeper Into AI and Code",
           "source": "Yahoo",
-          "published_at": "2026-11-27T17:13:31Z",
-          "url": "https://finnhub.io/api/news?id=ec53211396606150573ee7ba1d48e46a1728be45162c7e41fba5560b6f54d44d",
+          "published_at": "2026-11-28T16:03:23Z",
+          "url": "https://finnhub.io/api/news?id=682507ba3dbd0fc074b9ca827ac8fe44f3d2a50bf141ebf207030c65b318f206",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -697,15 +697,15 @@
     },
     {
       "schema_version": 1,
-      "signal_id": "2026-11-28-GOOGL-WATCH-002",
+      "signal_id": "2026-11-29-GOOGL-WATCH-001",
       "ticker": "GOOGL",
       "type": "WATCH",
       "grade": "B",
       "entry_score": 59.78,
-      "as_of": "2026-11-28",
-      "data_cutoff_at": "2026-11-28T12:50:00Z",
-      "signal_published_at": "2026-11-28T13:54:22Z",
-      "signal_published_planned_at": "2026-11-28T12:52:11Z",
+      "as_of": "2026-11-29",
+      "data_cutoff_at": "2026-11-28T22:00:00Z",
+      "signal_published_at": "2026-11-28T22:37:20Z",
+      "signal_published_planned_at": "2026-11-28T22:02:11Z",
       "order_cutoff_at": "2026-11-30T14:25:00Z",
       "target_session": "2026-11-30",
       "generated_price": 274.9599914550781,
@@ -806,11 +806,11 @@
       "track": "quant_only",
       "veto": [],
       "params_version": "params_v001",
-      "snapshot_id": "sha256:cd73755235ae9fe5c82a4fd2d77d49d490b3025ae515305183b954336f79a1a4",
-      "code_commit": "a127fd4",
-      "revision": 2,
-      "supersedes": "2026-11-28-GOOGL-WATCH-001",
-      "inputs_hash": "sha256:f57e3b02028ce00d00e4187c15210b7e60a77a1e6986aa30d12db6c3d25e9fce",
+      "snapshot_id": "sha256:f2ad6f4e3b8a87c1dd58f66ba45763c9af794489252124506d4ef0034d30c3c5",
+      "code_commit": "a920da6",
+      "revision": 1,
+      "supersedes": null,
+      "inputs_hash": "sha256:d2db0012bf82233a3d7d9dcf50dee86c726c302204ca94d66a2b662a5ca1be84",
       "trade_grade": "WATCH",
       "components": {
         "quality": 90.55,
@@ -835,7 +835,7 @@
         "regime_sample_n": 0,
         "regime_sample_min_n": 30,
         "regime_sample_horizon": "3m",
-        "matured_as_of": "2026-11-28",
+        "matured_as_of": "2026-11-29",
         "regime_sample_source": "ledger_records"
       },
       "regime": "neutral",
@@ -901,15 +901,6 @@
           "quote_verified": null
         },
         {
-          "headline": "Alphabet (GOOGL) Dropped, So What Is Behind The Latest Attention?",
-          "source": "Yahoo",
-          "published_at": "2026-11-26T17:09:37Z",
-          "url": "https://finnhub.io/api/news?id=e46c2c2c83e3a44a957d7afac3ab9b4ec06eca24d50494df2d505411eca103d9",
-          "impact": null,
-          "durability": null,
-          "quote_verified": null
-        },
-        {
           "headline": "How much GOOGL stock does Alphabet CEO Sundar Pichai own?",
           "source": "Yahoo",
           "published_at": "2026-11-27T16:57:00Z",
@@ -932,6 +923,15 @@
           "source": "Yahoo",
           "published_at": "2026-11-27T12:21:32Z",
           "url": "https://finnhub.io/api/news?id=4937dcca6249bc8880889e80f8b1ac8d82d18ad736e99d687c626d6d67e4bc1e",
+          "impact": null,
+          "durability": null,
+          "quote_verified": null
+        },
+        {
+          "headline": "Alphabet Stock Is Near a 52-Week Low. Here's Why I'd Buy the Dip.",
+          "source": "Yahoo",
+          "published_at": "2026-11-28T16:55:02Z",
+          "url": "https://finnhub.io/api/news?id=42ea941eab5e0ba91c7b07b2d1d8230b60685b916c55ffb619ca57400648e005",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -1544,9 +1544,9 @@
     "macro_ingest": {
       "policy": "cutoff_vintage_point_query",
       "mode": "live",
-      "data_cutoff_at": "2026-11-28T12:50:00Z",
-      "inputs_ingested_at": "2026-11-28T13:53:44.525520Z",
-      "lag_seconds": 3824.5,
+      "data_cutoff_at": "2026-11-28T22:00:00Z",
+      "inputs_ingested_at": "2026-11-28T22:36:35.897822Z",
+      "lag_seconds": 2195.9,
       "after_cutoff": true,
       "available_at_source": "vintage_point_query",
       "vintage": "2026-11-27",
@@ -5734,24 +5734,23 @@
       "regime": "neutral",
       "n": 0,
       "min_n": 30,
-      "matured_as_of": "2026-11-28",
+      "matured_as_of": "2026-11-29",
       "horizon": "3m",
       "reason": null,
       "counts": {
-        "records": 90,
+        "records": 93,
         "matured": 0,
         "duplicate": 0,
         "no_regime": 28,
-        "not_matured": 62,
+        "not_matured": 65,
         "no_price": 0
       }
     },
     "snapshot": {
-      "id": "sha256:cd73755235ae9fe5c82a4fd2d77d49d490b3025ae515305183b954336f79a1a4",
+      "id": "sha256:f2ad6f4e3b8a87c1dd58f66ba45763c9af794489252124506d4ef0034d30c3c5",
       "state": "created",
-      "inputs_hash": "sha256:f57e3b02028ce00d00e4187c15210b7e60a77a1e6986aa30d12db6c3d25e9fce"
-    },
-    "supersession_cancellations": 0
+      "inputs_hash": "sha256:d2db0012bf82233a3d7d9dcf50dee86c726c302204ca94d66a2b662a5ca1be84"
+    }
   },
   "charts": {
     "AAPL": {
@@ -10356,12 +10355,12 @@
   },
   "next_trading_day": "2026-11-30",
   "watchlist_source": "data/watchlist/current.json",
-  "run_started_at": "2026-11-28T13:53:17Z",
-  "inputs_hash": "sha256:f57e3b02028ce00d00e4187c15210b7e60a77a1e6986aa30d12db6c3d25e9fce",
+  "run_started_at": "2026-11-28T22:36:07Z",
+  "inputs_hash": "sha256:d2db0012bf82233a3d7d9dcf50dee86c726c302204ca94d66a2b662a5ca1be84",
   "ledger_summary": {
     "schema_version": 1,
-    "as_of": "2026-11-28",
-    "n_signals": 37,
+    "as_of": "2026-11-29",
+    "n_signals": 40,
     "n_graded_3m": 0,
     "accuracy": {
       "label_ko": "신호 정확도",
@@ -10572,7 +10571,7 @@
       "verdict": "보류",
       "reason_ko": "지표 2개 계산 불가(net_after_cost, tail_loss) — 판정 보류(4.7.3)",
       "n_eff": 0,
-      "n_records": 93,
+      "n_records": 96,
       "n_eligible": 0,
       "metrics": [
         {
@@ -10581,7 +10580,7 @@
           "value": 0,
           "threshold": "≥ 15",
           "pass": false,
-          "note_ko": "체결·3개월 만기 0개(발행 신호 93건 중 유효 0건)"
+          "note_ko": "체결·3개월 만기 0개(발행 신호 96건 중 유효 0건)"
         },
         {
           "key": "net_after_cost",
@@ -10630,7 +10629,7 @@
       "6m": -0.032347775626681785
     },
     "holdout": {
-      "holdout_start": "2026-08-28",
+      "holdout_start": "2026-08-31",
       "holdout_end": "2026-11-27",
       "months": 3,
       "locked": true,
@@ -10640,7 +10639,7 @@
       "note_ko": "홀드아웃은 분기 1회만 열립니다 — 다음 개봉 2027-01-01"
     },
     "calibration_window": {
-      "holdout_start": "2026-08-28",
+      "holdout_start": "2026-08-31",
       "holdout_end": "2026-11-27",
       "months": 3,
       "note_ko": "Paper 채점은 홀드아웃을 보지 않는다 — 이 창은 보정 코퍼스 적격에만 쓴다."
@@ -12697,7 +12696,7 @@
     },
     "debate": {
       "status": "ok",
-      "generated_at": "2026-11-28T13:54:22Z",
+      "generated_at": "2026-11-28T22:37:20Z",
       "counts": {
         "reports": 29,
         "eligible": 29,
@@ -12745,36 +12744,36 @@
       "retry_pending": [],
       "events": [
         {
-          "event_key": "debate_recommended:2026-11-28-NVDA-WATCH-002",
+          "event_key": "debate_recommended:2026-11-29-NVDA-WATCH-001",
           "type": "debate_recommended",
           "severity": "info",
           "message_ko": "NVDA 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
           "ticker": "NVDA",
-          "signal_id": "2026-11-28-NVDA-WATCH-002"
+          "signal_id": "2026-11-29-NVDA-WATCH-001"
         },
         {
-          "event_key": "debate_recommended:2026-11-28-ADBE-WATCH-002",
+          "event_key": "debate_recommended:2026-11-29-ADBE-WATCH-001",
           "type": "debate_recommended",
           "severity": "info",
           "message_ko": "ADBE 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
           "ticker": "ADBE",
-          "signal_id": "2026-11-28-ADBE-WATCH-002"
+          "signal_id": "2026-11-29-ADBE-WATCH-001"
         },
         {
-          "event_key": "debate_recommended:2026-11-28-GOOGL-WATCH-002",
+          "event_key": "debate_recommended:2026-11-29-GOOGL-WATCH-001",
           "type": "debate_recommended",
           "severity": "info",
           "message_ko": "GOOGL 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
           "ticker": "GOOGL",
-          "signal_id": "2026-11-28-GOOGL-WATCH-002"
+          "signal_id": "2026-11-29-GOOGL-WATCH-001"
         }
       ]
     }
   },
   "target_session": "2026-11-30",
-  "signal_published_planned_at": "2026-11-28T12:52:11Z",
+  "signal_published_planned_at": "2026-11-28T22:02:11Z",
   "portfolio": {
-    "as_of": "2026-11-28",
+    "as_of": "2026-11-29",
     "cash_pct": 1.0,
     "invested_pct": 0.0,
     "avg_exposure": 0.0,
@@ -12783,7 +12782,7 @@
   },
   "debate": {
     "status": "ok",
-    "generated_at": "2026-11-28T13:54:22Z",
+    "generated_at": "2026-11-28T22:37:20Z",
     "counts": {
       "reports": 29,
       "eligible": 29,
@@ -12801,9 +12800,9 @@
     "positions_open": 0,
     "tranches_pending": 0,
     "data_status": "ok",
-    "last_attempt_at": "2026-11-28T13:54:31Z",
-    "last_success_at": "2026-11-28T13:54:31Z",
-    "data_cutoff_at": "2026-11-28T12:50:00Z",
+    "last_attempt_at": "2026-11-28T22:37:29Z",
+    "last_success_at": "2026-11-28T22:37:29Z",
+    "data_cutoff_at": "2026-11-28T22:00:00Z",
     "target_session": "2026-11-30",
     "outage_id": null
   },
@@ -12811,7 +12810,7 @@
     "verdict": "보류",
     "reason_ko": "지표 2개 계산 불가(net_after_cost, tail_loss) — 판정 보류(4.7.3)",
     "n_eff": 0,
-    "n_records": 93,
+    "n_records": 96,
     "n_eligible": 0,
     "metrics": [
       {
@@ -12820,7 +12819,7 @@
         "value": 0,
         "threshold": "≥ 15",
         "pass": false,
-        "note_ko": "체결·3개월 만기 0개(발행 신호 93건 중 유효 0건)"
+        "note_ko": "체결·3개월 만기 0개(발행 신호 96건 중 유효 0건)"
       },
       {
         "key": "net_after_cost",
@@ -12849,7 +12848,7 @@
     ]
   },
   "prices_as_of": "2026-11-27",
-  "publish_lag_seconds": 9.2,
+  "publish_lag_seconds": 10.0,
   "published_after_order_cutoff": false,
   "notifications": {
     "n_new": 3,
@@ -12859,28 +12858,28 @@
     "retry_pending": [],
     "events": [
       {
-        "event_key": "debate_recommended:2026-11-28-NVDA-WATCH-002",
+        "event_key": "debate_recommended:2026-11-29-NVDA-WATCH-001",
         "type": "debate_recommended",
         "severity": "info",
         "message_ko": "NVDA 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
         "ticker": "NVDA",
-        "signal_id": "2026-11-28-NVDA-WATCH-002"
+        "signal_id": "2026-11-29-NVDA-WATCH-001"
       },
       {
-        "event_key": "debate_recommended:2026-11-28-ADBE-WATCH-002",
+        "event_key": "debate_recommended:2026-11-29-ADBE-WATCH-001",
         "type": "debate_recommended",
         "severity": "info",
         "message_ko": "ADBE 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
         "ticker": "ADBE",
-        "signal_id": "2026-11-28-ADBE-WATCH-002"
+        "signal_id": "2026-11-29-ADBE-WATCH-001"
       },
       {
-        "event_key": "debate_recommended:2026-11-28-GOOGL-WATCH-002",
+        "event_key": "debate_recommended:2026-11-29-GOOGL-WATCH-001",
         "type": "debate_recommended",
         "severity": "info",
         "message_ko": "GOOGL 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
         "ticker": "GOOGL",
-        "signal_id": "2026-11-28-GOOGL-WATCH-002"
+        "signal_id": "2026-11-29-GOOGL-WATCH-001"
       }
     ]
   }
