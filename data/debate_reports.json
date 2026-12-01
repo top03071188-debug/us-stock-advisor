@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-29T01:03:59+00:00",
+  "generated_at": "2026-11-30T01:02:26+00:00",
   "codex": {
     "version": "cloud-agent",
     "model": "default"
   },
   "inputs": {
-    "quant_signals_commit": "a920da6",
-    "as_of": "2026-11-29",
-    "context_hash": "sha256:10359e2717afd3bc1fdc32fe51e3fa1ec62e9e1f73fd9b7d179daa0e6b26a78d",
+    "quant_signals_commit": "645d5cb",
+    "as_of": "2026-11-30",
+    "context_hash": "sha256:de5aa787882ae0c803df4b8e344869849d65e924fb34ec1229fdeb3c93ad993f",
     "prompt_hash": "sha256:eb3cb870df062ab365c3b95ff30736edb7413be0450dcddede589296c3fb7d64",
-    "quant_signals_sha256": "sha256:ef48f3417d7361ebb0ce5c079d73fcd1ab3d087fbfdf22c4b33309c8b0e6f4b3",
+    "quant_signals_sha256": "sha256:18ce3893c4a85cd0d08a5000262dda627e72efdc7cd9ef263bf3a7e060b5661a",
     "reports_provenance": {
       "2026-11-21-GOOGL-debate-01": {
         "ticker": "GOOGL",
@@ -847,13 +847,79 @@
         "codex_version": "cloud-agent",
         "context_origin": "재사용",
         "assembled_at": "2026-11-29T01:03:59.182199+00:00"
+      },
+      "2026-11-30-GOOGL-debate-01": {
+        "ticker": "GOOGL",
+        "as_of": "2026-11-30",
+        "context_sha256": "sha256:4095b4c173d3840a68f554dd28a62ac722a4b9085b93a9caf5d76936f7dda428",
+        "quant_signal_id": "2026-11-30-GOOGL-WATCH-001",
+        "snapshot_id": "sha256:bd8eaef0473dc2c8833ad2138900e65f3e1398241aca8a4cccafab8682f89bda",
+        "round_hashes": {
+          "round1_buffett.json": "sha256:568ea4987ee1d9229684fea93141696b8eaf966f3de28e1e44443caafa401403",
+          "round1_lynch.json": "sha256:b751900a25953d0fc784d6ee9572b3ba3b3ad8aaf4c45ba09e18839bd90d1c1b",
+          "round1_druckenmiller.json": "sha256:3c1c7c934c6bec98e80c6c4aca0be47066e0b1d791a9273ae8affc71cf7cd8a7",
+          "round1_gates_13f.json": "sha256:962add8067cd1da77d6f1d607ec6eb38bd68968b7b7da35bc40814594c55f26f",
+          "round2_buffett.json": "sha256:10b75dfdb1590e07602709614de12fdf3ee49b8131bd2e7e67c0598bb490bb4e",
+          "round2_lynch.json": "sha256:bc0bfabf04726683ca9e88ed0b2c4274a6e80b6aea5b291046a9659fcad1d579",
+          "round2_druckenmiller.json": "sha256:fae20b8fe36bf08d3a36250cdad4abfd231959ffde38701387ee66ce6f82e099",
+          "round2_gates_13f.json": "sha256:3a36f8871bfba3b7da9eae18b7c9a436c0e9732019b703ed8a0db58e0334be92",
+          "round3_guard.json": "sha256:f568fe2c4c34423d04ee954ce98d9e5e9acbe2d8ab4d76f57349783b4964277f",
+          "round3_chair.json": "sha256:2b4b5f06eeeffd43ec9ca04708f03cdb7c3570e9b8a91908ce80effc0b2c4051"
+        },
+        "codex_version": "cloud-agent",
+        "context_origin": "재사용",
+        "assembled_at": "2026-11-30T01:02:26.814725+00:00"
+      },
+      "2026-11-30-NVDA-debate-01": {
+        "ticker": "NVDA",
+        "as_of": "2026-11-30",
+        "context_sha256": "sha256:153e6d991eadbd886456d47f39adc98fe509c0826b7915dfa80a6efbf7df1278",
+        "quant_signal_id": "2026-11-30-NVDA-WATCH-001",
+        "snapshot_id": "sha256:bd8eaef0473dc2c8833ad2138900e65f3e1398241aca8a4cccafab8682f89bda",
+        "round_hashes": {
+          "round1_buffett.json": "sha256:bd07a4f5102114afad2aea0b1c7556b3ac9eae3df0d1abbb67a4fe3f7c31ef00",
+          "round1_lynch.json": "sha256:51d26367ac1364c28bc7cd4a40b4c46a6a39093aa611aa26020c8dff0ad7f4ca",
+          "round1_druckenmiller.json": "sha256:5cb6eb388cf98e48d40b6a101c63865467ee59f8b0ac219831112515f1d4467b",
+          "round1_gates_13f.json": "sha256:561430e405bf3d6f7efbb4d05ebdb8e160dbb96718086ffea91fa892998e0ab0",
+          "round2_buffett.json": "sha256:6e3ec2e508342d353d0d0e7fa1d5a87642b7b02c36f568659962248e1935e1fc",
+          "round2_lynch.json": "sha256:507a1fd64a6a32c31a0bae35f5a9e6da44836a34eed29f428b2408292e582a4e",
+          "round2_druckenmiller.json": "sha256:234f82e3ad94edec434334ed69a536b323b3c78a043452b6aa2473721c8de03e",
+          "round2_gates_13f.json": "sha256:f0f9145947e06c7c5ef16c12a93fa780b6826cef93ede4101041ec6928f2ad24",
+          "round3_guard.json": "sha256:57f787f9ecfb203d8b69514949168d4dd65f97730a8c1f8c2cad976b4eaacb9e",
+          "round3_chair.json": "sha256:a9158e72f4dc67a4bba8f77ce1cc25661d26d409c9a6eb5523ff6838bc91cc88"
+        },
+        "codex_version": "cloud-agent",
+        "context_origin": "재사용",
+        "assembled_at": "2026-11-30T01:02:26.856510+00:00"
+      },
+      "2026-11-30-ADBE-debate-01": {
+        "ticker": "ADBE",
+        "as_of": "2026-11-30",
+        "context_sha256": "sha256:de5aa787882ae0c803df4b8e344869849d65e924fb34ec1229fdeb3c93ad993f",
+        "quant_signal_id": "2026-11-30-ADBE-WATCH-001",
+        "snapshot_id": "sha256:bd8eaef0473dc2c8833ad2138900e65f3e1398241aca8a4cccafab8682f89bda",
+        "round_hashes": {
+          "round1_buffett.json": "sha256:1e97019a0eec27fc70c32a4495c10b0d3398133fe123de9cb803c2a4f31b3d96",
+          "round1_lynch.json": "sha256:0e4ba21968c2dabf99f313300b98bb14decac41a349b5b57fc0b1288dee38567",
+          "round1_druckenmiller.json": "sha256:152ffe813ed64d49c4687cb971e5f5803c378779ff008e3ab8b2f2ec2b792884",
+          "round1_gates_13f.json": "sha256:6a03758b376c710e2297b3a86e609e2bc3024fb8c89ae720e20c140d169e4476",
+          "round2_buffett.json": "sha256:1186bc0dadae856772da1c65ea91ed7fe4bd01f5d14db1893718101890b9d3dd",
+          "round2_lynch.json": "sha256:935796a64bfb3cb1352430b3274babc2bac2b353f40b6fd25aeb5797a70918e0",
+          "round2_druckenmiller.json": "sha256:7e353bd24c158a9a4f71c48120fe422f6f65a46f0a6182e75e01d99a1670710c",
+          "round2_gates_13f.json": "sha256:ba8b85fada298ade1d96f537135970ad37fc7d44db6e0ee816960ad2db9ae94b",
+          "round3_guard.json": "sha256:30b0ec4d9a1699ee4b1bd626a172537819527b0ff0be92dc524e86fea3082582",
+          "round3_chair.json": "sha256:ab2823d85d22f57958c64af2f7b65a88a882e96814fd9bc7f9304ab0215a7c1a"
+        },
+        "codex_version": "cloud-agent",
+        "context_origin": "재사용",
+        "assembled_at": "2026-11-30T01:02:26.889789+00:00"
       }
     },
     "context_hash_by_ticker": {
-      "GOOGL": "sha256:f75d4e73f362e738b45a52b3f5d184e7e105cdda5060def6f8c456c4f9b59641",
-      "ADBE": "sha256:10359e2717afd3bc1fdc32fe51e3fa1ec62e9e1f73fd9b7d179daa0e6b26a78d",
+      "GOOGL": "sha256:4095b4c173d3840a68f554dd28a62ac722a4b9085b93a9caf5d76936f7dda428",
+      "ADBE": "sha256:de5aa787882ae0c803df4b8e344869849d65e924fb34ec1229fdeb3c93ad993f",
       "META": "sha256:61e4f9abfc9fdfe9be57e6501492909f78611a7112a574b0ba00c57946f6bb6d",
-      "NVDA": "sha256:b1d5e4e70b8aa3e922e933cc16e8cb135dda8949d41886bd131f1b962cf3ba99",
+      "NVDA": "sha256:153e6d991eadbd886456d47f39adc98fe509c0826b7915dfa80a6efbf7df1278",
       "MSFT": "sha256:1ae84b541b8ab44be49f34789e5d9b9a429bd39879c592cef4ce3983434e8869"
     }
   },
@@ -23933,6 +23999,1882 @@
       "prompt_hash": "sha256:eb3cb870df062ab365c3b95ff30736edb7413be0450dcddede589296c3fb7d64",
       "provider": "codex",
       "context_sha256": "sha256:10359e2717afd3bc1fdc32fe51e3fa1ec62e9e1f73fd9b7d179daa0e6b26a78d"
+    },
+    {
+      "report_id": "2026-11-30-GOOGL-debate-01",
+      "ticker": "GOOGL",
+      "signal_id": "2026-11-30-GOOGL-WATCH-001",
+      "snapshot_id": "sha256:bd8eaef0473dc2c8833ad2138900e65f3e1398241aca8a4cccafab8682f89bda",
+      "as_of": "2026-11-30",
+      "data_cutoff_at": "2026-11-29T22:00:00Z",
+      "signal_published_at": "2026-11-29T22:40:05Z",
+      "order_cutoff_at": "2026-11-30T14:25:00Z",
+      "completed_at": "2026-11-30T01:02:26.814725+00:00",
+      "late": false,
+      "invalid": false,
+      "status": "complete",
+      "round1": [
+        {
+          "skill": "buffett",
+          "score": -78.0,
+          "stance": "sell",
+          "confidence": 0.4,
+          "reasons": [
+            "주가 274.96달러가 내재가치 상단 73.25달러를 크게 웃돌아 현재 가격에서 매수를 뒷받침할 안전마진이 없다.",
+            "내재가치 중앙값의 기준인 이익력가치는 63.70달러다. 투하자본 대비 이익과 잉여현금흐름의 이익 전환율이 제공되지 않아 수익의 지속성에 대한 확신은 낮다. 부채 감당 능력과 주식 희석도 자료가 없어 점수에 반영하지 않았다.",
+            "공시 항목 8.01의 세부 내용은 확인이 필요하다. 기사에 보도된 공군 클라우드 운영 차질은 정부 고객 대상 보안 신뢰를 살필 근거다."
+          ],
+          "news_read": [
+            {
+              "news_id": "news-6c8a908df7f7",
+              "durability": "structural",
+              "impact": "negative",
+              "severity": 53.0,
+              "quote_sha256": "907c0ae5c72a92ce45800b65dd0be016134d225d8d621547b91fbe3c6a89bcda",
+              "quote_verified": true,
+              "quote_chars": 171,
+              "rationale_ko": "미 공군의 초기 브리핑에 따르면 침해로 플랫폼 운영에 차질이 생겼고 민감 정보가 노출됐을 가능성이 있다. 여러 공급업체가 참여하는 사업이므로 알파벳의 책임 범위와 계약 또는 현금흐름에 미칠 영향은 확인이 필요하다."
+            },
+            {
+              "news_id": "news-bc95609538e4",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 14.0,
+              "quote_sha256": "49c1ddcd5c2601cf7a48f8747fc60099e116aac38e38b9daeae556d0379c265f",
+              "quote_verified": true,
+              "quote_chars": 66,
+              "rationale_ko": "경영진 지분과 창업자의 의결권 집중을 설명하는 기사다. 의결권 구조가 바뀌었다는 내용은 본문에서 확인되지 않는다."
+            },
+            {
+              "news_id": "news-a42ea9884a73",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 8.0,
+              "quote_sha256": "7fa06b8c8b88a7c158ad5ada42eef17414b9d4c5c4731826defa15f3b719970f",
+              "quote_verified": true,
+              "quote_chars": 119,
+              "rationale_ko": "상장지수펀드의 단기 수급은 거래일마다 방향이 달랐다. 지속 가능한 이익이나 안전마진 평가에 반영할 근거는 제한적이다."
+            },
+            {
+              "news_id": "news-02207ed347be",
+              "durability": "structural",
+              "impact": "neutral",
+              "severity": 35.0,
+              "quote_sha256": "6cdf2a4fdfe6d98bb14a622f9da15ccaed7bccf3de415e595d0e0460e8ad5887",
+              "quote_verified": true,
+              "quote_chars": 106,
+              "rationale_ko": "보도된 주문 조정은 맞춤형 가속기의 설계 파트너와 용도별 조달 구성을 바꿀 수 있다. 알파벳의 순조달비용과 클라우드 이익에 미칠 방향은 본문에서 확인하기 어렵다."
+            }
+          ]
+        },
+        {
+          "skill": "lynch",
+          "score": 13.0,
+          "stance": "hold",
+          "confidence": 0.35,
+          "reasons": [
+            "성장 점수 91.51은 긍정적이다. PEG와 PEGY, 매출·주당순이익의 장기 성장률이 비어 있어 정량 판단은 성장 점수에 의존하며, 성장 대비 가격과 성장의 지속성을 확인하기 어려워 관망한다.",
+            "미 공군 클라우드의 운영 차질과 민감정보 노출 가능성은 정부 고객을 대상으로 하는 클라우드 사업의 보안 신뢰에 부담이다. 알파벳의 책임 범위와 고객 유지에 미칠 영향은 불확실하다.",
+            "브로드컴향 주문 일부를 미디어텍이 설계한 칩으로 전환한다는 보도는 자체 칩 공급 구성이 달라질 수 있음을 시사한다. 전체 출하량과 수익성에 미칠 영향은 불확실하다."
+          ],
+          "news_read": [
+            {
+              "news_id": "news-6c8a908df7f7",
+              "durability": "structural",
+              "impact": "negative",
+              "severity": 58.0,
+              "quote_sha256": "907c0ae5c72a92ce45800b65dd0be016134d225d8d621547b91fbe3c6a89bcda",
+              "quote_verified": true,
+              "quote_chars": 171,
+              "rationale_ko": "미 공군 플랫폼의 운영 차질과 민감정보 노출 가능성이 보고됐다. 여러 공급사가 관여한 만큼 알파벳의 책임 범위와 클라우드 고객 유지에 미칠 영향은 불확실하다."
+            },
+            {
+              "news_id": "news-bc95609538e4",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 8.0,
+              "quote_sha256": "4f09871eb351197f7789190f8bfd6a903d18cde22e993051d72fb9241ecd3c87",
+              "quote_verified": true,
+              "quote_chars": 88,
+              "rationale_ko": "공시에 나타난 피차이의 보유 주식을 소개한 기사다. 지분 현황이므로 매출이나 주당순이익의 성장 지속성을 판단할 근거는 제한적이다."
+            },
+            {
+              "news_id": "news-a42ea9884a73",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 8.0,
+              "quote_sha256": "91fb5e7af1431a780a777afa3a30c270f7765f9dbe4dbc2b06d56e62bcf85cdc",
+              "quote_verified": true,
+              "quote_chars": 106,
+              "rationale_ko": "상장지수펀드의 단기 순매수를 집계했다. 매수 흐름이 알파벳의 제품 수요와 이익 증가로 이어지는지는 기사에서 확인하기 어렵다."
+            },
+            {
+              "news_id": "news-02207ed347be",
+              "durability": "structural",
+              "impact": "neutral",
+              "severity": 42.0,
+              "quote_sha256": "6cdf2a4fdfe6d98bb14a622f9da15ccaed7bccf3de415e595d0e0460e8ad5887",
+              "quote_verified": true,
+              "quote_chars": 106,
+              "rationale_ko": "기사에 인용된 분석가는 알파벳이 브로드컴향 주문 일부를 미디어텍이 설계한 칩으로 돌린다고 본다. 칩 공급 구성이 달라질 수 있으며 알파벳의 전체 출하량이나 이익에 미칠 영향은 불확실하다."
+            }
+          ]
+        },
+        {
+          "skill": "druckenmiller",
+          "score": 0.0,
+          "stance": "hold",
+          "confidence": 0.36,
+          "reasons": [
+            "검증된 거시 레짐은 neutral이고 레짐 점수는 50.0이다. 실질금리, 장단기 금리차, 하이일드 스프레드와 변동성 지표가 비어 국면의 방향을 확인하기 어렵다.",
+            "종가 274.96은 50일선과 200일선 아래이고 RSI는 38.3367이다. 추세 가점을 줄 조건이 충족되지 않았다.",
+            "6개월 상대강도가 비어 시장 대비 우위를 확인할 수 없어 신규 진입을 보류한다."
+          ],
+          "news_read": [
+            {
+              "news_id": "news-6c8a908df7f7",
+              "durability": "structural",
+              "impact": "negative",
+              "severity": 47.0,
+              "quote_sha256": "907c0ae5c72a92ce45800b65dd0be016134d225d8d621547b91fbe3c6a89bcda",
+              "quote_verified": true,
+              "quote_chars": 171,
+              "rationale_ko": "미 공군 클라우드 장애와 민감 정보 노출 가능성은 정부 고객의 보안 심사를 강화할 수 있다. 본문은 알파벳의 책임이나 계약상 손실을 확정하지 않는다."
+            },
+            {
+              "news_id": "news-bc95609538e4",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 9.0,
+              "quote_sha256": "49c1ddcd5c2601cf7a48f8747fc60099e116aac38e38b9daeae556d0379c265f",
+              "quote_verified": true,
+              "quote_chars": 66,
+              "rationale_ko": "경영진의 보유 지분과 창업자의 기존 의결권 구조를 설명한다. 새 지배권 변화나 매매 신호는 기사에서 확인되지 않는다."
+            },
+            {
+              "news_id": "news-a42ea9884a73",
+              "durability": "transient",
+              "impact": "positive",
+              "severity": 20.0,
+              "quote_sha256": "91fb5e7af1431a780a777afa3a30c270f7765f9dbe4dbc2b06d56e62bcf85cdc",
+              "quote_verified": true,
+              "quote_chars": 106,
+              "rationale_ko": "당일 ETF 순매수는 단기 수급에 우호적이다. 앞선 순매수와 순매도가 엇갈려 지속적인 수급 전환을 확인하기 어렵다."
+            },
+            {
+              "news_id": "news-02207ed347be",
+              "durability": "structural",
+              "impact": "positive",
+              "severity": 39.0,
+              "quote_sha256": "9fde6a41bdc0ee2e663d91f935beeff732a842584e116a864c02502051030b57",
+              "quote_verified": true,
+              "quote_chars": 182,
+              "rationale_ko": "자체 칩 외부 판매와 확대 계획은 사업 기반을 넓힐 수 있다. 설계 파트너별 발주 재배분은 애널리스트가 전한 내용이며 실적 영향은 아직 확인되지 않는다."
+            }
+          ]
+        },
+        {
+          "skill": "gates_13f",
+          "score": 0.0,
+          "stance": "hold",
+          "confidence": 0.25,
+          "reasons": [
+            "GOOGL의 기관 보유 근거가 비어 있어 분기 보유 변화와 섹터 방향의 일치 여부를 확인할 수 없다. 13F는 분기말 보유분을 보여 주며 공시에는 45일 제출 기한이 있다."
+          ],
+          "news_read": [
+            {
+              "news_id": "news-6c8a908df7f7",
+              "durability": "transient",
+              "impact": "negative",
+              "severity": 58.0,
+              "quote_sha256": "907c0ae5c72a92ce45800b65dd0be016134d225d8d621547b91fbe3c6a89bcda",
+              "quote_verified": true,
+              "quote_chars": 171,
+              "rationale_ko": "미 공군 클라우드 운영에 차질이 발생해 알파벳이 참여하는 정부 사업의 보안 부담이 커졌다. 데이터 노출은 가능성으로 언급됐다."
+            },
+            {
+              "news_id": "news-bc95609538e4",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 10.0,
+              "quote_sha256": "4f09871eb351197f7789190f8bfd6a903d18cde22e993051d72fb9241ecd3c87",
+              "quote_verified": true,
+              "quote_chars": 88,
+              "rationale_ko": "경영진의 공시 보유분을 소개한 기사다. 기관의 분기 보유 변화는 확인할 수 없다."
+            },
+            {
+              "news_id": "news-a42ea9884a73",
+              "durability": "transient",
+              "impact": "positive",
+              "severity": 21.0,
+              "quote_sha256": "91fb5e7af1431a780a777afa3a30c270f7765f9dbe4dbc2b06d56e62bcf85cdc",
+              "quote_verified": true,
+              "quote_chars": 106,
+              "rationale_ko": "상장지수펀드의 당일 순매수는 단기 수급에 긍정적이다. 앞선 거래일의 방향이 엇갈려 분기말 보유 확대를 뒷받침하기에는 부족하다."
+            },
+            {
+              "news_id": "news-02207ed347be",
+              "durability": "structural",
+              "impact": "neutral",
+              "severity": 47.0,
+              "quote_sha256": "cb15fb447053ce3786a66c3c038c9dbed0289195ddd6962fd64213c6073e8804",
+              "quote_verified": true,
+              "quote_chars": 132,
+              "rationale_ko": "분석가는 알파벳이 일부 칩 물량을 다른 설계 파트너와 협업한 제품으로 돌린다고 전했다. 맞춤형 칩 공급 계획에 관한 보도이며 알파벳 실적에 미칠 순효과는 확인되지 않았다."
+            }
+          ]
+        }
+      ],
+      "round2": [
+        {
+          "skill": "buffett",
+          "score": -78.0,
+          "changed": false,
+          "rebuttals": [
+            {
+              "target_skill": "lynch",
+              "point": "성장 점수 91.51이 높아도 현 주가 274.96달러가 내재가치 상단 73.25달러를 크게 웃도는 만큼, 그 차이를 메울 현금창출 근거 없이 성장에 가점을 주기 어렵다.",
+              "quote_or_number_ref": "growth"
+            },
+            {
+              "target_skill": "druckenmiller",
+              "point": "종가 274.96달러를 이동평균과 비교하면 추세 가점 여부는 판단할 수 있지만, 같은 종가가 내재가치 상단 73.25달러를 웃돈다는 점은 가치평가에서 명시적인 감점 사유다.",
+              "quote_or_number_ref": "price"
+            },
+            {
+              "target_skill": "gates_13f",
+              "point": "45일 제출 기한이 적용되는 분기 보유 자료의 공백을 이유로 중립 점수를 부여하면, 현재 가격이 내재가치 상단을 웃돈다는 별도의 매수 판단 근거가 빠진다.",
+              "quote_or_number_ref": "45"
+            }
+          ],
+          "conflict_points": [
+            "자체 칩 판매와 조달 다변화가 영업현금흐름을 얼마나 늘릴지는 확인이 필요하다.",
+            "미 공군 플랫폼의 운영 차질을 일회성으로 볼지, 정부 계약의 보안 신뢰에 영향을 주는 사안으로 볼지 의견이 갈린다.",
+            "주가가 내재가치 상단을 크게 웃돌며 투하자본 대비 이익과 현금 전환 자료가 비어 기존 점수를 유지한다."
+          ]
+        },
+        {
+          "skill": "lynch",
+          "score": 13.0,
+          "changed": false,
+          "rebuttals": [
+            {
+              "target_skill": "buffett",
+              "point": "내재가치 상단을 근거로 매도까지 판단하려면 자체 칩 외부 판매가 장기 이익에 기여할 가능성과 현재 가격에 반영된 성장 프리미엄을 함께 검증해야 한다.",
+              "quote_or_number_ref": "iv_high"
+            },
+            {
+              "target_skill": "druckenmiller",
+              "point": "종가가 이동평균선 아래라는 근거는 신규 진입 시점을 판단하는 데 유효하며, 사업의 장기 성장성을 평가하려면 클라우드 수요와 정부 고객의 계약 유지 여부를 확인해야 한다.",
+              "quote_or_number_ref": "price"
+            }
+          ],
+          "conflict_points": [
+            "내재가치 대비 가격 부담은 크지만 장기 매출·주당순이익 성장률과 PEG가 비어 있어 성장 점수 91.51에 근거한 관망을 유지한다.",
+            "공군 클라우드 운영 차질은 정부 고객의 보안 심사에 영향을 줄 수 있으며 계약 갱신이나 클라우드 매출에 미칠 영향은 확인이 필요하다."
+          ]
+        },
+        {
+          "skill": "druckenmiller",
+          "score": 0.0,
+          "changed": false,
+          "rebuttals": [
+            {
+              "target_skill": "buffett",
+              "point": "내재가치 상단과 현재 가격의 괴리는 안전마진에 관한 근거이며, 상대강도와 금리 자료가 빠진 상태에서 그 괴리로 매도 시점까지 뒷받침하기는 어렵다.",
+              "quote_or_number_ref": "iv_high"
+            },
+            {
+              "target_skill": "lynch",
+              "point": "성장 점수가 높아도 장기 매출과 주당순이익 성장률이 비어 있어 성장의 지속성과 시장 주도를 확인하기 어렵다.",
+              "quote_or_number_ref": "growth"
+            }
+          ],
+          "conflict_points": [
+            "공군 클라우드 운영 차질을 단기 사건으로 본 견해와 정부 고객의 보안 심사에 영향을 줄 수 있다고 본 견해가 갈리며, 후속 계약 영향은 확인되지 않았다.",
+            "검증된 거시 레짐은 중립이고 현재 가격은 두 이동평균 아래다. 상대강도와 주요 거시 지표가 비어 관망 점수를 유지한다."
+          ]
+        },
+        {
+          "skill": "gates_13f",
+          "score": 0.0,
+          "changed": false,
+          "rebuttals": [
+            {
+              "target_skill": "buffett",
+              "point": "이익력가치를 중앙값으로 쓰면서 잉여현금흐름 전환과 투하자본 수익성의 근거가 비어 있어 주가와 내재가치의 격차만으로 강한 매도 점수의 크기를 뒷받침하기 어렵다.",
+              "quote_or_number_ref": "epv"
+            },
+            {
+              "target_skill": "lynch",
+              "point": "성장 점수에 긍정적인 비중을 주려면 매출과 주당순이익이 장기간 함께 늘었는지 확인해야 하는데 두 성장률이 모두 빠져 있다.",
+              "quote_or_number_ref": "growth"
+            }
+          ],
+          "conflict_points": [
+            "이익력가치가 시사하는 가격 부담과 성장 점수의 긍정적 해석이 갈린다.",
+            "분기말 기관 보유 내역에 적용되는 공시 기한은 45일이며 입력에는 보유 증감이 없다. 섹터 동행 여부를 확인할 수 없어 기존 점수를 유지한다."
+          ]
+        }
+      ],
+      "round3": {
+        "guard": {
+          "veto_codes": [],
+          "additional_blocks": [
+            "Cloud One 침해의 원인과 계약 영향 확인",
+            "TPU 발주 조정과 외부 판매의 현금 기여 확인"
+          ],
+          "structural_risk": 58.0,
+          "reasoning": "여러 공급사가 참여한 Cloud One에서 일부 운영 차질과 정보 노출 가능성이 보도됐다. 알파벳의 책임 범위와 계약 영향은 확인되지 않았으며, TPU 설계 파트너 간 발주 조정 보도도 전체 출하량이나 이익 변화까지 보여주지는 않는다.",
+          "opinion": "caution"
+        },
+        "chair": {
+          "consensus": [
+            "Cloud One 침해의 운영 차질은 보고됐으며 정부 고객과의 계약과 알파벳 서비스에 미친 영향은 확인이 필요하다.",
+            "TPU 외부 판매와 보도된 조달 변경은 사업 구성이 달라질 가능성을 보여주며 전체 실적 영향은 불확실하다."
+          ],
+          "dissent": [
+            "버핏은 내재가치 상단을 웃도는 가격과 음의 안전마진을 중시했고, 린치는 성장 점수를 긍정적으로 보면서 성장 대비 가격 판단을 유보했다.",
+            "드러켄밀러는 두 이동평균 아래의 가격과 시장 대비 상대강도 공백을 근거로 관망했다.",
+            "게이츠는 확인된 운영 차질에 무게를 뒀고, 린치와 드러켄밀러는 정부 고객의 보안 심사와 계약에 미칠 영향도 점검할 사안으로 봤다."
+          ],
+          "grade_recommendation": "WATCH",
+          "entry_plan_refs": [],
+          "exit_refs": [
+            201.02,
+            237.99
+          ],
+          "conflict": true,
+          "one_line_ko": "Cloud One 침해의 계약 영향과 TPU 조달 및 외부 판매의 실적 기여를 확인하며 관망한다."
+        }
+      },
+      "scores": {
+        "buffett": {
+          "round1": -78.0,
+          "round2": -78.0
+        },
+        "lynch": {
+          "round1": 13.0,
+          "round2": 13.0
+        },
+        "druckenmiller": {
+          "round1": 0.0,
+          "round2": 0.0
+        },
+        "gates_13f": {
+          "round1": 0.0,
+          "round2": 0.0
+        }
+      },
+      "validation": {
+        "skills_in": 6,
+        "skills_kept": 6,
+        "quotes_checked": 16,
+        "quotes_dropped": 0,
+        "numbers_checked": 22,
+        "numbers_rejected": 0,
+        "refs_dropped": 0,
+        "drop_reasons": [
+          "quote_missing:news-b7a7a1e17926",
+          "quote_missing:news-b7a7a1e17926",
+          "quote_missing:news-b7a7a1e17926",
+          "quote_missing:news-b7a7a1e17926"
+        ],
+        "confidence_cap": null,
+        "report_validated_at": "2026-11-30T01:02:26.814725+00:00",
+        "resume_key": "sha256:5ccbd97309c0ed6dd17e7588b6964fc387d35b2d423ee9468a08bf5cc8e520c0",
+        "injection_scope": null,
+        "injection_blocking": false,
+        "blocked_before_calls": false,
+        "blocked_reason": null,
+        "excluded_news": [],
+        "article_receipts": [
+          {
+            "article_id": "news-6c8a908df7f7",
+            "content_sha256": "sha256:597aa588af5c9db19e1fee7bb5d0dd2919139ebe183ce50de2c536191d004b88"
+          },
+          {
+            "article_id": "news-bc95609538e4",
+            "content_sha256": "sha256:bb5151d56e77c1b0da323fdcc023d524d9f53d8de8582678fcf2d16a0b34e081"
+          },
+          {
+            "article_id": "news-a42ea9884a73",
+            "content_sha256": "sha256:3a7df15c4fbddb65d0054b56963bcd18c808926e4a38dfaa03140ac31bc59249"
+          },
+          {
+            "article_id": "news-02207ed347be",
+            "content_sha256": "sha256:2185974e93db44145031e23d82df7a1a17d33d84f4517d7115825254b14660cb"
+          },
+          {
+            "article_id": "news-b7a7a1e17926",
+            "content_sha256": "sha256:78fea7e5fc2c3cf659a8f85b586b7072318cda6715161b0ef8f6898d1b92a72f"
+          }
+        ],
+        "round_state": {
+          "round1": [
+            {
+              "ok": true,
+              "reasons": [
+                "quote_missing:news-b7a7a1e17926"
+              ],
+              "counts": {
+                "quotes_checked": 4,
+                "quotes_dropped": 0,
+                "numbers_checked": 4,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {
+                "news_ids_in": [
+                  "news-6c8a908df7f7",
+                  "news-bc95609538e4",
+                  "news-a42ea9884a73",
+                  "news-02207ed347be",
+                  "news-b7a7a1e17926"
+                ],
+                "news_ids_dropped": [
+                  "news-b7a7a1e17926"
+                ]
+              }
+            },
+            {
+              "ok": true,
+              "reasons": [
+                "quote_missing:news-b7a7a1e17926"
+              ],
+              "counts": {
+                "quotes_checked": 4,
+                "quotes_dropped": 0,
+                "numbers_checked": 1,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {
+                "news_ids_in": [
+                  "news-6c8a908df7f7",
+                  "news-bc95609538e4",
+                  "news-a42ea9884a73",
+                  "news-02207ed347be",
+                  "news-b7a7a1e17926"
+                ],
+                "news_ids_dropped": [
+                  "news-b7a7a1e17926"
+                ]
+              }
+            },
+            {
+              "ok": true,
+              "reasons": [
+                "quote_missing:news-b7a7a1e17926"
+              ],
+              "counts": {
+                "quotes_checked": 4,
+                "quotes_dropped": 0,
+                "numbers_checked": 6,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {
+                "news_ids_in": [
+                  "news-6c8a908df7f7",
+                  "news-bc95609538e4",
+                  "news-a42ea9884a73",
+                  "news-02207ed347be",
+                  "news-b7a7a1e17926"
+                ],
+                "news_ids_dropped": [
+                  "news-b7a7a1e17926"
+                ]
+              }
+            },
+            {
+              "ok": true,
+              "reasons": [
+                "quote_missing:news-b7a7a1e17926"
+              ],
+              "counts": {
+                "quotes_checked": 4,
+                "quotes_dropped": 0,
+                "numbers_checked": 2,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {
+                "news_ids_in": [
+                  "news-6c8a908df7f7",
+                  "news-bc95609538e4",
+                  "news-a42ea9884a73",
+                  "news-02207ed347be",
+                  "news-b7a7a1e17926"
+                ],
+                "news_ids_dropped": [
+                  "news-b7a7a1e17926"
+                ]
+              }
+            }
+          ],
+          "round2": [
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 0,
+                "quotes_dropped": 0,
+                "numbers_checked": 7,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {}
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 0,
+                "quotes_dropped": 0,
+                "numbers_checked": 1,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {}
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 0,
+                "quotes_dropped": 0,
+                "numbers_checked": 0,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {}
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 0,
+                "quotes_dropped": 0,
+                "numbers_checked": 1,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {}
+            }
+          ],
+          "guard": {
+            "ok": true,
+            "reasons": [],
+            "counts": {
+              "quotes_checked": 0,
+              "quotes_dropped": 0,
+              "numbers_checked": 0,
+              "numbers_rejected": 0,
+              "sentences_removed": 0,
+              "refs_dropped": 0
+            },
+            "flags": {}
+          },
+          "chair": {
+            "ok": true,
+            "reasons": [],
+            "counts": {
+              "quotes_checked": 0,
+              "quotes_dropped": 0,
+              "numbers_checked": 0,
+              "numbers_rejected": 0,
+              "sentences_removed": 0,
+              "refs_dropped": 0
+            },
+            "flags": {}
+          }
+        },
+        "report_sha256": "sha256:689a587292052900752c607ea4054abd17f853b6966239888a018b2e7e11edae"
+      },
+      "quant_grade": "WATCH",
+      "display_grade": "WATCH",
+      "intent": "no_action",
+      "auto_downgrade_applied": false,
+      "track": "codex_debated",
+      "news_state": "read_done",
+      "structural_risk": 58.0,
+      "injection_detected": false,
+      "context_hash": "sha256:4095b4c173d3840a68f554dd28a62ac722a4b9085b93a9caf5d76936f7dda428",
+      "prompt_hash": "sha256:eb3cb870df062ab365c3b95ff30736edb7413be0450dcddede589296c3fb7d64",
+      "provider": "codex",
+      "context_sha256": "sha256:4095b4c173d3840a68f554dd28a62ac722a4b9085b93a9caf5d76936f7dda428"
+    },
+    {
+      "report_id": "2026-11-30-NVDA-debate-01",
+      "ticker": "NVDA",
+      "signal_id": "2026-11-30-NVDA-WATCH-001",
+      "snapshot_id": "sha256:bd8eaef0473dc2c8833ad2138900e65f3e1398241aca8a4cccafab8682f89bda",
+      "as_of": "2026-11-30",
+      "data_cutoff_at": "2026-11-29T22:00:00Z",
+      "signal_published_at": "2026-11-29T22:40:05Z",
+      "order_cutoff_at": "2026-11-30T14:25:00Z",
+      "completed_at": "2026-11-30T01:02:26.856510+00:00",
+      "late": false,
+      "invalid": false,
+      "status": "complete",
+      "round1": [
+        {
+          "skill": "buffett",
+          "score": -91.0,
+          "stance": "sell",
+          "confidence": 0.4,
+          "reasons": [
+            "주가 150.49달러가 내재가치 상단 21.18달러를 크게 웃돈다. 신규 수요가 실제 현금흐름으로 이어지는 증거가 있어야 이 가격을 재평가할 수 있다.",
+            "기준 현금흐름 할인모형의 내재가치 중앙값은 14.06달러다. 투하자본 대비 이익과 잉여현금흐름의 이익 전환율이 제공되지 않아 장기 이익력에 대한 확신은 낮다. 부채 감당 능력과 주식 희석도 자료가 없어 점수에 반영하지 않았다.",
+            "공시 항목 5.02의 세부 본문은 제공되지 않았다. 기사에 보도된 최고경영자의 사임과 조사 완료 전 복귀를 근거로 승계와 이사회 감독 위험을 점수에 반영했다."
+          ],
+          "news_read": [
+            {
+              "news_id": "news-fb827e0ade44",
+              "durability": "structural",
+              "impact": "positive",
+              "severity": 39.0,
+              "quote_sha256": "9952c2253a2716d15f071cc83535325f91a74dad1433dacd7bc061dbf4ac2569",
+              "quote_verified": true,
+              "quote_chars": 161,
+              "rationale_ko": "위성 기반 데이터센터에 칩을 공급할 계획은 가속기 수요처를 넓힐 수 있다. 조건부 승인 단계이며 공급 계약이 엔비디아의 이익과 현금흐름에 기여할 규모는 본문에서 확인되지 않는다."
+            },
+            {
+              "news_id": "news-dfd9323c8b44",
+              "durability": "structural",
+              "impact": "negative",
+              "severity": 73.0,
+              "quote_sha256": "3cde9850afc89b94d1a1d508ef04b47c35351cae146a7a81e4ce1e930a3dda6b",
+              "quote_verified": true,
+              "quote_chars": 155,
+              "rationale_ko": "최고경영자 복귀로 당장의 경영 공백은 줄었다. 독립 조사가 끝나기 전 이사회가 복귀를 결정했다는 보도는 승계와 이사회 감독의 신뢰성에 의문을 남긴다."
+            },
+            {
+              "news_id": "news-9bc76a90cac2",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 8.0,
+              "quote_sha256": "b6e4114f7679bf67a10201bb4a1808ebc18d573bb0d3c2da72f859d32ab3f0f3",
+              "quote_verified": true,
+              "quote_chars": 181,
+              "rationale_ko": "고용 지표와 주요 기업의 발표 일정을 다룬 시황이다. 이 기사에서 엔비디아의 지속 가능한 현금흐름을 바꿀 새로운 근거는 확인되지 않는다."
+            },
+            {
+              "news_id": "news-b3e6db4cce4c",
+              "durability": "structural",
+              "impact": "negative",
+              "severity": 45.0,
+              "quote_sha256": "04d2b5f48c26d825e9c7399d6b2fec0333b429c40d44ecc3ed9663ebf7a23ba0",
+              "quote_verified": true,
+              "quote_chars": 165,
+              "rationale_ko": "복귀의 투자 매력을 평가한 논평도 이사회 감독에 대한 우려를 제기한다. 감독이 실제로 중단됐다는 사실은 이 논평으로 확인할 수 없다."
+            },
+            {
+              "news_id": "news-2b4a6547f0c2",
+              "durability": "structural",
+              "impact": "negative",
+              "severity": 44.0,
+              "quote_sha256": "dc7dd6be83db1c88f0af95f2ea38dd521692184112725f65b3e640c530637159",
+              "quote_verified": true,
+              "quote_chars": 79,
+              "rationale_ko": "일부 제조 협력이 최고경영자 개인에게 의존할 수 있다는 머스크의 주장이다. 위탁생산 의존과 승계 위험을 살펴야 할 이유가 되지만 비공식 약정의 존재와 공급 차질은 본문에서 확인되지 않는다."
+            }
+          ]
+        },
+        {
+          "skill": "lynch",
+          "score": 22.0,
+          "stance": "hold",
+          "confidence": 0.36,
+          "reasons": [
+            "성장 점수 100.0은 긍정적이다. PEG와 PEGY, 매출·주당순이익의 장기 성장률이 비어 있어 정량 판단은 성장 점수에 의존하며, 성장 대비 가격을 확인하기 어려워 관망한다.",
+            "조건부 승인을 받은 스페이스엑스의 위성 기반 데이터센터는 기존 서버팜 밖에서 엔비디아 칩 수요가 생길 수 있는 사례다. 실제 매출 기여는 불확실하다.",
+            "황의 복귀는 제품 계획과 고객 관계의 연속성을 높인다. 독립 조사 완료 전에 이사회가 복귀를 결정했다는 보도는 감독 체계의 불확실성을 보여 준다."
+          ],
+          "news_read": [
+            {
+              "news_id": "news-fb827e0ade44",
+              "durability": "structural",
+              "impact": "positive",
+              "severity": 54.0,
+              "quote_sha256": "9952c2253a2716d15f071cc83535325f91a74dad1433dacd7bc061dbf4ac2569",
+              "quote_verified": true,
+              "quote_chars": 161,
+              "rationale_ko": "스페이스엑스의 위성 기반 연산 사업에 칩을 공급한다는 보도는 새 수요처가 생길 가능성을 보여 준다. 조건부 승인 이후의 배치 일정과 엔비디아의 매출 기여는 불확실하다."
+            },
+            {
+              "news_id": "news-dfd9323c8b44",
+              "durability": "structural",
+              "impact": "neutral",
+              "severity": 56.0,
+              "quote_sha256": "770dff3e02182fb0a960782fa7ffeec54703f10a0de08c1267cf08a759b8cb6a",
+              "quote_verified": true,
+              "quote_chars": 86,
+              "rationale_ko": "황의 복귀는 제품 계획과 고객 관계의 연속성을 높인다. 이사회가 독립 조사를 마치기 전에 복귀를 결정했다는 보도는 핵심 인물 의존과 감독의 불확실성을 보여 준다."
+            },
+            {
+              "news_id": "news-9bc76a90cac2",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 6.0,
+              "quote_sha256": "b6e4114f7679bf67a10201bb4a1808ebc18d573bb0d3c2da72f859d32ab3f0f3",
+              "quote_verified": true,
+              "quote_chars": 181,
+              "rationale_ko": "이번 주 거시지표와 실적 발표 일정을 정리한 시황으로, 엔비디아의 장기 이익 성장에 대한 직접 근거는 제한적이다."
+            },
+            {
+              "news_id": "news-b3e6db4cce4c",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 12.0,
+              "quote_sha256": "01865326d260adb646c062b1db1e679c6db500eb6a452aeff9a6572acf0e96b3",
+              "quote_verified": true,
+              "quote_chars": 63,
+              "rationale_ko": "황의 복귀 이후 주가 흐름과 투자 매력을 다룬 논평이다. 기사에 담긴 주가 반응이나 분석가의 추정으로 매출과 이익의 지속 성장을 확인하기는 어렵다."
+            },
+            {
+              "news_id": "news-2b4a6547f0c2",
+              "durability": "structural",
+              "impact": "neutral",
+              "severity": 43.0,
+              "quote_sha256": "dc7dd6be83db1c88f0af95f2ea38dd521692184112725f65b3e640c530637159",
+              "quote_verified": true,
+              "quote_chars": 79,
+              "rationale_ko": "머스크의 발언은 일부 제조 협력 관계가 황 개인에게 의존할 가능성을 제기한다. 복귀는 관계 단절 우려를 줄일 수 있으며, 계약 형태와 공급에 미칠 실제 영향은 불확실하다."
+            }
+          ]
+        },
+        {
+          "skill": "druckenmiller",
+          "score": 0.0,
+          "stance": "hold",
+          "confidence": 0.34,
+          "reasons": [
+            "검증된 거시 레짐은 neutral이고 레짐 점수는 50.0이다. 실질금리와 위험선호 지표가 비어 국면에 따른 가감점을 확인할 근거가 제한적이다.",
+            "종가 150.49는 50일선과 200일선 아래이고 RSI는 38.1173이다. 추세 가점을 줄 조건이 충족되지 않았다.",
+            "6개월 상대강도가 비어 시장 주도 여부를 확인할 수 없어 신규 진입을 보류한다."
+          ],
+          "news_read": [
+            {
+              "news_id": "news-fb827e0ade44",
+              "durability": "structural",
+              "impact": "positive",
+              "severity": 48.0,
+              "quote_sha256": "9952c2253a2716d15f071cc83535325f91a74dad1433dacd7bc061dbf4ac2569",
+              "quote_verified": true,
+              "quote_chars": 161,
+              "rationale_ko": "위성 기반 데이터센터는 엔비디아 하드웨어의 새로운 수요처가 될 수 있다. 사업 인허가는 조건부이며 기사에 공급 물량과 매출은 제시되지 않았다."
+            },
+            {
+              "news_id": "news-dfd9323c8b44",
+              "durability": "structural",
+              "impact": "negative",
+              "severity": 57.0,
+              "quote_sha256": "770dff3e02182fb0a960782fa7ffeec54703f10a0de08c1267cf08a759b8cb6a",
+              "quote_verified": true,
+              "quote_chars": 86,
+              "rationale_ko": "젠슨 황의 복귀로 당장의 승계 공백은 해소됐지만 독립 조사 완료 전의 복귀는 이사회 감독과 핵심 인물 의존 위험을 남긴다."
+            },
+            {
+              "news_id": "news-9bc76a90cac2",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 13.0,
+              "quote_sha256": "b6e4114f7679bf67a10201bb4a1808ebc18d573bb0d3c2da72f859d32ab3f0f3",
+              "quote_verified": true,
+              "quote_chars": 181,
+              "rationale_ko": "고용과 기업 실적 발표를 앞둔 일반 시장 일정이다. 발표 실측치나 엔비디아의 사업 변화는 인용한 본문에서 확인되지 않는다."
+            },
+            {
+              "news_id": "news-b3e6db4cce4c",
+              "durability": "structural",
+              "impact": "negative",
+              "severity": 35.0,
+              "quote_sha256": "04d2b5f48c26d825e9c7399d6b2fec0333b429c40d44ecc3ed9663ebf7a23ba0",
+              "quote_verified": true,
+              "quote_chars": 165,
+              "rationale_ko": "젠슨 황의 복귀를 분석한 칼럼이 이사회 감독에 의문을 제기한다. 지배구조 평가는 필자의 의견이며 기사는 새로운 공식 조치를 제시하지 않는다."
+            },
+            {
+              "news_id": "news-2b4a6547f0c2",
+              "durability": "structural",
+              "impact": "positive",
+              "severity": 32.0,
+              "quote_sha256": "8819ce1f1bf3c64ccd251958943faf1d6ce1a3964bb9a2865f616f60a4364e20",
+              "quote_verified": true,
+              "quote_chars": 126,
+              "rationale_ko": "황의 복귀는 공급업체 관계를 유지하는 데 우호적일 수 있다. 제조 계약의 일부가 비공식적이라는 내용은 머스크가 제기한 가능성이며 확인된 계약 변경은 없다."
+            }
+          ]
+        },
+        {
+          "skill": "gates_13f",
+          "score": 0.0,
+          "stance": "hold",
+          "confidence": 0.25,
+          "reasons": [
+            "NVDA의 기관 보유 근거가 비어 있어 분기 보유 변화와 섹터 방향의 일치 여부를 확인할 수 없다. 13F는 분기말 보유분을 보여 주며 공시에는 45일 제출 기한이 있다."
+          ],
+          "news_read": [
+            {
+              "news_id": "news-fb827e0ade44",
+              "durability": "structural",
+              "impact": "positive",
+              "severity": 62.0,
+              "quote_sha256": "9952c2253a2716d15f071cc83535325f91a74dad1433dacd7bc061dbf4ac2569",
+              "quote_verified": true,
+              "quote_chars": 161,
+              "rationale_ko": "조건부 승인을 받은 위성 기반 데이터센터에 칩을 공급할 예정이라는 보도다. 사업 진행 시 기존 서버 시설 밖의 공급처가 생긴다."
+            },
+            {
+              "news_id": "news-dfd9323c8b44",
+              "durability": "structural",
+              "impact": "neutral",
+              "severity": 68.0,
+              "quote_sha256": "770dff3e02182fb0a960782fa7ffeec54703f10a0de08c1267cf08a759b8cb6a",
+              "quote_verified": true,
+              "quote_chars": 86,
+              "rationale_ko": "최고경영자 복귀로 경영 연속성이 회복됐지만 이사회가 독립 조사를 마치기 전에 복귀를 결정해 지배구조의 불확실성이 남아 있다."
+            },
+            {
+              "news_id": "news-9bc76a90cac2",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 8.0,
+              "quote_sha256": "b6e4114f7679bf67a10201bb4a1808ebc18d573bb0d3c2da72f859d32ab3f0f3",
+              "quote_verified": true,
+              "quote_chars": 181,
+              "rationale_ko": "주간 고용 지표와 주요 기업 실적 일정을 다룬 시황이다. 발췌문에 엔비디아 사업의 새로운 변화는 제시되지 않았다."
+            },
+            {
+              "news_id": "news-b3e6db4cce4c",
+              "durability": "structural",
+              "impact": "neutral",
+              "severity": 53.0,
+              "quote_sha256": "04d2b5f48c26d825e9c7399d6b2fec0333b429c40d44ecc3ed9663ebf7a23ba0",
+              "quote_verified": true,
+              "quote_chars": 165,
+              "rationale_ko": "경영진 복귀에 대한 논평은 창업자의 고객 관계와 제품 전략 이해를 긍정적으로 보면서 이사회 감독에 대한 우려도 제기한다."
+            },
+            {
+              "news_id": "news-2b4a6547f0c2",
+              "durability": "structural",
+              "impact": "neutral",
+              "severity": 49.0,
+              "quote_sha256": "8819ce1f1bf3c64ccd251958943faf1d6ce1a3964bb9a2865f616f60a4364e20",
+              "quote_verified": true,
+              "quote_chars": 126,
+              "rationale_ko": "최고경영자 복귀가 제조 협력의 연속성에 도움이 될 수 있다는 견해다. 비공식 계약에 관한 머스크의 발언은 가능성을 제기하는 수준이다."
+            }
+          ]
+        }
+      ],
+      "round2": [
+        {
+          "skill": "buffett",
+          "score": -91.0,
+          "changed": false,
+          "rebuttals": [
+            {
+              "target_skill": "lynch",
+              "point": "성장 점수 100.0과 위성 사업의 조건부 수요는 주가 150.49달러가 내재가치 상단 21.18달러를 웃도는 차이를 뒷받침할 지속적인 현금흐름을 보여 주지 못한다.",
+              "quote_or_number_ref": "growth"
+            },
+            {
+              "target_skill": "druckenmiller",
+              "point": "중립 레짐 점수 50.0으로 거시 가감을 유보할 수 있어도 시장의 국면이 내재가치 상단을 웃도는 가격이나 핵심 인물 의존에 따른 사업 위험을 해소하지는 않는다.",
+              "quote_or_number_ref": "regime_score"
+            },
+            {
+              "target_skill": "gates_13f",
+              "point": "45일 제출 기한이 있는 기관 보유 자료의 공백을 중립 점수로 처리하면 독립 조사 완료 전 최고경영자 복귀가 드러낸 이사회 감독 위험에 대한 평가가 빠진다.",
+              "quote_or_number_ref": "45"
+            }
+          ],
+          "conflict_points": [
+            "조건부 승인 사업이 장기 수요처가 될 수 있으나 공급 규모와 현금흐름 기여가 확인돼야 한다.",
+            "창업자 복귀가 전략의 연속성에 주는 이점과 조사 완료 전 복귀가 이사회 감독에 남긴 부담을 다르게 평가한다.",
+            "현재 가격의 안전마진과 이익의 현금 전환을 재평가할 증거가 없어 기존 점수를 유지한다."
+          ]
+        },
+        {
+          "skill": "lynch",
+          "score": 22.0,
+          "changed": false,
+          "rebuttals": [
+            {
+              "target_skill": "buffett",
+              "point": "현금흐름 할인모형의 내재가치 중앙값을 근거로 매도까지 판단하려면 위성 데이터센터 공급 계획과 기존 가속기 수요가 장기 이익에 기여할 규모를 확인해야 한다.",
+              "quote_or_number_ref": "iv_median"
+            },
+            {
+              "target_skill": "druckenmiller",
+              "point": "낮은 RSI는 단기 주가 추세를 판단하는 근거이며, 성장 지속성을 평가하려면 조건부 승인 이후 위성 데이터센터 사업이 실제 칩 주문으로 이어지는지 확인해야 한다.",
+              "quote_or_number_ref": "38.1173"
+            }
+          ],
+          "conflict_points": [
+            "성장 점수 100.0과 새로운 가속기 수요처는 긍정적이지만 장기 매출·주당순이익 성장률과 PEG가 비어 있어 기존 점수를 유지한다.",
+            "황의 복귀는 고객 관계와 제품 계획의 연속성을 높일 수 있으며, 핵심 인물 의존과 이사회 감독의 불확실성은 여전히 남아 있다."
+          ]
+        },
+        {
+          "skill": "druckenmiller",
+          "score": 0.0,
+          "changed": false,
+          "rebuttals": [
+            {
+              "target_skill": "buffett",
+              "point": "기준 현금흐름 할인모형과 현재 가격의 차이는 가치평가상 부담을 보여 주지만, 상대강도를 확인할 수 없어 그 차이만으로 매도 판단의 시점을 뒷받침하기 어렵다.",
+              "quote_or_number_ref": "dcf_base"
+            },
+            {
+              "target_skill": "lynch",
+              "point": "성장 점수와 잠재적인 위성 수요처는 긍정적이나 조건부 승인 이후 공급이 실제 매출로 이어질 규모와 현재 시장 주도 여부는 확인되지 않는다.",
+              "quote_or_number_ref": "growth"
+            }
+          ],
+          "conflict_points": [
+            "최고경영자 복귀의 연속성 효과와 조사 종료 전 복귀가 남긴 이사회 감독 위험을 어떻게 평가할지 이견이 있다.",
+            "검증된 거시 레짐은 중립이고 현재 가격은 두 이동평균 아래다. 상대강도와 주요 거시 지표가 비어 관망 점수를 유지한다."
+          ]
+        },
+        {
+          "skill": "gates_13f",
+          "score": 0.0,
+          "changed": false,
+          "rebuttals": [
+            {
+              "target_skill": "buffett",
+              "point": "할인현금흐름 중앙값으로 큰 가격 부담을 판단했으나 현금 전환 정보가 비어 있고 신규 수요의 실제 매출도 확인되지 않아 모형이 시사하는 하방 판단의 크기를 확정하기 어렵다.",
+              "quote_or_number_ref": "iv_median"
+            },
+            {
+              "target_skill": "lynch",
+              "point": "높은 성장 점수에 긍정적인 비중을 줬지만 매출과 주당순이익의 장기 추이가 비어 있고 위성 사업의 공급 물량도 제시되지 않아 성장의 지속성을 뒷받침하는 근거가 약하다.",
+              "quote_or_number_ref": "growth"
+            }
+          ],
+          "conflict_points": [
+            "잠재적인 칩 수요 확대와 이사회 감독 우려를 서로 다르게 평가한다.",
+            "분기말 기관 보유 내역에 적용되는 공시 기한은 45일이며 입력에는 보유 증감이 없다. 섹터 동행 여부를 확인할 수 없어 기존 점수를 유지한다."
+          ]
+        }
+      ],
+      "round3": {
+        "guard": {
+          "veto_codes": [],
+          "additional_blocks": [
+            "8-K 5.02 원문과 독립 조사 결과 확인",
+            "위성 AI 프로젝트의 공급 계약과 매출 기여 확인",
+            "제조 파트너 공급 연속성과 약정 확인"
+          ],
+          "structural_risk": 73.0,
+          "reasoning": "CEO 복귀는 사업 연속성에 도움이 될 수 있지만 독립 조사 완료 전 이사회가 복귀를 결정했다는 보도는 감독과 핵심 인물 의존 위험을 남긴다. 위성 AI 프로젝트의 조건부 승인은 수요 기회이며 실제 공급 조건과 매출 기여는 확인되지 않았다. 기사에 언급된 비공식 제조 약정이나 공급 차질은 확인되지 않았다.",
+          "opinion": "caution"
+        },
+        "chair": {
+          "consensus": [
+            "CEO 복귀로 전략 연속성을 기대할 수 있으며 독립 조사 결과와 이사회의 감독은 확인이 필요하다.",
+            "위성 AI 프로젝트는 새로운 수요처가 될 수 있으며 공급 규모와 실적 기여는 확인이 필요하다."
+          ],
+          "dissent": [
+            "버핏은 내재가치 상단을 크게 웃도는 가격과 이사회 감독을 중시했고, 린치는 성장 점수와 새 수요 가능성을 고려하면서 성장 대비 가격 판단을 유보했다.",
+            "드러켄밀러는 복귀에 따른 주가 반응에도 두 이동평균 아래에서 추세 회복 확인을 기다렸다."
+          ],
+          "grade_recommendation": "NONE",
+          "entry_plan_refs": [],
+          "exit_refs": [
+            102.74,
+            126.62
+          ],
+          "conflict": true,
+          "one_line_ko": "새 수요 가능성에도 독립 조사와 이사회 감독 및 공급 조건이 확인될 때까지 신규 진입 권고를 보류한다."
+        }
+      },
+      "scores": {
+        "buffett": {
+          "round1": -91.0,
+          "round2": -91.0
+        },
+        "lynch": {
+          "round1": 22.0,
+          "round2": 22.0
+        },
+        "druckenmiller": {
+          "round1": 0.0,
+          "round2": 0.0
+        },
+        "gates_13f": {
+          "round1": 0.0,
+          "round2": 0.0
+        }
+      },
+      "validation": {
+        "skills_in": 6,
+        "skills_kept": 6,
+        "quotes_checked": 20,
+        "quotes_dropped": 0,
+        "numbers_checked": 24,
+        "numbers_rejected": 0,
+        "refs_dropped": 0,
+        "drop_reasons": [],
+        "confidence_cap": null,
+        "report_validated_at": "2026-11-30T01:02:26.856510+00:00",
+        "resume_key": "sha256:bbc0017d1ad7a06902dcc0158b0ec2df77960dbbe39d09da48ecdd1e7968c626",
+        "injection_scope": null,
+        "injection_blocking": false,
+        "blocked_before_calls": false,
+        "blocked_reason": null,
+        "excluded_news": [],
+        "article_receipts": [
+          {
+            "article_id": "news-fb827e0ade44",
+            "content_sha256": "sha256:cdade906dbfaaaa7adfa278616a23f99473468df9ae9acc793d035864a279d09"
+          },
+          {
+            "article_id": "news-dfd9323c8b44",
+            "content_sha256": "sha256:cc99eb570f458b5144f13a6e3b241e44c98dd2fe64483fee10dca78c2e5bfe40"
+          },
+          {
+            "article_id": "news-9bc76a90cac2",
+            "content_sha256": "sha256:146bb6bed5fbd09afb09d3d97f5134fe0db10a03d6d99dea1a2ebc720d7fd799"
+          },
+          {
+            "article_id": "news-b3e6db4cce4c",
+            "content_sha256": "sha256:77c9c56e3814a55227ff8c0a6bb81fbac17bce0e208a69cb4806313e0a4c66f1"
+          },
+          {
+            "article_id": "news-2b4a6547f0c2",
+            "content_sha256": "sha256:ecc91ecc4d3aa93e33938b545aa9cd861549dae94bcf689db4282993c9053f92"
+          }
+        ],
+        "round_state": {
+          "round1": [
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 5,
+                "quotes_dropped": 0,
+                "numbers_checked": 4,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {
+                "news_ids_in": [
+                  "news-fb827e0ade44",
+                  "news-dfd9323c8b44",
+                  "news-9bc76a90cac2",
+                  "news-b3e6db4cce4c",
+                  "news-2b4a6547f0c2"
+                ],
+                "news_ids_dropped": []
+              }
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 5,
+                "quotes_dropped": 0,
+                "numbers_checked": 1,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {
+                "news_ids_in": [
+                  "news-fb827e0ade44",
+                  "news-dfd9323c8b44",
+                  "news-9bc76a90cac2",
+                  "news-b3e6db4cce4c",
+                  "news-2b4a6547f0c2"
+                ],
+                "news_ids_dropped": []
+              }
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 5,
+                "quotes_dropped": 0,
+                "numbers_checked": 6,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {
+                "news_ids_in": [
+                  "news-fb827e0ade44",
+                  "news-dfd9323c8b44",
+                  "news-9bc76a90cac2",
+                  "news-b3e6db4cce4c",
+                  "news-2b4a6547f0c2"
+                ],
+                "news_ids_dropped": []
+              }
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 5,
+                "quotes_dropped": 0,
+                "numbers_checked": 2,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {
+                "news_ids_in": [
+                  "news-fb827e0ade44",
+                  "news-dfd9323c8b44",
+                  "news-9bc76a90cac2",
+                  "news-b3e6db4cce4c",
+                  "news-2b4a6547f0c2"
+                ],
+                "news_ids_dropped": []
+              }
+            }
+          ],
+          "round2": [
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 0,
+                "quotes_dropped": 0,
+                "numbers_checked": 6,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {}
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 0,
+                "quotes_dropped": 0,
+                "numbers_checked": 2,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {}
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 0,
+                "quotes_dropped": 0,
+                "numbers_checked": 0,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {}
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 0,
+                "quotes_dropped": 0,
+                "numbers_checked": 1,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {}
+            }
+          ],
+          "guard": {
+            "ok": true,
+            "reasons": [],
+            "counts": {
+              "quotes_checked": 0,
+              "quotes_dropped": 0,
+              "numbers_checked": 2,
+              "numbers_rejected": 0,
+              "sentences_removed": 0,
+              "refs_dropped": 0
+            },
+            "flags": {}
+          },
+          "chair": {
+            "ok": true,
+            "reasons": [],
+            "counts": {
+              "quotes_checked": 0,
+              "quotes_dropped": 0,
+              "numbers_checked": 0,
+              "numbers_rejected": 0,
+              "sentences_removed": 0,
+              "refs_dropped": 0
+            },
+            "flags": {}
+          }
+        },
+        "report_sha256": "sha256:0bbbb1cfe86bb2943d09124bf7865a348b278de91b1465d8f107a7b13e57a8f9"
+      },
+      "quant_grade": "WATCH",
+      "display_grade": "WATCH",
+      "intent": "no_action",
+      "auto_downgrade_applied": false,
+      "track": "codex_debated",
+      "news_state": "read_done",
+      "structural_risk": 73.0,
+      "injection_detected": false,
+      "context_hash": "sha256:153e6d991eadbd886456d47f39adc98fe509c0826b7915dfa80a6efbf7df1278",
+      "prompt_hash": "sha256:eb3cb870df062ab365c3b95ff30736edb7413be0450dcddede589296c3fb7d64",
+      "provider": "codex",
+      "context_sha256": "sha256:153e6d991eadbd886456d47f39adc98fe509c0826b7915dfa80a6efbf7df1278"
+    },
+    {
+      "report_id": "2026-11-30-ADBE-debate-01",
+      "ticker": "ADBE",
+      "signal_id": "2026-11-30-ADBE-WATCH-001",
+      "snapshot_id": "sha256:bd8eaef0473dc2c8833ad2138900e65f3e1398241aca8a4cccafab8682f89bda",
+      "as_of": "2026-11-30",
+      "data_cutoff_at": "2026-11-29T22:00:00Z",
+      "signal_published_at": "2026-11-29T22:40:05Z",
+      "order_cutoff_at": "2026-11-30T14:25:00Z",
+      "completed_at": "2026-11-30T01:02:26.889789+00:00",
+      "late": false,
+      "invalid": false,
+      "status": "complete",
+      "round1": [
+        {
+          "skill": "buffett",
+          "score": -63.0,
+          "stance": "sell",
+          "confidence": 0.38,
+          "reasons": [
+            "주가 234.79달러가 내재가치 상단 182.46달러를 웃돈다. 현재 가격에는 안전마진이 없다.",
+            "내재가치 중앙값의 기준인 이익력가치는 158.66달러다. 현금흐름 할인모형은 더 높은 가치를 제시하지만 투하자본 대비 이익과 잉여현금흐름의 이익 전환율이 제공되지 않아 이 차이를 해소할 확신은 낮다.",
+            "품질 점수는 85.0이지만 순부채 부담, 이자보상능력과 주식 희석 수치가 제공되지 않았다. 연말 쇼핑 전망만으로는 어도비의 지속적인 현금창출력을 판단하기 어렵다."
+          ],
+          "news_read": [
+            {
+              "news_id": "news-3f7a3876fa91",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 21.0,
+              "quote_sha256": "4dd74c95f94e8cf8da2e1b47de030204777f636467795168b2dc990e3ef2bbad",
+              "quote_verified": true,
+              "quote_chars": 118,
+              "rationale_ko": "연말 쇼핑 기간의 거래 전망은 어도비 분석 제품의 활용 사례다. 유통업체 거래액의 전망이 어도비의 계약, 구독 매출 또는 현금흐름에 얼마나 기여하는지는 확인되지 않는다."
+            },
+            {
+              "news_id": "news-2df28b146813",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 9.0,
+              "quote_sha256": "1009b47a0c8b80d5cf7a6efa889c9c493e2cda5967a33cab7b65e5b753cf4461",
+              "quote_verified": true,
+              "quote_chars": 64,
+              "rationale_ko": "과거 분기 펀드 보유 내역에는 매수와 매도가 함께 나타난다. 어도비의 본업이나 현금창출력을 평가할 근거로 쓰지 않았다."
+            },
+            {
+              "news_id": "news-a77f417716b1",
+              "durability": "structural",
+              "impact": "neutral",
+              "severity": 23.0,
+              "quote_sha256": "4a9abfdd5d954198ebb294969d59f855c4879e3b1b0e142be91630a01b478845",
+              "quote_verified": true,
+              "quote_chars": 118,
+              "rationale_ko": "피그마의 인공지능 기능에 대한 고객 반응은 디자인 소프트웨어 수요의 변화를 살필 단서다. 어도비의 고객 이탈이나 가격 결정력 변화는 본문에서 확인되지 않는다."
+            },
+            {
+              "news_id": "news-ac0b665490ae",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 13.0,
+              "quote_sha256": "2804faf9128c1ac175f1837f4e382101d5de56283f478c9524aa614307d9b77a",
+              "quote_verified": true,
+              "quote_chars": 150,
+              "rationale_ko": "어도비 애널리틱스가 집계한 할인 행사 기간 소비 흐름이다. 소매 거래 증가가 어도비 구독이나 영업현금에 미친 변화는 확인되지 않는다."
+            },
+            {
+              "news_id": "news-99c11a05f39b",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 12.0,
+              "quote_sha256": "d74431fd2c997bfc9cf71e44fe381e0fd986c9db2d0c37867122ea636af2374e",
+              "quote_verified": true,
+              "quote_chars": 185,
+              "rationale_ko": "블랙프라이데이 온라인 소매 거래 전망이 상향된 기사다. 어도비 자체 실적 전망의 변화는 확인되지 않는다."
+            }
+          ]
+        },
+        {
+          "skill": "lynch",
+          "score": 12.0,
+          "stance": "hold",
+          "confidence": 0.32,
+          "reasons": [
+            "성장 점수 100.0은 긍정적이다. PEG와 PEGY, 매출·주당순이익의 장기 성장률이 비어 있어 정량 판단은 성장 점수에 의존하며, 성장 대비 가격을 확인하기 어려워 관망한다.",
+            "어도비의 사이버위크 분석은 소매업에서 인공지능이 가격 책정과 개인화에 활용되는 사례를 제시했다. 어도비 제품의 유료 수요와 이익 기여는 확인이 필요하다.",
+            "피그마 고객의 인공지능·코드 기능 채택은 디자인 소프트웨어의 경쟁 변화를 살필 근거다. 어도비의 고객 유지에 미칠 영향은 불확실하다."
+          ],
+          "news_read": [
+            {
+              "news_id": "news-3f7a3876fa91",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 14.0,
+              "quote_sha256": "26277f784563a7c5e912ea42ee2ad02d3dc7733da6f450ad1502bfafc24a6de3",
+              "quote_verified": true,
+              "quote_chars": 144,
+              "rationale_ko": "사이버위크 소비 전망은 어도비 분석 도구의 활용 사례다. 기사에서 언급한 소매업의 인공지능 활용이 어도비 자체 제품의 유료 수요로 이어지는지는 불확실하다."
+            },
+            {
+              "news_id": "news-2df28b146813",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 6.0,
+              "quote_sha256": "1009b47a0c8b80d5cf7a6efa889c9c493e2cda5967a33cab7b65e5b753cf4461",
+              "quote_verified": true,
+              "quote_chars": 64,
+              "rationale_ko": "기관 보유 공시에서 매수와 매도 움직임이 엇갈렸다. 지연된 보유 내역은 어도비 제품 수요나 장기 이익 성장을 판단하는 데 근거가 제한적이다."
+            },
+            {
+              "news_id": "news-a77f417716b1",
+              "durability": "structural",
+              "impact": "neutral",
+              "severity": 34.0,
+              "quote_sha256": "4a9abfdd5d954198ebb294969d59f855c4879e3b1b0e142be91630a01b478845",
+              "quote_verified": true,
+              "quote_chars": 118,
+              "rationale_ko": "피그마 고객의 인공지능과 코드 관련 기능 채택은 디자인 소프트웨어에서 경쟁 기능이 확대되고 있음을 시사한다. 어도비의 고객 이탈이나 이익에 미친 영향은 확인하기 어렵다."
+            },
+            {
+              "news_id": "news-ac0b665490ae",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 8.0,
+              "quote_sha256": "2804faf9128c1ac175f1837f4e382101d5de56283f478c9524aa614307d9b77a",
+              "quote_verified": true,
+              "quote_chars": 150,
+              "rationale_ko": "블랙프라이데이 온라인 소비 집계를 전망한 기사다. 연휴 쇼핑액이 어도비의 구독 성장과 이익에 미치는 영향은 확인하기 어렵다."
+            },
+            {
+              "news_id": "news-99c11a05f39b",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 8.0,
+              "quote_sha256": "d74431fd2c997bfc9cf71e44fe381e0fd986c9db2d0c37867122ea636af2374e",
+              "quote_verified": true,
+              "quote_chars": 185,
+              "rationale_ko": "어도비가 미국 블랙프라이데이 온라인 소비 전망을 높였다. 연휴 기간 소매 수요의 변화이며 소프트웨어 사업의 성장률을 판단하는 데 근거가 제한적이다."
+            }
+          ]
+        },
+        {
+          "skill": "druckenmiller",
+          "score": 0.0,
+          "stance": "hold",
+          "confidence": 0.38,
+          "reasons": [
+            "검증된 거시 레짐은 neutral이고 레짐 점수는 50.0이다. 실질금리와 위험선호 지표가 비어 국면에 따른 추가 점수의 근거가 제한적이다.",
+            "RSI는 47.2379이고 종가 234.79는 50일선과 200일선 아래여서 추세 가점 조건을 충족하지 못한다.",
+            "6개월 상대강도가 비어 시장 대비 우위를 확인할 수 없어 신규 진입을 보류한다."
+          ],
+          "news_read": [
+            {
+              "news_id": "news-3f7a3876fa91",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 14.0,
+              "quote_sha256": "b42977aee3990e475b3c0309abd7256831b5e88ec3a7ba24bf57a55fd7f0c930",
+              "quote_verified": true,
+              "quote_chars": 127,
+              "rationale_ko": "어도비 애널리틱스의 연말 온라인 유통 전망이다. 가격 책정과 개인화에 쓰이는 AI 도구가 언급됐으나 어도비의 매출이나 수요 변화는 확인되지 않는다."
+            },
+            {
+              "news_id": "news-2df28b146813",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 13.0,
+              "quote_sha256": "1009b47a0c8b80d5cf7a6efa889c9c493e2cda5967a33cab7b65e5b753cf4461",
+              "quote_verified": true,
+              "quote_chars": 64,
+              "rationale_ko": "과거 분기 보유 공시에서 기관 증감 방향이 엇갈렸다. 현재의 상대강도나 추세를 판정할 자료로 쓰기 어렵다."
+            },
+            {
+              "news_id": "news-a77f417716b1",
+              "durability": "structural",
+              "impact": "neutral",
+              "severity": 30.0,
+              "quote_sha256": "88117ee0d4f868c8fe585d5054a04f553f11ce92d51433d7500f8233f5fdc96f",
+              "quote_verified": true,
+              "quote_chars": 88,
+              "rationale_ko": "피그마의 매출 가이던스 상향은 디자인 소프트웨어 경쟁 환경을 점검할 근거다. 기사에 어도비의 고객 이탈이나 실적 변동은 제시되지 않았다."
+            },
+            {
+              "news_id": "news-ac0b665490ae",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 10.0,
+              "quote_sha256": "fe66fcb5af3f50dd58cd45d4ab50085212eb0f9219c800c1ec0afef39dfcfec9",
+              "quote_verified": true,
+              "quote_chars": 165,
+              "rationale_ko": "블랙프라이데이의 온라인 소비 집계는 단기 소비 지표다. 어도비 소프트웨어 수요나 어도비 주식 수급의 변화는 확인되지 않는다."
+            },
+            {
+              "news_id": "news-99c11a05f39b",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 10.0,
+              "quote_sha256": "d74431fd2c997bfc9cf71e44fe381e0fd986c9db2d0c37867122ea636af2374e",
+              "quote_verified": true,
+              "quote_chars": 185,
+              "rationale_ko": "어도비가 집계한 연말 온라인 소비가 기존 전망을 웃돌 것으로 본 기사다. 앞선 소비 보도와 같은 행사에 대한 전망이며 어도비 자체 실적 지표는 아니다."
+            }
+          ]
+        },
+        {
+          "skill": "gates_13f",
+          "score": 0.0,
+          "stance": "hold",
+          "confidence": 0.25,
+          "reasons": [
+            "ADBE의 기관 보유 근거가 비어 있어 분기 보유 변화와 섹터 방향의 일치 여부를 확인할 수 없다. 13F는 분기말 보유분을 보여 주며 공시에는 45일 제출 기한이 있다."
+          ],
+          "news_read": [
+            {
+              "news_id": "news-3f7a3876fa91",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 20.0,
+              "quote_sha256": "b42977aee3990e475b3c0309abd7256831b5e88ec3a7ba24bf57a55fd7f0c930",
+              "quote_verified": true,
+              "quote_chars": 127,
+              "rationale_ko": "어도비가 자사 분석 도구로 연말 온라인 소비를 전망했다. 발췌문이 제시한 전망의 대상은 소매 거래다."
+            },
+            {
+              "news_id": "news-2df28b146813",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 36.0,
+              "quote_sha256": "1009b47a0c8b80d5cf7a6efa889c9c493e2cda5967a33cab7b65e5b753cf4461",
+              "quote_verified": true,
+              "quote_chars": 64,
+              "rationale_ko": "기사에 소개된 펀드별 보유 변화는 확대와 축소로 엇갈렸다. 분기말 보유분을 보여 주는 공시에는 45일 제출 기한이 있다."
+            },
+            {
+              "news_id": "news-a77f417716b1",
+              "durability": "structural",
+              "impact": "neutral",
+              "severity": 15.0,
+              "quote_sha256": "88117ee0d4f868c8fe585d5054a04f553f11ce92d51433d7500f8233f5fdc96f",
+              "quote_verified": true,
+              "quote_chars": 88,
+              "rationale_ko": "피그마의 실적과 가이던스 변화가 기사에 제시됐다. 발췌문에는 어도비의 고객이나 실적이 영향을 받았다는 근거가 없다."
+            },
+            {
+              "news_id": "news-ac0b665490ae",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 12.0,
+              "quote_sha256": "fe66fcb5af3f50dd58cd45d4ab50085212eb0f9219c800c1ec0afef39dfcfec9",
+              "quote_verified": true,
+              "quote_chars": 165,
+              "rationale_ko": "어도비 애널리틱스가 집계한 블랙프라이데이 소비 동향이다. 기사에서 증가했다고 보고한 지표는 소매 지출이다."
+            },
+            {
+              "news_id": "news-99c11a05f39b",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 12.0,
+              "quote_sha256": "d74431fd2c997bfc9cf71e44fe381e0fd986c9db2d0c37867122ea636af2374e",
+              "quote_verified": true,
+              "quote_chars": 185,
+              "rationale_ko": "블랙프라이데이 온라인 소비 전망이 상향됐다는 기사다. 전망 상향 대상은 쇼핑 거래액이다."
+            }
+          ]
+        }
+      ],
+      "round2": [
+        {
+          "skill": "buffett",
+          "score": -63.0,
+          "changed": false,
+          "rebuttals": [
+            {
+              "target_skill": "lynch",
+              "point": "성장 점수 100.0과 연말 쇼핑 분석의 활용 사례만으로는 어도비의 유료 수요가 늘어 주가 234.79달러와 이익력가치 158.66달러의 차이를 메울지 판단하기 어렵다.",
+              "quote_or_number_ref": "growth"
+            },
+            {
+              "target_skill": "druckenmiller",
+              "point": "종가 234.79달러가 이동평균 아래라는 사실은 추세 판단에 쓰이지만 매수 가격을 정당화할 이익에 대한 증거는 주지 않으며, 종가는 내재가치 상단 182.46달러를 웃돈다.",
+              "quote_or_number_ref": "price"
+            },
+            {
+              "target_skill": "gates_13f",
+              "point": "45일 제출 기한이 있는 분기 보유 자료에서 매매 방향이 엇갈려도, 중립 점수에는 현재 가격과 이익력가치의 격차에 대한 평가가 반영되지 않는다.",
+              "quote_or_number_ref": "45"
+            }
+          ],
+          "conflict_points": [
+            "현금흐름 할인모형과 이익력가치의 차이를 해석하는 데 필요한 현금 전환 자료가 비어 기존 점수를 유지한다.",
+            "피그마 고객의 인공지능 기능 채택이 어도비 고객 유지와 가격 결정력에 영향을 미치는지 확인이 필요하다.",
+            "연말 소매 거래 전망을 어도비의 장기 구독 수익과 연결할 증거가 부족하다."
+          ]
+        },
+        {
+          "skill": "lynch",
+          "score": 12.0,
+          "changed": false,
+          "rebuttals": [
+            {
+              "target_skill": "buffett",
+              "point": "이익력가치를 중심으로 매도를 판단하려면 더 높은 가치를 제시한 현금흐름 할인모형과의 간극을 설명할 장기 매출·이익 성장 근거가 필요하다.",
+              "quote_or_number_ref": "epv"
+            },
+            {
+              "target_skill": "druckenmiller",
+              "point": "중립 거시 점수는 진입 시점을 판단하는 데 쓰이지만, 어도비의 성장 대비 가격을 평가하려면 인공지능 기능이 유료 구독과 고객 유지에 미칠 영향을 확인해야 한다.",
+              "quote_or_number_ref": "regime_score"
+            }
+          ],
+          "conflict_points": [
+            "성장 점수 100.0에도 장기 매출·주당순이익 성장률과 PEG가 비어 있어 기존 점수를 유지한다.",
+            "피그마의 기능 채택과 연휴 온라인 소비 집계가 어도비의 신규 구독이나 고객 유지 개선으로 이어지는지는 확인되지 않았다."
+          ]
+        },
+        {
+          "skill": "druckenmiller",
+          "score": 0.0,
+          "changed": false,
+          "rebuttals": [
+            {
+              "target_skill": "buffett",
+              "point": "이익력가치에 근거한 안전마진 판단을 매도 시점으로 확대하기에는 현금흐름 할인모형과의 차이가 해소되지 않았고 상대강도도 제공되지 않았다.",
+              "quote_or_number_ref": "epv"
+            },
+            {
+              "target_skill": "lynch",
+              "point": "높은 성장 점수를 뒷받침할 장기 매출과 주당순이익 성장률이 비어 있고, 사이버위크 소비 전망도 어도비 제품의 유료 수요를 확인해 주지 못한다.",
+              "quote_or_number_ref": "growth"
+            }
+          ],
+          "conflict_points": [
+            "이익력가치 기준의 매도 의견과 성장 점수를 긍정적으로 본 관망 의견이 갈린다. 피그마의 가이던스 상향이 어도비 고객 유지에 미친 영향은 확인되지 않았다.",
+            "검증된 거시 레짐은 중립이고 현재 가격은 두 이동평균 아래다. 상대강도와 주요 거시 지표가 비어 관망 점수를 유지한다."
+          ]
+        },
+        {
+          "skill": "gates_13f",
+          "score": 0.0,
+          "changed": false,
+          "rebuttals": [
+            {
+              "target_skill": "buffett",
+              "point": "이익력가치와 할인현금흐름 모형의 평가가 갈리는 데다 현금 전환 지표가 비어 있어 집계된 내재가치 상단만으로 매도 점수의 강도를 정하기 어렵다.",
+              "quote_or_number_ref": "iv_high"
+            },
+            {
+              "target_skill": "lynch",
+              "point": "긍정적으로 본 성장 점수는 장기 매출과 주당순이익 성장률이 빠진 상태에서 유료 수요나 갱신의 지속성을 확인하기에는 부족하다.",
+              "quote_or_number_ref": "growth"
+            }
+          ],
+          "conflict_points": [
+            "이익력가치와 할인현금흐름 모형의 차이를 줄일 현금 전환 자료가 빠져 있다.",
+            "기사 속 펀드별 과거 변화는 엇갈리고 분기말 공시에는 45일 제출 기한이 적용된다. 입력의 기관 보유 자료가 비어 있어 섹터 동행 여부를 판단할 근거가 부족하므로 기존 점수를 유지한다."
+          ]
+        }
+      ],
+      "round3": {
+        "guard": {
+          "veto_codes": [],
+          "additional_blocks": [
+            "소매 AI 수요의 제품 채택·구독 영향 확인",
+            "디자인 도구 경쟁이 고객 유지에 미치는 영향 확인"
+          ],
+          "structural_risk": 34.0,
+          "reasoning": "블랙프라이데이 매출은 소매 수요를 측정한 수치이며 어도비 도구 수요나 현금흐름에 미친 영향은 확인되지 않았다. 경쟁사 AI 기능 채택에 따른 고객 이탈도 제시되지 않았고 분기말 기관 매매에 관한 보도는 방향이 엇갈린다.",
+          "opinion": "clear"
+        },
+        "chair": {
+          "consensus": [
+            "연말 쇼핑 지표는 소매 수요를 보여주며 어도비의 구독 매출 효과는 확인이 필요하다.",
+            "피그마의 AI 도구 채택에 따라 디자인 소프트웨어 경쟁을 점검할 필요가 있다."
+          ],
+          "dissent": [
+            "버핏은 현재가의 내재가치 상단 초과에 무게를 뒀고, 린치는 성장 점수에도 장기 성장률과 PEG가 비어 관망했다.",
+            "드러켄밀러는 주가가 두 이동평균 아래에 있어 추세 회복 확인을 기다렸다."
+          ],
+          "grade_recommendation": "WATCH",
+          "entry_plan_refs": [],
+          "exit_refs": [
+            208.15,
+            221.47
+          ],
+          "conflict": true,
+          "one_line_ko": "연말 소매 수요와 경쟁사 AI 도입이 어도비의 유료 구독과 현금흐름에 미치는 영향을 확인하며 관망한다."
+        }
+      },
+      "scores": {
+        "buffett": {
+          "round1": -63.0,
+          "round2": -63.0
+        },
+        "lynch": {
+          "round1": 12.0,
+          "round2": 12.0
+        },
+        "druckenmiller": {
+          "round1": 0.0,
+          "round2": 0.0
+        },
+        "gates_13f": {
+          "round1": 0.0,
+          "round2": 0.0
+        }
+      },
+      "validation": {
+        "skills_in": 6,
+        "skills_kept": 6,
+        "quotes_checked": 20,
+        "quotes_dropped": 0,
+        "numbers_checked": 23,
+        "numbers_rejected": 0,
+        "refs_dropped": 0,
+        "drop_reasons": [],
+        "confidence_cap": null,
+        "report_validated_at": "2026-11-30T01:02:26.889789+00:00",
+        "resume_key": "sha256:74ffce1d5a5cc6de63e5c3bf6349a1549fe52dc8d67f3722bf4029cdcd193648",
+        "injection_scope": null,
+        "injection_blocking": false,
+        "blocked_before_calls": false,
+        "blocked_reason": null,
+        "excluded_news": [],
+        "article_receipts": [
+          {
+            "article_id": "news-3f7a3876fa91",
+            "content_sha256": "sha256:4325a4d6ddb3aef9563705a20cdd33bbb4850a701bdd58124b3d2d5df0e5122b"
+          },
+          {
+            "article_id": "news-2df28b146813",
+            "content_sha256": "sha256:24ce4303622a4f1eb3a57ee0fe0f8862a63cd35452cf4775e36e0589502d615f"
+          },
+          {
+            "article_id": "news-a77f417716b1",
+            "content_sha256": "sha256:08489dda32616b4070929a3869784090be5252b10a7a54b6ff8653c10e6d5e2a"
+          },
+          {
+            "article_id": "news-ac0b665490ae",
+            "content_sha256": "sha256:623c959b0d25d7d051136a3b0f12af9b6edb7b6a9e6af68e12d3bc62943e9a99"
+          },
+          {
+            "article_id": "news-99c11a05f39b",
+            "content_sha256": "sha256:4d2c968477df47648c5eacb74f82399c5decdeafeff930fbdb37f9329e7f118e"
+          }
+        ],
+        "round_state": {
+          "round1": [
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 5,
+                "quotes_dropped": 0,
+                "numbers_checked": 4,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {
+                "news_ids_in": [
+                  "news-3f7a3876fa91",
+                  "news-2df28b146813",
+                  "news-a77f417716b1",
+                  "news-ac0b665490ae",
+                  "news-99c11a05f39b"
+                ],
+                "news_ids_dropped": []
+              }
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 5,
+                "quotes_dropped": 0,
+                "numbers_checked": 1,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {
+                "news_ids_in": [
+                  "news-3f7a3876fa91",
+                  "news-2df28b146813",
+                  "news-a77f417716b1",
+                  "news-ac0b665490ae",
+                  "news-99c11a05f39b"
+                ],
+                "news_ids_dropped": []
+              }
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 5,
+                "quotes_dropped": 0,
+                "numbers_checked": 6,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {
+                "news_ids_in": [
+                  "news-3f7a3876fa91",
+                  "news-2df28b146813",
+                  "news-a77f417716b1",
+                  "news-ac0b665490ae",
+                  "news-99c11a05f39b"
+                ],
+                "news_ids_dropped": []
+              }
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 5,
+                "quotes_dropped": 0,
+                "numbers_checked": 3,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {
+                "news_ids_in": [
+                  "news-3f7a3876fa91",
+                  "news-2df28b146813",
+                  "news-a77f417716b1",
+                  "news-ac0b665490ae",
+                  "news-99c11a05f39b"
+                ],
+                "news_ids_dropped": []
+              }
+            }
+          ],
+          "round2": [
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 0,
+                "quotes_dropped": 0,
+                "numbers_checked": 7,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {}
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 0,
+                "quotes_dropped": 0,
+                "numbers_checked": 1,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {}
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 0,
+                "quotes_dropped": 0,
+                "numbers_checked": 0,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {}
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 0,
+                "quotes_dropped": 0,
+                "numbers_checked": 1,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {}
+            }
+          ],
+          "guard": {
+            "ok": true,
+            "reasons": [],
+            "counts": {
+              "quotes_checked": 0,
+              "quotes_dropped": 0,
+              "numbers_checked": 0,
+              "numbers_rejected": 0,
+              "sentences_removed": 0,
+              "refs_dropped": 0
+            },
+            "flags": {}
+          },
+          "chair": {
+            "ok": true,
+            "reasons": [],
+            "counts": {
+              "quotes_checked": 0,
+              "quotes_dropped": 0,
+              "numbers_checked": 0,
+              "numbers_rejected": 0,
+              "sentences_removed": 0,
+              "refs_dropped": 0
+            },
+            "flags": {}
+          }
+        },
+        "report_sha256": "sha256:c4580981d4ec666891107de535ef3d8ad3458a054f1f43e5227910af87be43d6"
+      },
+      "quant_grade": "WATCH",
+      "display_grade": "WATCH",
+      "intent": "no_action",
+      "auto_downgrade_applied": false,
+      "track": "codex_debated",
+      "news_state": "read_done",
+      "structural_risk": 34.0,
+      "injection_detected": false,
+      "context_hash": "sha256:de5aa787882ae0c803df4b8e344869849d65e924fb34ec1229fdeb3c93ad993f",
+      "prompt_hash": "sha256:eb3cb870df062ab365c3b95ff30736edb7413be0450dcddede589296c3fb7d64",
+      "provider": "codex",
+      "context_sha256": "sha256:de5aa787882ae0c803df4b8e344869849d65e924fb34ec1229fdeb3c93ad993f"
     }
   ]
 }
