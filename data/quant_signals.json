@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T13:53:35.080142Z",
-  "data_cutoff_at": "2026-12-06T12:50:00Z",
-  "signal_published_at": "2026-12-06T13:53:32Z",
+  "generated_at": "2026-12-06T22:40:45.164314Z",
+  "data_cutoff_at": "2026-12-06T22:00:00Z",
+  "signal_published_at": "2026-12-06T22:40:41Z",
   "order_cutoff_at": "2026-12-07T14:25:00Z",
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "params_version": "params_v001",
-  "snapshot_id": "sha256:ac2e02d9a6b4e37cbd0baf7fede0ba13ea0ad56e317cffa543586c7ae5b0ff2a",
-  "code_commit": "b256e44",
+  "snapshot_id": "sha256:44946fc3ed3dae2d20aaa7e0a4f26a70accc9f7f5f0b0f356c1425ea6f4dcee9",
+  "code_commit": "fa0c952",
   "status": "normal",
-  "mode": "premarket",
+  "mode": "postclose",
   "source": "live",
   "regime": {
     "regime": "risk_on",
@@ -34,7 +34,7 @@
     "regime": "risk_on",
     "n": 0,
     "min_n": 30,
-    "matured_as_of": "2026-12-06",
+    "matured_as_of": "2026-12-07",
     "horizon": "3m",
     "source": "ledger_records",
     "reason": null,
@@ -53,20 +53,20 @@
       }
     },
     "counts": {
-      "records": 148,
+      "records": 153,
       "matured": 0,
       "duplicate": 0,
       "no_regime": 28,
-      "not_matured": 120,
+      "not_matured": 125,
       "no_price": 0
     }
   },
   "ingest": {
     "policy": "cutoff_vintage_point_query",
     "mode": "live",
-    "data_cutoff_at": "2026-12-06T12:50:00Z",
-    "inputs_ingested_at": "2026-12-06T13:52:49.396387Z",
-    "lag_seconds": 3769.4,
+    "data_cutoff_at": "2026-12-06T22:00:00Z",
+    "inputs_ingested_at": "2026-12-06T22:39:52.827783Z",
+    "lag_seconds": 2392.8,
     "after_cutoff": true,
     "available_at_source": "vintage_point_query",
     "vintage": "2026-12-05",
@@ -77,15 +77,15 @@
   "signals": [
     {
       "schema_version": 1,
-      "signal_id": "2026-12-06-MSFT-WATCH-002",
+      "signal_id": "2026-12-07-MSFT-WATCH-001",
       "ticker": "MSFT",
       "type": "WATCH",
       "grade": "B",
       "entry_score": 62.5,
-      "as_of": "2026-12-06",
-      "data_cutoff_at": "2026-12-06T12:50:00Z",
-      "signal_published_at": "2026-12-06T13:53:32Z",
-      "signal_published_planned_at": "2026-12-06T12:52:11Z",
+      "as_of": "2026-12-07",
+      "data_cutoff_at": "2026-12-06T22:00:00Z",
+      "signal_published_at": "2026-12-06T22:40:41Z",
+      "signal_published_planned_at": "2026-12-06T22:02:11Z",
       "order_cutoff_at": "2026-12-07T14:25:00Z",
       "target_session": "2026-12-07",
       "generated_price": 450.0,
@@ -186,11 +186,11 @@
       "track": "quant_only",
       "veto": [],
       "params_version": "params_v001",
-      "snapshot_id": "sha256:ac2e02d9a6b4e37cbd0baf7fede0ba13ea0ad56e317cffa543586c7ae5b0ff2a",
-      "code_commit": "b256e44",
-      "revision": 2,
-      "supersedes": "2026-12-06-MSFT-WATCH-001",
-      "inputs_hash": "sha256:8bcc52ddab80af93a8c4e71930319024aea0a7701aa9419f8b600a1ca079c7da",
+      "snapshot_id": "sha256:44946fc3ed3dae2d20aaa7e0a4f26a70accc9f7f5f0b0f356c1425ea6f4dcee9",
+      "code_commit": "fa0c952",
+      "revision": 1,
+      "supersedes": null,
+      "inputs_hash": "sha256:05821d1c2128a59c333ea266cb6a91ed8d12ca981ae18b0450d5c466346484de",
       "trade_grade": "WATCH",
       "components": {
         "quality": 82.43,
@@ -215,7 +215,7 @@
         "regime_sample_n": 0,
         "regime_sample_min_n": 30,
         "regime_sample_horizon": "3m",
-        "matured_as_of": "2026-12-06",
+        "matured_as_of": "2026-12-07",
         "regime_sample_source": "ledger_records"
       },
       "regime": "risk_on",
@@ -272,10 +272,10 @@
       "news_state": "not_read",
       "news": [
         {
-          "headline": "Microsoft (MSFT) Deepens AI Tie With Multiyear Azure Commitment",
+          "headline": "Satya Nadella Says Copilot Fusion Leads Coding Agents at “Up to 67% Lower Cost per Task.” A Warning for Anthropic’s Claude Code",
           "source": "Yahoo",
-          "published_at": "2026-12-05T21:08:29Z",
-          "url": "https://finnhub.io/api/news?id=2ee940b4826b8b0dcbcc065a62e19c6104274d29703212437f4393fd285b0cdb",
+          "published_at": "2026-12-06T16:51:49Z",
+          "url": "https://finnhub.io/api/news?id=6ba3a82f6d50252dce75b109a8d6f1fd3635847c2d96f21b7c50623cdf49b77a",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -290,28 +290,28 @@
           "quote_verified": null
         },
         {
-          "headline": "OpenAI’s CFO Annualized Its Ad Revenue Off “One Day.” That’s a Problem for Microsoft’s Biggest AI Stake",
+          "headline": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
           "source": "Yahoo",
-          "published_at": "2026-12-06T08:54:50Z",
-          "url": "https://finnhub.io/api/news?id=f290a83dfdd934bdf953eba572d89c62a864d511a052950042f88c4da9bdd1db",
+          "published_at": "2026-12-06T21:05:18Z",
+          "url": "https://finnhub.io/api/news?id=84c8996a70dbcebb330f9798289bccbf7fb7115ecd70193e556ab3698373e4b3",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
-          "headline": "Apple, Google and Microsoft issue a rare warning on encryption",
+          "headline": "Billionaire Louis Bacon’s Moore Capital Opened a $206 Million Meta Stake and Raised Its Microsoft Shares 710.9%",
           "source": "Yahoo",
-          "published_at": "2026-12-06T02:03:00Z",
-          "url": "https://finnhub.io/api/news?id=238fc1b238cf6ae048f4307d3a6f3a96c36facd125fd09bc72cf2a1a02890ce9",
+          "published_at": "2026-12-06T17:33:59Z",
+          "url": "https://finnhub.io/api/news?id=32fc236654bbd696906a928695ebff7869154360ecb378df830f7595d9e07b96",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
-          "headline": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
+          "headline": "Microsoft Trades at 18x and Apple at 33x. Bloomberg Intelligence Says “the Delta Is Just Too Wide”",
           "source": "Yahoo",
-          "published_at": "2026-12-05T20:19:47Z",
-          "url": "https://finnhub.io/api/news?id=8b33b1cab352dc4b3b969f32ba077327b85aaf842e685bdb6a19a88b40e03915",
+          "published_at": "2026-12-06T16:36:52Z",
+          "url": "https://finnhub.io/api/news?id=d0b8a784687e95bb79dd6f6ad146b2a08a9a4495dffc359dffbd69445eece772",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -380,15 +380,15 @@
     },
     {
       "schema_version": 1,
-      "signal_id": "2026-12-06-NVDA-WATCH-002",
+      "signal_id": "2026-12-07-NVDA-WATCH-001",
       "ticker": "NVDA",
       "type": "WATCH",
       "grade": "B",
       "entry_score": 62.08,
-      "as_of": "2026-12-06",
-      "data_cutoff_at": "2026-12-06T12:50:00Z",
-      "signal_published_at": "2026-12-06T13:53:32Z",
-      "signal_published_planned_at": "2026-12-06T12:52:11Z",
+      "as_of": "2026-12-07",
+      "data_cutoff_at": "2026-12-06T22:00:00Z",
+      "signal_published_at": "2026-12-06T22:40:41Z",
+      "signal_published_planned_at": "2026-12-06T22:02:11Z",
       "order_cutoff_at": "2026-12-07T14:25:00Z",
       "target_session": "2026-12-07",
       "generated_price": 138.80999755859375,
@@ -489,11 +489,11 @@
       "track": "quant_only",
       "veto": [],
       "params_version": "params_v001",
-      "snapshot_id": "sha256:ac2e02d9a6b4e37cbd0baf7fede0ba13ea0ad56e317cffa543586c7ae5b0ff2a",
-      "code_commit": "b256e44",
-      "revision": 2,
-      "supersedes": "2026-12-06-NVDA-WATCH-001",
-      "inputs_hash": "sha256:8bcc52ddab80af93a8c4e71930319024aea0a7701aa9419f8b600a1ca079c7da",
+      "snapshot_id": "sha256:44946fc3ed3dae2d20aaa7e0a4f26a70accc9f7f5f0b0f356c1425ea6f4dcee9",
+      "code_commit": "fa0c952",
+      "revision": 1,
+      "supersedes": null,
+      "inputs_hash": "sha256:05821d1c2128a59c333ea266cb6a91ed8d12ca981ae18b0450d5c466346484de",
       "trade_grade": "WATCH",
       "components": {
         "quality": 77.54,
@@ -518,7 +518,7 @@
         "regime_sample_n": 0,
         "regime_sample_min_n": 30,
         "regime_sample_horizon": "3m",
-        "matured_as_of": "2026-12-06",
+        "matured_as_of": "2026-12-07",
         "regime_sample_source": "ledger_records"
       },
       "regime": "risk_on",
@@ -575,6 +575,24 @@
       "news_state": "not_read",
       "news": [
         {
+          "headline": "Stock Futures, 23-Hour Trading, the Fed, Nvidia’s Huang, and Much More",
+          "source": "Barrons.com",
+          "published_at": "2026-12-06T21:04:00Z",
+          "url": "https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0?siteid=yhoof2&yptr=yahoo",
+          "impact": null,
+          "durability": null,
+          "quote_verified": null
+        },
+        {
+          "headline": "Jensen Huang's Washington disaster could become Nvidia investors' nightmare",
+          "source": "Yahoo",
+          "published_at": "2026-12-06T13:00:00Z",
+          "url": "https://finnhub.io/api/news?id=1c9961b1e36d7020dc05e2fa2da7daf6a99f904d6e24a626d72ab0bc1b55c878",
+          "impact": null,
+          "durability": null,
+          "quote_verified": null
+        },
+        {
           "headline": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
           "source": "Yahoo",
           "published_at": "2026-12-06T11:08:00Z",
@@ -597,24 +615,6 @@
           "source": "Yahoo",
           "published_at": "2026-12-04T22:52:09Z",
           "url": "https://finnhub.io/api/news?id=33576907d4838ddaf8218c6c647ad317f4a3a7b4ecf59f4d6c20a2ea12fd7e68",
-          "impact": null,
-          "durability": null,
-          "quote_verified": null
-        },
-        {
-          "headline": "Most-Active Stocks Today: POLA, ABTS and NVDA Lead Volume",
-          "source": "ChartMill",
-          "published_at": "2026-12-04T19:00:28Z",
-          "url": "https://finnhub.io/api/news?id=870810d9385326557fb98f0ae6c9db03ef53b763f78a53e0a280636543bfc097",
-          "impact": null,
-          "durability": null,
-          "quote_verified": null
-        },
-        {
-          "headline": "NVDA Stock Drops After-Hours: Nvidia’s Jensen Huang On Another Capitol Hill Hot Seat Next Week",
-          "source": "Yahoo",
-          "published_at": "2026-12-05T00:51:22Z",
-          "url": "https://finnhub.io/api/news?id=2778508ad43a85992c85ada42c8bc8f94766f5d4c219583ddfc271107da6f8af",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -688,15 +688,15 @@
     },
     {
       "schema_version": 1,
-      "signal_id": "2026-12-06-ADBE-WATCH-002",
+      "signal_id": "2026-12-07-ADBE-WATCH-001",
       "ticker": "ADBE",
       "type": "WATCH",
       "grade": "B",
       "entry_score": 64.89,
-      "as_of": "2026-12-06",
-      "data_cutoff_at": "2026-12-06T12:50:00Z",
-      "signal_published_at": "2026-12-06T13:53:32Z",
-      "signal_published_planned_at": "2026-12-06T12:52:11Z",
+      "as_of": "2026-12-07",
+      "data_cutoff_at": "2026-12-06T22:00:00Z",
+      "signal_published_at": "2026-12-06T22:40:41Z",
+      "signal_published_planned_at": "2026-12-06T22:02:11Z",
       "order_cutoff_at": "2026-12-07T14:25:00Z",
       "target_session": "2026-12-07",
       "generated_price": 218.60000610351562,
@@ -797,11 +797,11 @@
       "track": "quant_only",
       "veto": [],
       "params_version": "params_v001",
-      "snapshot_id": "sha256:ac2e02d9a6b4e37cbd0baf7fede0ba13ea0ad56e317cffa543586c7ae5b0ff2a",
-      "code_commit": "b256e44",
-      "revision": 2,
-      "supersedes": "2026-12-06-ADBE-WATCH-001",
-      "inputs_hash": "sha256:8bcc52ddab80af93a8c4e71930319024aea0a7701aa9419f8b600a1ca079c7da",
+      "snapshot_id": "sha256:44946fc3ed3dae2d20aaa7e0a4f26a70accc9f7f5f0b0f356c1425ea6f4dcee9",
+      "code_commit": "fa0c952",
+      "revision": 1,
+      "supersedes": null,
+      "inputs_hash": "sha256:05821d1c2128a59c333ea266cb6a91ed8d12ca981ae18b0450d5c466346484de",
       "trade_grade": "WATCH",
       "components": {
         "quality": 85.0,
@@ -826,7 +826,7 @@
         "regime_sample_n": 0,
         "regime_sample_min_n": 30,
         "regime_sample_horizon": "3m",
-        "matured_as_of": "2026-12-06",
+        "matured_as_of": "2026-12-07",
         "regime_sample_source": "ledger_records"
       },
       "regime": "risk_on",
@@ -892,10 +892,10 @@
           "quote_verified": null
         },
         {
-          "headline": "Michael Burry Adds BBW Stock After Earnings Crash: Compares Toy Retailer To Adobe, Lululemon",
+          "headline": "What To Expect In Markets This Week: AVGO, GME, ADBE, LULU, COST Earnings, Fed Meeting, CPI And More",
           "source": "Yahoo",
-          "published_at": "2026-12-04T18:50:01Z",
-          "url": "https://finnhub.io/api/news?id=53039ab165926449e2ed98abb19905d76a869bb82d502b0d5e7ea8d8a0fd57a8",
+          "published_at": "2026-12-06T14:21:18Z",
+          "url": "https://finnhub.io/api/news?id=85bf0015f30c10c613ba02082af095accb8d65f454193d43ff0dbc84bb32484d",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -995,15 +995,15 @@
     },
     {
       "schema_version": 1,
-      "signal_id": "2026-12-06-GOOGL-WATCH-002",
+      "signal_id": "2026-12-07-GOOGL-WATCH-001",
       "ticker": "GOOGL",
       "type": "WATCH",
       "grade": "B",
       "entry_score": 61.76,
-      "as_of": "2026-12-06",
-      "data_cutoff_at": "2026-12-06T12:50:00Z",
-      "signal_published_at": "2026-12-06T13:53:32Z",
-      "signal_published_planned_at": "2026-12-06T12:52:11Z",
+      "as_of": "2026-12-07",
+      "data_cutoff_at": "2026-12-06T22:00:00Z",
+      "signal_published_at": "2026-12-06T22:40:41Z",
+      "signal_published_planned_at": "2026-12-06T22:02:11Z",
       "order_cutoff_at": "2026-12-07T14:25:00Z",
       "target_session": "2026-12-07",
       "generated_price": 285.3900146484375,
@@ -1104,11 +1104,11 @@
       "track": "quant_only",
       "veto": [],
       "params_version": "params_v001",
-      "snapshot_id": "sha256:ac2e02d9a6b4e37cbd0baf7fede0ba13ea0ad56e317cffa543586c7ae5b0ff2a",
-      "code_commit": "b256e44",
-      "revision": 2,
-      "supersedes": "2026-12-06-GOOGL-WATCH-001",
-      "inputs_hash": "sha256:8bcc52ddab80af93a8c4e71930319024aea0a7701aa9419f8b600a1ca079c7da",
+      "snapshot_id": "sha256:44946fc3ed3dae2d20aaa7e0a4f26a70accc9f7f5f0b0f356c1425ea6f4dcee9",
+      "code_commit": "fa0c952",
+      "revision": 1,
+      "supersedes": null,
+      "inputs_hash": "sha256:05821d1c2128a59c333ea266cb6a91ed8d12ca981ae18b0450d5c466346484de",
       "trade_grade": "WATCH",
       "components": {
         "quality": 90.55,
@@ -1133,7 +1133,7 @@
         "regime_sample_n": 0,
         "regime_sample_min_n": 30,
         "regime_sample_horizon": "3m",
-        "matured_as_of": "2026-12-06",
+        "matured_as_of": "2026-12-07",
         "regime_sample_source": "ledger_records"
       },
       "regime": "risk_on",
@@ -1190,19 +1190,19 @@
       "news_state": "not_read",
       "news": [
         {
-          "headline": "Rep. William Keating Sells Alphabet Stake, Selling Up To $50,000 Of GOOGL",
-          "source": "Benzinga",
-          "published_at": "2026-12-04T11:45:15Z",
-          "url": "https://finnhub.io/api/news?id=da79d565428b377beacfbb2c84e8009cd4cb27016f479730159230df99c9db41",
+          "headline": "What Is Alphabet (GOOGL) Turning Google Search Into By 2027?",
+          "source": "Yahoo",
+          "published_at": "2026-12-06T21:10:28Z",
+          "url": "https://finnhub.io/api/news?id=ab1fb05b85b56296e2e60838572d52f00552bf8205508ba1f9796c40894f9022",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
-          "headline": "Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?",
-          "source": "Yahoo",
-          "published_at": "2026-12-03T20:14:39Z",
-          "url": "https://finnhub.io/api/news?id=92038b706f9b764495d82017bfa7c1d1f167156be973c393408bab5814817bb7",
+          "headline": "Rep. William Keating Sells Alphabet Stake, Selling Up To $50,000 Of GOOGL",
+          "source": "Benzinga",
+          "published_at": "2026-12-04T11:45:15Z",
+          "url": "https://finnhub.io/api/news?id=da79d565428b377beacfbb2c84e8009cd4cb27016f479730159230df99c9db41",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -1302,15 +1302,15 @@
     },
     {
       "schema_version": 1,
-      "signal_id": "2026-12-06-META-WATCH-002",
+      "signal_id": "2026-12-07-META-WATCH-001",
       "ticker": "META",
       "type": "WATCH",
       "grade": "C",
       "entry_score": 58.84,
-      "as_of": "2026-12-06",
-      "data_cutoff_at": "2026-12-06T12:50:00Z",
-      "signal_published_at": "2026-12-06T13:53:32Z",
-      "signal_published_planned_at": "2026-12-06T12:52:11Z",
+      "as_of": "2026-12-07",
+      "data_cutoff_at": "2026-12-06T22:00:00Z",
+      "signal_published_at": "2026-12-06T22:40:41Z",
+      "signal_published_planned_at": "2026-12-06T22:02:11Z",
       "order_cutoff_at": "2026-12-07T14:25:00Z",
       "target_session": "2026-12-07",
       "generated_price": 625.7000122070312,
@@ -1397,11 +1397,11 @@
       "track": "quant_only",
       "veto": [],
       "params_version": "params_v001",
-      "snapshot_id": "sha256:ac2e02d9a6b4e37cbd0baf7fede0ba13ea0ad56e317cffa543586c7ae5b0ff2a",
-      "code_commit": "b256e44",
-      "revision": 2,
-      "supersedes": "2026-12-06-META-WATCH-001",
-      "inputs_hash": "sha256:8bcc52ddab80af93a8c4e71930319024aea0a7701aa9419f8b600a1ca079c7da",
+      "snapshot_id": "sha256:44946fc3ed3dae2d20aaa7e0a4f26a70accc9f7f5f0b0f356c1425ea6f4dcee9",
+      "code_commit": "fa0c952",
+      "revision": 1,
+      "supersedes": null,
+      "inputs_hash": "sha256:05821d1c2128a59c333ea266cb6a91ed8d12ca981ae18b0450d5c466346484de",
       "trade_grade": "WATCH",
       "components": {
         "quality": 89.77,
@@ -1425,7 +1425,7 @@
         "regime_sample_n": 0,
         "regime_sample_min_n": 30,
         "regime_sample_horizon": "3m",
-        "matured_as_of": "2026-12-06",
+        "matured_as_of": "2026-12-07",
         "regime_sample_source": "ledger_records"
       },
       "regime": "risk_on",
@@ -1482,46 +1482,46 @@
       "news_state": "not_read",
       "news": [
         {
-          "headline": "Meta Platforms Has Been Dead Money This Year. Here's Why You Should Buy the Dip.",
+          "headline": "Meta (META) Charged By EU Over Digital Services Act Scam Ads",
           "source": "Yahoo",
-          "published_at": "2026-12-05T18:50:02Z",
-          "url": "https://finnhub.io/api/news?id=4edc62336d595ae6306030da7db6c68ead00430e7cdefb3562acca8628c8a5bf",
+          "published_at": "2026-12-06T20:06:04Z",
+          "url": "https://finnhub.io/api/news?id=e8a2177ab84cf1540e86e0e89de95c00af41bb6187c7285d30cbb04c9c846319",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
           "headline": "Anthropic Is Now Worth More Than Meta Platforms. Here's the Better Buy for 2027.",
-          "source": "Motley Fool",
+          "source": "Yahoo",
           "published_at": "2026-12-06T11:50:02Z",
-          "url": "https://www.fool.com/investing/2026/12/06/anthropic-is-now-worth-more-than-meta-platforms-here-s-the-better-buy-for-2027/",
+          "url": "https://finnhub.io/api/news?id=8401604e2bb548e0dd74c92c217bed35037ff516ce05edc80145ca87be69ac4c",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
-          "headline": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why",
+          "headline": "Anthropic Just Overtook Meta in Market Value. One Posted an Operating Loss. Time to Buy Meta?",
           "source": "Yahoo",
-          "published_at": "2026-12-03T21:45:03Z",
-          "url": "https://finnhub.io/api/news?id=b87da06afcc95c2ba06d79591879ad8333cb1d8d2788dd31214016385c4c422d",
-          "impact": null,
-          "durability": null,
-          "quote_verified": null
-        },
-        {
-          "headline": "Meta Platforms (META) Nears Multibillion Dollar AI Chip Leasing Deals",
-          "source": "Yahoo",
-          "published_at": "2026-12-03T19:07:56Z",
-          "url": "https://finnhub.io/api/news?id=e3976149cf11da6d18b7e8a572037cfb560eeb599cd845ceee43cd2250feee17",
+          "published_at": "2026-12-06T16:05:32Z",
+          "url": "https://finnhub.io/api/news?id=a4b4936c029d7452969d780ebc01e43f5c681e794fdefa145153b3178ed4064a",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
           "headline": "Follow the Smart Money: Billionaire Investor George Soros Was Recently Buying These 4 AI Stocks",
-          "source": "Motley Fool",
+          "source": "Yahoo",
           "published_at": "2026-12-06T12:40:02Z",
-          "url": "https://www.fool.com/investing/2026/12/06/follow-the-smart-money-billionaire-investor-george-soros-was-recently-buying-these-4-ai-stocks/",
+          "url": "https://finnhub.io/api/news?id=473645125790e167d5f07ab0f0167329ebd380dac370fd121fdfd15c4d36e2a5",
+          "impact": null,
+          "durability": null,
+          "quote_verified": null
+        },
+        {
+          "headline": "Meta Platforms (NASDAQ:META) Fits the GARP Growth-at-a-Reasonable-Price Profile",
+          "source": "ChartMill",
+          "published_at": "2026-12-05T13:00:32Z",
+          "url": "https://finnhub.io/api/news?id=07813543c004f3d6cac5763087118bb953e7debba5ecc723211610c4a4e0ab5f",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -2131,9 +2131,9 @@
     "macro_ingest": {
       "policy": "cutoff_vintage_point_query",
       "mode": "live",
-      "data_cutoff_at": "2026-12-06T12:50:00Z",
-      "inputs_ingested_at": "2026-12-06T13:52:49.396387Z",
-      "lag_seconds": 3769.4,
+      "data_cutoff_at": "2026-12-06T22:00:00Z",
+      "inputs_ingested_at": "2026-12-06T22:39:52.827783Z",
+      "lag_seconds": 2392.8,
       "after_cutoff": true,
       "available_at_source": "vintage_point_query",
       "vintage": "2026-12-05",
@@ -6321,24 +6321,23 @@
       "regime": "risk_on",
       "n": 0,
       "min_n": 30,
-      "matured_as_of": "2026-12-06",
+      "matured_as_of": "2026-12-07",
       "horizon": "3m",
       "reason": null,
       "counts": {
-        "records": 148,
+        "records": 153,
         "matured": 0,
         "duplicate": 0,
         "no_regime": 28,
-        "not_matured": 120,
+        "not_matured": 125,
         "no_price": 0
       }
     },
     "snapshot": {
-      "id": "sha256:ac2e02d9a6b4e37cbd0baf7fede0ba13ea0ad56e317cffa543586c7ae5b0ff2a",
+      "id": "sha256:44946fc3ed3dae2d20aaa7e0a4f26a70accc9f7f5f0b0f356c1425ea6f4dcee9",
       "state": "created",
-      "inputs_hash": "sha256:8bcc52ddab80af93a8c4e71930319024aea0a7701aa9419f8b600a1ca079c7da"
-    },
-    "supersession_cancellations": 0
+      "inputs_hash": "sha256:05821d1c2128a59c333ea266cb6a91ed8d12ca981ae18b0450d5c466346484de"
+    }
   },
   "charts": {
     "AAPL": {
@@ -10941,14 +10940,14 @@
       ]
     }
   },
-  "next_trading_day": "2026-12-07",
+  "next_trading_day": "2026-12-08",
   "watchlist_source": "data/watchlist/current.json",
-  "run_started_at": "2026-12-06T13:52:16Z",
-  "inputs_hash": "sha256:8bcc52ddab80af93a8c4e71930319024aea0a7701aa9419f8b600a1ca079c7da",
+  "run_started_at": "2026-12-06T22:39:20Z",
+  "inputs_hash": "sha256:05821d1c2128a59c333ea266cb6a91ed8d12ca981ae18b0450d5c466346484de",
   "ledger_summary": {
     "schema_version": 1,
-    "as_of": "2026-12-06",
-    "n_signals": 67,
+    "as_of": "2026-12-07",
+    "n_signals": 72,
     "n_graded_3m": 0,
     "accuracy": {
       "label_ko": "신호 정확도",
@@ -11159,7 +11158,7 @@
       "verdict": "보류",
       "reason_ko": "지표 2개 계산 불가(net_after_cost, tail_loss) — 판정 보류(4.7.3)",
       "n_eff": 0,
-      "n_records": 153,
+      "n_records": 158,
       "n_eligible": 0,
       "metrics": [
         {
@@ -11168,7 +11167,7 @@
           "value": 0,
           "threshold": "≥ 15",
           "pass": false,
-          "note_ko": "체결·3개월 만기 0개(발행 신호 153건 중 유효 0건)"
+          "note_ko": "체결·3개월 만기 0개(발행 신호 158건 중 유효 0건)"
         },
         {
           "key": "net_after_cost",
@@ -13964,7 +13963,7 @@
     },
     "debate": {
       "status": "ok",
-      "generated_at": "2026-12-06T13:53:32Z",
+      "generated_at": "2026-12-06T22:40:41Z",
       "counts": {
         "reports": 62,
         "eligible": 62,
@@ -14012,52 +14011,52 @@
       "retry_pending": [],
       "events": [
         {
-          "event_key": "debate_recommended:2026-12-06-MSFT-WATCH-002",
+          "event_key": "debate_recommended:2026-12-07-MSFT-WATCH-001",
           "type": "debate_recommended",
           "severity": "info",
           "message_ko": "MSFT 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
           "ticker": "MSFT",
-          "signal_id": "2026-12-06-MSFT-WATCH-002"
+          "signal_id": "2026-12-07-MSFT-WATCH-001"
         },
         {
-          "event_key": "debate_recommended:2026-12-06-NVDA-WATCH-002",
+          "event_key": "debate_recommended:2026-12-07-NVDA-WATCH-001",
           "type": "debate_recommended",
           "severity": "info",
           "message_ko": "NVDA 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
           "ticker": "NVDA",
-          "signal_id": "2026-12-06-NVDA-WATCH-002"
+          "signal_id": "2026-12-07-NVDA-WATCH-001"
         },
         {
-          "event_key": "debate_recommended:2026-12-06-ADBE-WATCH-002",
+          "event_key": "debate_recommended:2026-12-07-ADBE-WATCH-001",
           "type": "debate_recommended",
           "severity": "info",
           "message_ko": "ADBE 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
           "ticker": "ADBE",
-          "signal_id": "2026-12-06-ADBE-WATCH-002"
+          "signal_id": "2026-12-07-ADBE-WATCH-001"
         },
         {
-          "event_key": "debate_recommended:2026-12-06-GOOGL-WATCH-002",
+          "event_key": "debate_recommended:2026-12-07-GOOGL-WATCH-001",
           "type": "debate_recommended",
           "severity": "info",
           "message_ko": "GOOGL 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
           "ticker": "GOOGL",
-          "signal_id": "2026-12-06-GOOGL-WATCH-002"
+          "signal_id": "2026-12-07-GOOGL-WATCH-001"
         },
         {
-          "event_key": "debate_recommended:2026-12-06-META-WATCH-002",
+          "event_key": "debate_recommended:2026-12-07-META-WATCH-001",
           "type": "debate_recommended",
           "severity": "info",
           "message_ko": "META 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
           "ticker": "META",
-          "signal_id": "2026-12-06-META-WATCH-002"
+          "signal_id": "2026-12-07-META-WATCH-001"
         }
       ]
     }
   },
   "target_session": "2026-12-07",
-  "signal_published_planned_at": "2026-12-06T12:52:11Z",
+  "signal_published_planned_at": "2026-12-06T22:02:11Z",
   "portfolio": {
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-07",
     "cash_pct": 1.0,
     "invested_pct": 0.0,
     "avg_exposure": 0.0,
@@ -14066,7 +14065,7 @@
   },
   "debate": {
     "status": "ok",
-    "generated_at": "2026-12-06T13:53:32Z",
+    "generated_at": "2026-12-06T22:40:41Z",
     "counts": {
       "reports": 62,
       "eligible": 62,
@@ -14084,9 +14083,9 @@
     "positions_open": 0,
     "tranches_pending": 0,
     "data_status": "ok",
-    "last_attempt_at": "2026-12-06T13:53:39Z",
-    "last_success_at": "2026-12-06T13:53:39Z",
-    "data_cutoff_at": "2026-12-06T12:50:00Z",
+    "last_attempt_at": "2026-12-06T22:40:55Z",
+    "last_success_at": "2026-12-06T22:40:55Z",
+    "data_cutoff_at": "2026-12-06T22:00:00Z",
     "target_session": "2026-12-07",
     "outage_id": null
   },
@@ -14094,7 +14093,7 @@
     "verdict": "보류",
     "reason_ko": "지표 2개 계산 불가(net_after_cost, tail_loss) — 판정 보류(4.7.3)",
     "n_eff": 0,
-    "n_records": 153,
+    "n_records": 158,
     "n_eligible": 0,
     "metrics": [
       {
@@ -14103,7 +14102,7 @@
         "value": 0,
         "threshold": "≥ 15",
         "pass": false,
-        "note_ko": "체결·3개월 만기 0개(발행 신호 153건 중 유효 0건)"
+        "note_ko": "체결·3개월 만기 0개(발행 신호 158건 중 유효 0건)"
       },
       {
         "key": "net_after_cost",
@@ -14132,7 +14131,7 @@
     ]
   },
   "prices_as_of": "2026-12-04",
-  "publish_lag_seconds": 7.5,
+  "publish_lag_seconds": 14.2,
   "published_after_order_cutoff": false,
   "notifications": {
     "n_new": 5,
@@ -14142,44 +14141,44 @@
     "retry_pending": [],
     "events": [
       {
-        "event_key": "debate_recommended:2026-12-06-MSFT-WATCH-002",
+        "event_key": "debate_recommended:2026-12-07-MSFT-WATCH-001",
         "type": "debate_recommended",
         "severity": "info",
         "message_ko": "MSFT 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
         "ticker": "MSFT",
-        "signal_id": "2026-12-06-MSFT-WATCH-002"
+        "signal_id": "2026-12-07-MSFT-WATCH-001"
       },
       {
-        "event_key": "debate_recommended:2026-12-06-NVDA-WATCH-002",
+        "event_key": "debate_recommended:2026-12-07-NVDA-WATCH-001",
         "type": "debate_recommended",
         "severity": "info",
         "message_ko": "NVDA 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
         "ticker": "NVDA",
-        "signal_id": "2026-12-06-NVDA-WATCH-002"
+        "signal_id": "2026-12-07-NVDA-WATCH-001"
       },
       {
-        "event_key": "debate_recommended:2026-12-06-ADBE-WATCH-002",
+        "event_key": "debate_recommended:2026-12-07-ADBE-WATCH-001",
         "type": "debate_recommended",
         "severity": "info",
         "message_ko": "ADBE 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
         "ticker": "ADBE",
-        "signal_id": "2026-12-06-ADBE-WATCH-002"
+        "signal_id": "2026-12-07-ADBE-WATCH-001"
       },
       {
-        "event_key": "debate_recommended:2026-12-06-GOOGL-WATCH-002",
+        "event_key": "debate_recommended:2026-12-07-GOOGL-WATCH-001",
         "type": "debate_recommended",
         "severity": "info",
         "message_ko": "GOOGL 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
         "ticker": "GOOGL",
-        "signal_id": "2026-12-06-GOOGL-WATCH-002"
+        "signal_id": "2026-12-07-GOOGL-WATCH-001"
       },
       {
-        "event_key": "debate_recommended:2026-12-06-META-WATCH-002",
+        "event_key": "debate_recommended:2026-12-07-META-WATCH-001",
         "type": "debate_recommended",
         "severity": "info",
         "message_ko": "META 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
         "ticker": "META",
-        "signal_id": "2026-12-06-META-WATCH-002"
+        "signal_id": "2026-12-07-META-WATCH-001"
       }
     ]
   }
