@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T07:26:22.587644Z",
-  "data_cutoff_at": "2026-12-07T22:00:00Z",
-  "signal_published_at": "2026-12-08T07:26:19Z",
-  "order_cutoff_at": "2026-12-08T14:25:00Z",
-  "as_of": "2026-12-08",
+  "generated_at": "2026-12-08T23:51:00.861095Z",
+  "data_cutoff_at": "2026-12-09T12:50:00Z",
+  "signal_published_at": "2026-12-09T12:52:11Z",
+  "order_cutoff_at": "2026-12-09T14:25:00Z",
+  "as_of": "2026-12-09",
   "params_version": "params_v001",
-  "snapshot_id": "sha256:f8f553b40b59e1c64cb853675588d34f01de99ae48157f82a156fe90de8f2954",
-  "code_commit": "04e00df",
+  "snapshot_id": "sha256:8bb3c7bd6b68f567e3388d9ef7a5e81517650bb34f83d06c13a95387cf19a6d8",
+  "code_commit": "98e7d49",
   "status": "normal",
-  "mode": "postclose",
+  "mode": "premarket",
   "source": "live",
   "regime": {
     "regime": "neutral",
@@ -18,10 +18,10 @@
       "t10y2y": "risk_on",
       "credit": "neutral",
       "volatility": "neutral",
-      "dollar": "neutral"
+      "dollar": "risk_off"
     },
     "votes_risk_on": 2,
-    "votes_risk_off": 0,
+    "votes_risk_off": 1,
     "inputs_missing": [],
     "verified": true,
     "extreme": false,
@@ -34,7 +34,7 @@
     "regime": "neutral",
     "n": 0,
     "min_n": 30,
-    "matured_as_of": "2026-12-08",
+    "matured_as_of": "2026-12-09",
     "horizon": "3m",
     "source": "ledger_records",
     "reason": null,
@@ -53,23 +53,23 @@
       }
     },
     "counts": {
-      "records": 161,
+      "records": 164,
       "matured": 0,
       "duplicate": 0,
       "no_regime": 28,
-      "not_matured": 133,
+      "not_matured": 136,
       "no_price": 0
     }
   },
   "ingest": {
     "policy": "cutoff_vintage_point_query",
     "mode": "live",
-    "data_cutoff_at": "2026-12-07T22:00:00Z",
-    "inputs_ingested_at": "2026-12-08T07:25:40.137445Z",
-    "lag_seconds": 33940.1,
-    "after_cutoff": true,
+    "data_cutoff_at": "2026-12-09T12:50:00Z",
+    "inputs_ingested_at": "2026-12-08T23:50:19.307808Z",
+    "lag_seconds": -46780.7,
+    "after_cutoff": false,
     "available_at_source": "vintage_point_query",
-    "vintage": "2026-12-06",
+    "vintage": "2026-12-08",
     "cutoff_filter": "available_at <= data_cutoff_at",
     "series_dropped": [],
     "replay": false
@@ -77,59 +77,59 @@
   "signals": [
     {
       "schema_version": 1,
-      "signal_id": "2026-12-08-MSFT-WATCH-002",
+      "signal_id": "2026-12-09-MSFT-WATCH-001",
       "ticker": "MSFT",
       "type": "WATCH",
       "grade": "B",
-      "entry_score": 57.51,
-      "as_of": "2026-12-08",
-      "data_cutoff_at": "2026-12-07T22:00:00Z",
-      "signal_published_at": "2026-12-08T07:26:19Z",
-      "signal_published_planned_at": "2026-12-07T22:02:11Z",
-      "order_cutoff_at": "2026-12-08T14:25:00Z",
-      "target_session": "2026-12-08",
-      "generated_price": 458.57000732421875,
+      "entry_score": 55.04,
+      "as_of": "2026-12-09",
+      "data_cutoff_at": "2026-12-09T12:50:00Z",
+      "signal_published_at": "2026-12-09T12:52:11Z",
+      "signal_published_planned_at": "2026-12-09T12:52:11Z",
+      "order_cutoff_at": "2026-12-09T14:25:00Z",
+      "target_session": "2026-12-09",
+      "generated_price": 476.8800048828125,
       "quant_intent": "no_action",
       "entry_plan": [
         {
           "tranche": 1,
           "weight": 0.4,
-          "price_ref": 458.57,
+          "price_ref": 476.88,
           "provisional": true
         },
         {
           "tranche": 2,
           "weight": 0.3,
-          "price_ref": 426.47,
+          "price_ref": 443.5,
           "provisional": true
         },
         {
           "tranche": 3,
           "weight": 0.3,
-          "price_ref": 394.37,
+          "price_ref": 410.12,
           "provisional": true,
           "active": false,
           "note": "잠정 손절가보다 낮아 손절선 밖 → 1차 체결가로 재확인"
         }
       ],
       "target_band": {
-        "lo": 344.7466,
-        "hi": 401.6583,
+        "lo": 356.8148,
+        "hi": 416.8474,
         "horizon_td": 63,
         "basis": "base_price",
-        "base_price": 458.57000732421875,
-        "r_lo": -0.248214,
-        "r_hi": -0.124107,
+        "base_price": 476.8800048828125,
+        "r_lo": -0.251772,
+        "r_hi": -0.125886,
         "defensive": true,
         "return_base": "base_price",
-        "base_bar_date": "2026-12-07"
+        "base_bar_date": "2026-12-08"
       },
-      "expected_mdd": -0.1775,
+      "expected_mdd": -0.1828,
       "invalidation": {
-        "price": 434.0,
+        "price": 434.45,
         "reason": "200일선 −3% 이탈 + ROIC<WACC"
       },
-      "thesis_ko": "IV 대비 244% 프리미엄(안전마진 -244%) · RSI 32",
+      "thesis_ko": "IV 대비 256% 프리미엄(안전마진 -256%) · RSI 42",
       "evidence": [
         {
           "type": "fundamental",
@@ -169,7 +169,7 @@
       "investor_scores": {
         "buffett": -35.5,
         "graham": -30.5,
-        "lynch": 63.0,
+        "lynch": 57.8,
         "druckenmiller": 0.0
       },
       "conflict": true,
@@ -186,18 +186,18 @@
       "track": "quant_only",
       "veto": [],
       "params_version": "params_v001",
-      "snapshot_id": "sha256:f8f553b40b59e1c64cb853675588d34f01de99ae48157f82a156fe90de8f2954",
-      "code_commit": "04e00df",
-      "revision": 2,
-      "supersedes": "2026-12-08-MSFT-WATCH-001",
-      "inputs_hash": "sha256:64eff275b18a013141cef854bf0c6b41356d179733f216664c5aa49ab05c818d",
+      "snapshot_id": "sha256:8bb3c7bd6b68f567e3388d9ef7a5e81517650bb34f83d06c13a95387cf19a6d8",
+      "code_commit": "98e7d49",
+      "revision": 1,
+      "supersedes": null,
+      "inputs_hash": "sha256:a913ebf6e3656295ea055985ffe60032fd23c33845bc11dcbde6d3a1b08ed123",
       "trade_grade": "WATCH",
       "components": {
         "quality": 82.43,
         "valuation": 0.0,
-        "timing": 85.66,
+        "timing": 74.62,
         "macro": 50.0,
-        "growth": 81.48
+        "growth": 78.89
       },
       "debate_structural_risk": null,
       "debate_risk_gate_applied": false,
@@ -215,56 +215,56 @@
         "regime_sample_n": 0,
         "regime_sample_min_n": 30,
         "regime_sample_horizon": "3m",
-        "matured_as_of": "2026-12-08",
+        "matured_as_of": "2026-12-09",
         "regime_sample_source": "ledger_records"
       },
       "regime": "neutral",
       "regime_verified": true,
       "debate_advice": null,
       "valuation": {
-        "iv_low": 113.3562,
-        "iv_median": 133.3603,
-        "iv_high": 153.3643,
-        "price": 458.57,
-        "margin": -2.4386,
+        "iv_low": 113.761,
+        "iv_median": 133.8364,
+        "iv_high": 153.9119,
+        "price": 476.88,
+        "margin": -2.5632,
         "iv_band_basis": "bear_bull",
         "median_method": "epv",
         "methods": {
-          "dcf_base": 108.962,
-          "epv": 133.3603,
+          "dcf_base": 109.4814,
+          "epv": 133.8364,
           "graham": 154.8127
         },
-        "iv_dcf_bear": 108.962,
-        "iv_dcf_bull": 108.962,
+        "iv_dcf_bear": 109.4814,
+        "iv_dcf_bull": 109.4814,
         "fcff_normalized": 58139.4877,
         "growth": 0.0,
         "growth_basis": "fcff_cagr",
         "net_debt": -36549.0,
-        "wacc_valuation": 0.0939,
+        "wacc_valuation": 0.0936,
         "v_confidence": "B",
         "v_confidence_reason": null,
         "v_penalties": 10.0,
         "v_penalty_dcf": 0.0,
         "v_penalty_hist": 10.0,
         "dcf_sensitivity": 0.0,
-        "ev_ebit_percentile": 6.61,
-        "ev_ebit_median_10y": 27.7749,
-        "iv_hist_ev_ebit": 412.725,
-        "hist_divergence": 0.6769,
+        "ev_ebit_percentile": 14.88,
+        "ev_ebit_median_10y": 27.8038,
+        "iv_hist_ev_ebit": 413.1494,
+        "hist_divergence": 0.6761,
         "dcf_dropped": null,
         "v_raw": 0.0,
         "growth_raw_cagr": -0.1319,
         "growth_clipped_to_zero": true,
         "effective_fcff_years": 5,
         "normalization_method": "adjusted",
-        "wacc_sensitivity": 0.1396,
-        "terminal_g_sensitivity": 0.0529,
-        "rate_sensitivity": 0.1396,
-        "hist_divergence_signed": -0.6769,
-        "ev_ebit_current": 21.7807,
+        "wacc_sensitivity": 0.1404,
+        "terminal_g_sensitivity": 0.0532,
+        "rate_sensitivity": 0.1404,
+        "hist_divergence_signed": -0.6761,
+        "ev_ebit_current": 22.6598,
         "ev_ebit_samples": 121,
         "ev_ebit_years": 11,
-        "ev_ebit_window": "2016-12-08~2026-12-07",
+        "ev_ebit_window": "2016-12-09~2026-12-08",
         "ev_ebit_reason": null,
         "minority_interest": 0.0,
         "debt_reporting": "reported"
@@ -272,46 +272,46 @@
       "news_state": "not_read",
       "news": [
         {
-          "headline": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI",
-          "source": "Yahoo",
-          "published_at": "2026-12-07T05:43:33Z",
-          "url": "https://finnhub.io/api/news?id=0cb855f37f58868aa13f697c808450f1a4253573c66b7a229a93d5e287a0b54c",
+          "headline": "Microsoft (MSFT) Urges Congress To Pass A Bipartisan AI Safety Law",
+          "source": "Simply Wall St.",
+          "published_at": "2026-12-08T22:08:27Z",
+          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-urges-congress-pass-220827046.html",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
-          "headline": "Why OpenAI's growth rate is becoming Microsoft's problem",
-          "source": "Yahoo",
-          "published_at": "2026-12-07T15:23:50Z",
-          "url": "https://finnhub.io/api/news?id=9d629938e2ca37dd8e32eea8211f014a827cb18ab7074e72b9bf7b2296a2a9c3",
+          "headline": "Big Tech needs to distribute responsibility of AI safety: Microsoft president",
+          "source": "Yahoo Finance Video",
+          "published_at": "2026-12-08T22:30:00Z",
+          "url": "https://finance.yahoo.com/video/big-tech-needs-distribute-responsibility-223000193.html",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
-          "headline": "Microsoft stock is getting crushed. OpenAI's slowdown may be to blame",
+          "headline": "Chance of an AI accident 'is growing,' Microsoft president explains",
           "source": "Yahoo",
-          "published_at": "2026-12-07T10:52:51Z",
-          "url": "https://finnhub.io/api/news?id=4bed197a99a0f7cc832033edff698f144eeb1c2f870e5982a7c3d6e911a39b95",
+          "published_at": "2026-12-08T21:45:50Z",
+          "url": "https://finnhub.io/api/news?id=cc2dd5bf44500b3c5aac67900af003e5404f8ad3cc6d2a2ea19f665a11e5c46a",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
-          "headline": "Wall Street is getting pickier about the AI build-out. Here's how.",
-          "source": "Yahoo",
-          "published_at": "2026-12-07T21:38:21Z",
-          "url": "https://finnhub.io/api/news?id=acbb204f956315e209e442aa814d5b8af48652cc399cb1486189171b0f6bb2f0",
+          "headline": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
+          "source": "TIKR",
+          "published_at": "2026-12-08T22:35:26Z",
+          "url": "https://www.tikr.com/blog/satya-nadella-says-ai-safety-cant-wait-microsoft-can-afford-rules-that-slow-openai-and-anthropic?ref=yahoofinance&tlnk=yf-261208-vpmmj5rx",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
-          "headline": "Nvidia, OpenAI, Microsoft Reportedly Form New Consortium To Make AI Agents Work Better",
-          "source": "Yahoo",
-          "published_at": "2026-12-07T18:36:49Z",
-          "url": "https://finnhub.io/api/news?id=a46a0cd19eff743454a7533973ad95fb278835d2a7a4f803f6eecf1e46c174c3",
+          "headline": "Anthony Scaramucci Once Called Microsoft's $300 Billion Market Cap 'Ridiculous,' Now Says He 'Knows a Thing or Two About Getting Markets Wrong'",
+          "source": "Benzinga",
+          "published_at": "2026-12-08T22:30:06Z",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/anthony-scaramucci-once-called-microsofts-223006984.html",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -320,37 +320,37 @@
       "filings": [
         {
           "form": "4",
-          "filed_date": "2026-12-01",
-          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000240/xslF345X06/form4.xml",
-          "accession": "0000789019-26-000240",
+          "filed_date": "2026-12-08",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000264/xslF345X06/form4.xml",
+          "accession": "0000789019-26-000264",
           "items": []
         },
         {
           "form": "4",
-          "filed_date": "2026-12-01",
-          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000239/xslF345X06/form4.xml",
-          "accession": "0000789019-26-000239",
-          "items": []
-        },
-        {
-          "form": "PX14A6G",
-          "filed_date": "2026-11-25",
-          "url": "https://www.sec.gov/Archives/edgar/data/789019/000121465926014752/w1125263px14a6g.htm",
-          "accession": "0001214659-26-014752",
+          "filed_date": "2026-12-08",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000263/xslF345X06/form4.xml",
+          "accession": "0000789019-26-000263",
           "items": []
         },
         {
           "form": "4",
-          "filed_date": "2026-11-16",
-          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000236/xslF345X06/form4.xml",
-          "accession": "0000789019-26-000236",
+          "filed_date": "2026-12-08",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000262/xslF345X06/form4.xml",
+          "accession": "0000789019-26-000262",
           "items": []
         },
         {
           "form": "4",
-          "filed_date": "2026-11-12",
-          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000234/xslF345X06/form4.xml",
-          "accession": "0000789019-26-000234",
+          "filed_date": "2026-12-08",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000261/xslF345X06/form4.xml",
+          "accession": "0000789019-26-000261",
+          "items": []
+        },
+        {
+          "form": "4",
+          "filed_date": "2026-12-08",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000260/xslF345X06/form4.xml",
+          "accession": "0000789019-26-000260",
           "items": []
         }
       ],
@@ -359,18 +359,20 @@
         "note_ko": null
       },
       "indicators": {
-        "rsi14": 32.4586,
-        "pct_b": 0.1047,
-        "dma50": 515.5892,
-        "dma200": 447.4254,
-        "atr_pct": 0.0333
+        "rsi14": 42.2957,
+        "pct_b": 0.3085,
+        "dma50": 514.9424,
+        "dma200": 447.8875,
+        "atr_pct": 0.0326
       },
       "gate_summary": {
         "failed": [
-          "B3"
+          "B3",
+          "B4"
         ],
         "reasons": {
-          "B3": "안전마진 -243.9% < 임계 20%"
+          "B3": "안전마진 -256.3% < 임계 20%",
+          "B4": "눌림 조건 0/4 · T 74.62"
         }
       },
       "sizing_note_ko": "주문 범위 밖 — 관찰만(3.4.4)",
@@ -380,59 +382,59 @@
     },
     {
       "schema_version": 1,
-      "signal_id": "2026-12-08-NVDA-WATCH-002",
+      "signal_id": "2026-12-09-NVDA-WATCH-001",
       "ticker": "NVDA",
       "type": "WATCH",
       "grade": "B",
-      "entry_score": 57.99,
-      "as_of": "2026-12-08",
-      "data_cutoff_at": "2026-12-07T22:00:00Z",
-      "signal_published_at": "2026-12-08T07:26:19Z",
-      "signal_published_planned_at": "2026-12-07T22:02:11Z",
-      "order_cutoff_at": "2026-12-08T14:25:00Z",
-      "target_session": "2026-12-08",
-      "generated_price": 130.8699951171875,
+      "entry_score": 58.04,
+      "as_of": "2026-12-09",
+      "data_cutoff_at": "2026-12-09T12:50:00Z",
+      "signal_published_at": "2026-12-09T12:52:11Z",
+      "signal_published_planned_at": "2026-12-09T12:52:11Z",
+      "order_cutoff_at": "2026-12-09T14:25:00Z",
+      "target_session": "2026-12-09",
+      "generated_price": 129.86000061035156,
       "quant_intent": "no_action",
       "entry_plan": [
         {
           "tranche": 1,
           "weight": 0.4,
-          "price_ref": 130.87,
+          "price_ref": 129.86,
           "provisional": true
         },
         {
           "tranche": 2,
           "weight": 0.3,
-          "price_ref": 121.71,
+          "price_ref": 120.77,
           "provisional": true
         },
         {
           "tranche": 3,
           "weight": 0.3,
-          "price_ref": 112.55,
+          "price_ref": 111.68,
           "provisional": true,
           "active": false,
           "note": "잠정 손절가보다 낮아 손절선 밖 → 1차 체결가로 재확인"
         }
       ],
       "target_band": {
-        "lo": 89.9873,
-        "hi": 110.4286,
+        "lo": 89.3308,
+        "hi": 109.5954,
         "horizon_td": 63,
         "basis": "base_price",
-        "base_price": 130.8699951171875,
-        "r_lo": -0.312392,
-        "r_hi": -0.156196,
+        "base_price": 129.86000061035156,
+        "r_lo": -0.312099,
+        "r_hi": -0.15605,
         "defensive": true,
         "return_base": "base_price",
-        "base_bar_date": "2026-12-07"
+        "base_bar_date": "2026-12-08"
       },
       "expected_mdd": -0.2,
       "invalidation": {
-        "price": 195.44,
+        "price": 195.14,
         "reason": "200일선 −3% 이탈 + ROIC<WACC"
       },
-      "thesis_ko": "IV 대비 831% 프리미엄(안전마진 -831%) · RSI 32",
+      "thesis_ko": "IV 대비 823% 프리미엄(안전마진 -823%) · RSI 31",
       "evidence": [
         {
           "type": "fundamental",
@@ -489,16 +491,16 @@
       "track": "quant_only",
       "veto": [],
       "params_version": "params_v001",
-      "snapshot_id": "sha256:f8f553b40b59e1c64cb853675588d34f01de99ae48157f82a156fe90de8f2954",
-      "code_commit": "04e00df",
-      "revision": 2,
-      "supersedes": "2026-12-08-NVDA-WATCH-001",
-      "inputs_hash": "sha256:64eff275b18a013141cef854bf0c6b41356d179733f216664c5aa49ab05c818d",
+      "snapshot_id": "sha256:8bb3c7bd6b68f567e3388d9ef7a5e81517650bb34f83d06c13a95387cf19a6d8",
+      "code_commit": "98e7d49",
+      "revision": 1,
+      "supersedes": null,
+      "inputs_hash": "sha256:a913ebf6e3656295ea055985ffe60032fd23c33845bc11dcbde6d3a1b08ed123",
       "trade_grade": "WATCH",
       "components": {
         "quality": 77.54,
         "valuation": 0.0,
-        "timing": 86.14,
+        "timing": 86.4,
         "macro": 50.0,
         "growth": 100.0
       },
@@ -518,7 +520,7 @@
         "regime_sample_n": 0,
         "regime_sample_min_n": 30,
         "regime_sample_horizon": "3m",
-        "matured_as_of": "2026-12-08",
+        "matured_as_of": "2026-12-09",
         "regime_sample_source": "ledger_records"
       },
       "regime": "neutral",
@@ -528,8 +530,8 @@
         "iv_low": 9.0332,
         "iv_median": 14.0622,
         "iv_high": 21.1801,
-        "price": 130.87,
-        "margin": -8.3065,
+        "price": 129.86,
+        "margin": -8.2347,
         "iv_band_basis": "bear_bull",
         "median_method": "dcf_base",
         "methods": {
@@ -551,23 +553,23 @@
         "v_penalty_hist": 10.0,
         "dcf_sensitivity": 0.277,
         "ev_ebit_percentile": 2.48,
-        "ev_ebit_median_10y": 53.985,
-        "iv_hist_ev_ebit": 72.6985,
-        "hist_divergence": 0.8066,
+        "ev_ebit_median_10y": 55.0328,
+        "iv_hist_ev_ebit": 74.1078,
+        "hist_divergence": 0.8102,
         "dcf_dropped": null,
         "v_raw": 0.0,
         "growth_raw_cagr": 0.9027,
         "growth_clipped_to_zero": false,
         "effective_fcff_years": 5,
         "normalization_method": "adjusted",
-        "wacc_sensitivity": 0.0769,
-        "terminal_g_sensitivity": 0.0234,
-        "rate_sensitivity": 0.0769,
-        "hist_divergence_signed": -0.8066,
-        "ev_ebit_current": 24.5884,
+        "wacc_sensitivity": 0.0773,
+        "terminal_g_sensitivity": 0.0236,
+        "rate_sensitivity": 0.0773,
+        "hist_divergence_signed": -0.8102,
+        "ev_ebit_current": 24.3985,
         "ev_ebit_samples": 121,
         "ev_ebit_years": 11,
-        "ev_ebit_window": "2016-12-08~2026-12-07",
+        "ev_ebit_window": "2016-12-09~2026-12-08",
         "ev_ebit_reason": null,
         "minority_interest": 0.0,
         "debt_reporting": "reported"
@@ -575,46 +577,46 @@
       "news_state": "not_read",
       "news": [
         {
-          "headline": "Why Cerebras is partnering with Nvidia",
-          "source": "Yahoo",
-          "published_at": "2026-12-07T21:29:15Z",
-          "url": "https://finnhub.io/api/news?id=660226f8d6b40c72c965dc9d19b733c02b0d82c86c7a60f8398a797d65e49eb6",
-          "impact": null,
-          "durability": null,
-          "quote_verified": null
-        },
-        {
-          "headline": "Should investors expect Nvidia stock to suffer further?",
+          "headline": "Nvidia needs to make its valuation look cheap again: 3 charts to watch",
           "source": "Yahoo Finance Video",
-          "published_at": "2026-12-07T18:35:48Z",
-          "url": "https://finance.yahoo.com/video/should-investors-expect-nvidia-stock-to-suffer-further-183548105.html",
+          "published_at": "2026-12-08T16:43:20Z",
+          "url": "https://finance.yahoo.com/video/nvidia-needs-to-make-its-valuation-look-cheap-again-3-charts-to-watch-164320874.html",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
-          "headline": "Nvidia's 'secret agreement,' shareholder lawsuit send stock lower",
+          "headline": "How Jensen Huang's testimony contradicted Nvidia's lawyer Tim Teter's",
           "source": "Yahoo",
-          "published_at": "2026-12-07T21:13:22Z",
-          "url": "https://finnhub.io/api/news?id=0323089a7b01e17b3e420d439d5724c8475dc55edb94db83d54c4f55e5054ef1",
+          "published_at": "2026-12-08T15:25:37Z",
+          "url": "https://finnhub.io/api/news?id=dede687ab211257a7f2d43b77fa61edf1e38588e252b50547c7154fafc1ef5fd",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
-          "headline": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms",
+          "headline": "Nvidia's legal headache may only be beginning: Expert",
           "source": "Yahoo",
-          "published_at": "2026-12-07T17:56:47Z",
-          "url": "https://finnhub.io/api/news?id=822b6283b91bb3543c6ad54a6bc325bccba2275a0e653544bcba6d4695c32771",
+          "published_at": "2026-12-08T19:37:26Z",
+          "url": "https://finnhub.io/api/news?id=2509ce47b718b4d118b2810f8336132b63935fcd96a4dbf623f774ef89e917ec",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
-          "headline": "23 hours a day trading, Musk merger off the table, Nvidia's long and rocky road ahead",
-          "source": "Yahoo Finance Video",
-          "published_at": "2026-12-07T18:37:45Z",
-          "url": "https://finance.yahoo.com/video/23-hours-a-day-trading-musk-merger-off-the-table-nvidias-long-and-rocky-road-ahead-183745761.html",
+          "headline": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
+          "source": "Yahoo",
+          "published_at": "2026-12-08T17:45:33Z",
+          "url": "https://finnhub.io/api/news?id=fdeda7b86932177de0a65122b2f761464af0341b209d298df9a3daf461d931b6",
+          "impact": null,
+          "durability": null,
+          "quote_verified": null
+        },
+        {
+          "headline": "Pressure building for AI limitations, December Fed Rate decision looms, divergence inside Nvidia",
+          "source": "Yahoo",
+          "published_at": "2026-12-08T18:53:08Z",
+          "url": "https://finnhub.io/api/news?id=891cc43da5205dbec20c47cc73550dc6852e71b3bb671b50701c338ef096fb7c",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -662,11 +664,11 @@
         "note_ko": null
       },
       "indicators": {
-        "rsi14": 31.8124,
-        "pct_b": 0.0432,
-        "dma50": 192.8276,
-        "dma200": 201.4802,
-        "atr_pct": 0.0887
+        "rsi14": 31.47,
+        "pct_b": 0.0633,
+        "dma50": 190.8476,
+        "dma200": 201.1717,
+        "atr_pct": 0.0853
       },
       "gate_summary": {
         "failed": [
@@ -675,7 +677,7 @@
         ],
         "reasons": {
           "B2": "장기 추세 이탈(200일선 −3% 이하 & 기울기 하락)",
-          "B3": "안전마진 -830.7% < 임계 20%"
+          "B3": "안전마진 -823.5% < 임계 20%"
         }
       },
       "sizing_note_ko": "주문 범위 밖 — 관찰만(3.4.4)",
@@ -685,59 +687,59 @@
     },
     {
       "schema_version": 1,
-      "signal_id": "2026-12-08-GOOGL-WATCH-002",
+      "signal_id": "2026-12-09-GOOGL-WATCH-001",
       "ticker": "GOOGL",
       "type": "WATCH",
       "grade": "B",
-      "entry_score": 56.45,
-      "as_of": "2026-12-08",
-      "data_cutoff_at": "2026-12-07T22:00:00Z",
-      "signal_published_at": "2026-12-08T07:26:19Z",
-      "signal_published_planned_at": "2026-12-07T22:02:11Z",
-      "order_cutoff_at": "2026-12-08T14:25:00Z",
-      "target_session": "2026-12-08",
-      "generated_price": 287.75,
+      "entry_score": 57.41,
+      "as_of": "2026-12-09",
+      "data_cutoff_at": "2026-12-09T12:50:00Z",
+      "signal_published_at": "2026-12-09T12:52:11Z",
+      "signal_published_planned_at": "2026-12-09T12:52:11Z",
+      "order_cutoff_at": "2026-12-09T14:25:00Z",
+      "target_session": "2026-12-09",
+      "generated_price": 284.54998779296875,
       "quant_intent": "no_action",
       "entry_plan": [
         {
           "tranche": 1,
           "weight": 0.4,
-          "price_ref": 287.75,
+          "price_ref": 284.55,
           "provisional": true
         },
         {
           "tranche": 2,
           "weight": 0.3,
-          "price_ref": 267.61,
+          "price_ref": 264.63,
           "provisional": true
         },
         {
           "tranche": 3,
           "weight": 0.3,
-          "price_ref": 247.47,
+          "price_ref": 244.71,
           "provisional": true,
           "active": false,
           "note": "잠정 손절가보다 낮아 손절선 밖 → 1차 체결가로 재확인"
         }
       ],
       "target_band": {
-        "lo": 208.7918,
-        "hi": 248.2709,
+        "lo": 206.8619,
+        "hi": 245.706,
         "horizon_td": 63,
         "basis": "base_price",
-        "base_price": 287.75,
-        "r_lo": -0.274399,
-        "r_hi": -0.137199,
+        "base_price": 284.54998779296875,
+        "r_lo": -0.273021,
+        "r_hi": -0.13651,
         "defensive": true,
         "return_base": "base_price",
-        "base_bar_date": "2026-12-07"
+        "base_bar_date": "2026-12-08"
       },
       "expected_mdd": -0.2,
       "invalidation": {
-        "price": 325.63,
+        "price": 325.5,
         "reason": "200일선 −3% 이탈 + ROIC<WACC"
       },
-      "thesis_ko": "IV 대비 363% 프리미엄(안전마진 -363%) · RSI 47",
+      "thesis_ko": "IV 대비 355% 프리미엄(안전마진 -355%) · RSI 45",
       "evidence": [
         {
           "type": "fundamental",
@@ -777,7 +779,7 @@
       "investor_scores": {
         "buffett": -30.7,
         "graham": -25.7,
-        "lynch": 77.9,
+        "lynch": 79.2,
         "druckenmiller": 0.0
       },
       "conflict": true,
@@ -794,18 +796,18 @@
       "track": "quant_only",
       "veto": [],
       "params_version": "params_v001",
-      "snapshot_id": "sha256:f8f553b40b59e1c64cb853675588d34f01de99ae48157f82a156fe90de8f2954",
-      "code_commit": "04e00df",
-      "revision": 2,
-      "supersedes": "2026-12-08-GOOGL-WATCH-001",
-      "inputs_hash": "sha256:64eff275b18a013141cef854bf0c6b41356d179733f216664c5aa49ab05c818d",
+      "snapshot_id": "sha256:8bb3c7bd6b68f567e3388d9ef7a5e81517650bb34f83d06c13a95387cf19a6d8",
+      "code_commit": "98e7d49",
+      "revision": 1,
+      "supersedes": null,
+      "inputs_hash": "sha256:a913ebf6e3656295ea055985ffe60032fd23c33845bc11dcbde6d3a1b08ed123",
       "trade_grade": "WATCH",
       "components": {
         "quality": 90.55,
         "valuation": 0.0,
-        "timing": 64.44,
+        "timing": 68.94,
         "macro": 50.0,
-        "growth": 88.96
+        "growth": 89.6
       },
       "debate_structural_risk": null,
       "debate_risk_gate_applied": false,
@@ -823,56 +825,56 @@
         "regime_sample_n": 0,
         "regime_sample_min_n": 30,
         "regime_sample_horizon": "3m",
-        "matured_as_of": "2026-12-08",
+        "matured_as_of": "2026-12-09",
         "regime_sample_source": "ledger_records"
       },
       "regime": "neutral",
       "regime_verified": true,
       "debate_advice": null,
       "valuation": {
-        "iv_low": 52.8318,
-        "iv_median": 62.155,
-        "iv_high": 71.4783,
-        "price": 287.75,
-        "margin": -3.6296,
+        "iv_low": 53.1965,
+        "iv_median": 62.5841,
+        "iv_high": 71.9717,
+        "price": 284.55,
+        "margin": -3.5467,
         "iv_band_basis": "bear_bull",
         "median_method": "epv",
         "methods": {
-          "dcf_base": 53.4962,
-          "epv": 62.155,
+          "dcf_base": 53.968,
+          "epv": 62.5841,
           "graham": 90.8644
         },
-        "iv_dcf_bear": 53.4962,
-        "iv_dcf_bull": 53.4962,
+        "iv_dcf_bear": 53.968,
+        "iv_dcf_bull": 53.968,
         "fcff_normalized": 49264.0172,
         "growth": 0.0,
         "growth_basis": "fcff_cagr",
         "net_debt": -77758.0,
-        "wacc_valuation": 0.1037,
+        "wacc_valuation": 0.1029,
         "v_confidence": "B",
         "v_confidence_reason": null,
         "v_penalties": 10.0,
         "v_penalty_dcf": 0.0,
         "v_penalty_hist": 10.0,
         "dcf_sensitivity": 0.0,
-        "ev_ebit_percentile": 41.32,
-        "ev_ebit_median_10y": 27.9785,
-        "iv_hist_ev_ebit": 199.1946,
-        "hist_divergence": 0.688,
+        "ev_ebit_percentile": 40.5,
+        "ev_ebit_median_10y": 28.4449,
+        "iv_hist_ev_ebit": 202.4092,
+        "hist_divergence": 0.6908,
         "dcf_dropped": null,
         "v_raw": 0.0,
         "growth_raw_cagr": -0.0535,
         "growth_clipped_to_zero": true,
         "effective_fcff_years": 5,
         "normalization_method": "adjusted",
-        "wacc_sensitivity": 0.1121,
-        "terminal_g_sensitivity": 0.0411,
-        "rate_sensitivity": 0.1121,
-        "hist_divergence_signed": -0.688,
-        "ev_ebit_current": 26.6696,
+        "wacc_sensitivity": 0.1134,
+        "terminal_g_sensitivity": 0.0417,
+        "rate_sensitivity": 0.1134,
+        "hist_divergence_signed": -0.6908,
+        "ev_ebit_current": 26.3664,
         "ev_ebit_samples": 121,
         "ev_ebit_years": 9,
-        "ev_ebit_window": "2016-12-08~2026-12-07",
+        "ev_ebit_window": "2016-12-09~2026-12-08",
         "ev_ebit_reason": null,
         "minority_interest": 0.0,
         "debt_reporting": "reported"
@@ -880,46 +882,46 @@
       "news_state": "not_read",
       "news": [
         {
-          "headline": "What Is Alphabet (GOOGL) Turning Google Search Into By 2027?",
+          "headline": "Google Cloud Doubled, the Stock Fell. Is Alphabet (GOOGL) a 2027 Buy-and-Hold?",
           "source": "Yahoo",
-          "published_at": "2026-12-06T21:10:28Z",
-          "url": "https://finnhub.io/api/news?id=ab1fb05b85b56296e2e60838572d52f00552bf8205508ba1f9796c40894f9022",
+          "published_at": "2026-12-08T18:13:43Z",
+          "url": "https://finnhub.io/api/news?id=85500f418639f28578ba5660c3104c4343d83fda86cbf892bef144a4e035af2b",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
-          "headline": "Market Chatter: Alphabet's Wing and DoorDash Expand Drone Delivery Partnership to More US Cities",
+          "headline": "Why Jim Cramer Bought Alphabet Back and What Fueled Google Cloud’s Surge",
           "source": "Yahoo",
-          "published_at": "2026-12-07T11:56:40Z",
-          "url": "https://finnhub.io/api/news?id=90cb7d736cc86c8b3f22a7ae64eaaf197df727edbd932c1fbf88ce8563aabcff",
+          "published_at": "2026-12-08T18:42:49Z",
+          "url": "https://finnhub.io/api/news?id=3af1c50e5f428c418baf1a35a3cfe12fd7335971fd9d931caee5b77487ad61ea",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
-          "headline": "Google's Chrome to Stop Trusting Certain Encryption Keys in March 2027",
-          "source": "Yahoo",
-          "published_at": "2026-12-07T09:20:19Z",
-          "url": "https://finnhub.io/api/news?id=d635633eee85b0b100aae671e698dde73c284c4ec140cb0481d248482e45eebf",
+          "headline": "Stifel Initiates Coverage On Alphabet with Hold Rating, Announces Price Target of $185",
+          "source": "Benzinga",
+          "published_at": "2026-12-08T09:18:33Z",
+          "url": "https://finnhub.io/api/news?id=81d2a08ac7fad5b3825f2b7b4755410be91e626097cc976adff66bf5febf82c4",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
-          "headline": "Brave Sues Google Over Alleged Antitrust Violations",
-          "source": "Yahoo",
-          "published_at": "2026-12-07T20:19:07Z",
-          "url": "https://finnhub.io/api/news?id=ccc3e7e883780199c9235d73a97a32678933a9b3f98fd84004a594b43b74c1cc",
+          "headline": "Up to 200 platforms face UK under-16 social media ban, unless they remove addictive features",
+          "source": "Reuters",
+          "published_at": "2026-12-08T19:18:23Z",
+          "url": "https://uk.finance.yahoo.com/news/britains-sweeping-social-media-ban-223227417.html",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
-          "headline": "Alphabet Stocks Rise 1.39% as YouTube Cuts Royalties on Fully AI-Made Music",
-          "source": "Yahoo",
-          "published_at": "2026-12-07T18:57:50Z",
-          "url": "https://finnhub.io/api/news?id=8018bf61765155756d2fb3dc0c4c079e79fc9335c6475a5e3329f3f1297b2787",
+          "headline": "Forget Search; Google's AI Supremacy Seems Inevitable",
+          "source": "SeekingAlpha",
+          "published_at": "2026-12-08T16:38:42Z",
+          "url": "https://finnhub.io/api/news?id=ec0b4d7a8f0e97e5aa91f8ec823c5b406c2f53d474a399fe7b7ca75ba85d041a",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -967,11 +969,11 @@
         "note_ko": null
       },
       "indicators": {
-        "rsi14": 47.0565,
-        "pct_b": 0.5635,
-        "dma50": 310.2302,
-        "dma200": 335.7045,
-        "atr_pct": 0.0376
+        "rsi14": 45.2423,
+        "pct_b": 0.4808,
+        "dma50": 309.0662,
+        "dma200": 335.5698,
+        "atr_pct": 0.037
       },
       "gate_summary": {
         "failed": [
@@ -981,8 +983,8 @@
         ],
         "reasons": {
           "B2": "장기 추세 이탈(200일선 −3% 이하 & 기울기 하락)",
-          "B3": "안전마진 -363.0% < 임계 20%",
-          "B4": "눌림 조건 0/4 · T 64.44"
+          "B3": "안전마진 -354.7% < 임계 20%",
+          "B4": "눌림 조건 0/4 · T 68.94"
         }
       },
       "sizing_note_ko": "주문 범위 밖 — 관찰만(3.4.4)",
@@ -1010,16 +1012,16 @@
       "v": 0.0,
       "g": 0.0,
       "v_raw": 0.0,
-      "margin": -3.1187,
+      "margin": -3.1728,
       "v_penalties": 10.0,
-      "ev_ebit_percentile": 82.64,
+      "ev_ebit_percentile": 84.3,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 11,
-      "ev_ebit_window": "2016-12-08~2026-12-07",
+      "ev_ebit_window": "2016-12-09~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.5879,
+      "hist_divergence_signed": -0.5859,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.2807,
+      "wacc_sensitivity": 0.2836,
       "rank_score": 42.5,
       "valuation_suspended": false,
       "wacc_qc": 0.0712,
@@ -1031,22 +1033,22 @@
       "sector": "Information Technology",
       "q": 82.43,
       "v": 0.0,
-      "g": 81.48,
+      "g": 78.89,
       "v_raw": 0.0,
-      "margin": -2.4386,
+      "margin": -2.5632,
       "v_penalties": 10.0,
-      "ev_ebit_percentile": 6.61,
+      "ev_ebit_percentile": 14.88,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 11,
-      "ev_ebit_window": "2016-12-08~2026-12-07",
+      "ev_ebit_window": "2016-12-09~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.6769,
+      "hist_divergence_signed": -0.6761,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.1396,
-      "rank_score": 57.511,
+      "wacc_sensitivity": 0.1404,
+      "rank_score": 56.993,
       "valuation_suspended": false,
       "wacc_qc": 0.0878,
-      "wacc_valuation": 0.0939,
+      "wacc_valuation": 0.0936,
       "iv_band_basis": "bear_bull"
     },
     {
@@ -1056,16 +1058,16 @@
       "v": 0.0,
       "g": 100.0,
       "v_raw": 0.0,
-      "margin": -8.3065,
+      "margin": -8.2347,
       "v_penalties": 10.0,
       "ev_ebit_percentile": 2.48,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 11,
-      "ev_ebit_window": "2016-12-08~2026-12-07",
+      "ev_ebit_window": "2016-12-09~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.8066,
+      "hist_divergence_signed": -0.8102,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.0769,
+      "wacc_sensitivity": 0.0773,
       "rank_score": 58.77,
       "valuation_suspended": false,
       "wacc_qc": 0.0895,
@@ -1076,20 +1078,20 @@
       "ticker": "ADBE",
       "sector": "Information Technology",
       "q": 85.0,
-      "v": 3.71,
+      "v": 3.41,
       "g": 100.0,
-      "v_raw": 13.71,
-      "margin": -0.3545,
+      "v_raw": 13.41,
+      "margin": -0.3902,
       "v_penalties": 10.0,
-      "ev_ebit_percentile": 1.65,
+      "ev_ebit_percentile": 2.48,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 11,
-      "ev_ebit_window": "2016-12-08~2026-12-07",
+      "ev_ebit_window": "2016-12-09~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.7693,
+      "hist_divergence_signed": -0.7612,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.3837,
-      "rank_score": 63.613,
+      "wacc_sensitivity": 0.3911,
+      "rank_score": 63.523,
       "valuation_suspended": false,
       "wacc_qc": 0.0741,
       "wacc_valuation": 0.08,
@@ -1102,20 +1104,20 @@
       "v": 0.0,
       "g": 0.0,
       "v_raw": 0.0,
-      "margin": -2.6005,
+      "margin": -2.8078,
       "v_penalties": 10.0,
-      "ev_ebit_percentile": 95.04,
+      "ev_ebit_percentile": 95.87,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 11,
-      "ev_ebit_window": "2016-12-08~2026-12-07",
+      "ev_ebit_window": "2016-12-09~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.3824,
+      "hist_divergence_signed": -0.3774,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.1763,
+      "wacc_sensitivity": 0.1767,
       "rank_score": 48.065,
       "valuation_suspended": false,
       "wacc_qc": 0.0735,
-      "wacc_valuation": 0.0884,
+      "wacc_valuation": 0.0882,
       "iv_band_basis": "bear_bull"
     },
     {
@@ -1123,22 +1125,22 @@
       "sector": "Communication Services",
       "q": 90.55,
       "v": 0.0,
-      "g": 88.96,
+      "g": 89.6,
       "v_raw": 0.0,
-      "margin": -3.6296,
+      "margin": -3.5467,
       "v_penalties": 10.0,
-      "ev_ebit_percentile": 41.32,
+      "ev_ebit_percentile": 40.5,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 9,
-      "ev_ebit_window": "2016-12-08~2026-12-07",
+      "ev_ebit_window": "2016-12-09~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.688,
+      "hist_divergence_signed": -0.6908,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.1121,
-      "rank_score": 63.067,
+      "wacc_sensitivity": 0.1134,
+      "rank_score": 63.195,
       "valuation_suspended": false,
       "wacc_qc": 0.0867,
-      "wacc_valuation": 0.1037,
+      "wacc_valuation": 0.1029,
       "iv_band_basis": "bear_bull"
     },
     {
@@ -1146,42 +1148,42 @@
       "sector": "Communication Services",
       "q": 89.77,
       "v": 0.0,
-      "g": 65.53,
+      "g": 64.44,
       "v_raw": 0.0,
-      "margin": -3.103,
+      "margin": -3.1449,
       "v_penalties": 10.0,
-      "ev_ebit_percentile": 28.1,
+      "ev_ebit_percentile": 28.93,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 11,
-      "ev_ebit_window": "2016-12-08~2026-12-07",
+      "ev_ebit_window": "2016-12-09~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.6513,
+      "hist_divergence_signed": -0.6558,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.13,
-      "rank_score": 57.991,
+      "wacc_sensitivity": 0.1311,
+      "rank_score": 57.773,
       "valuation_suspended": false,
       "wacc_qc": 0.0809,
-      "wacc_valuation": 0.0972,
+      "wacc_valuation": 0.0967,
       "iv_band_basis": "bear_bull"
     },
     {
       "ticker": "DIS",
       "sector": "Communication Services",
       "q": 58.6,
-      "v": 2.64,
+      "v": 2.63,
       "g": 100.0,
-      "v_raw": 12.64,
-      "margin": -0.4832,
+      "v_raw": 12.63,
+      "margin": -0.4847,
       "v_penalties": 10.0,
-      "ev_ebit_percentile": 17.65,
+      "ev_ebit_percentile": 18.82,
       "ev_ebit_samples": 85,
       "ev_ebit_years": 8,
-      "ev_ebit_window": "2019-12-11~2026-12-07",
+      "ev_ebit_window": "2019-12-12~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.2971,
+      "hist_divergence_signed": -0.2952,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.3562,
-      "rank_score": 50.092,
+      "wacc_sensitivity": 0.3617,
+      "rank_score": 50.089,
       "valuation_suspended": false,
       "wacc_qc": 0.0777,
       "wacc_valuation": 0.08,
@@ -1194,20 +1196,20 @@
       "v": 0.0,
       "g": 0.0,
       "v_raw": 0.0,
-      "margin": -14.6549,
+      "margin": -14.4623,
       "v_penalties": 10.0,
       "ev_ebit_percentile": 71.83,
       "ev_ebit_samples": 71,
       "ev_ebit_years": 6,
-      "ev_ebit_window": "2021-02-11~2026-12-07",
+      "ev_ebit_window": "2021-02-12~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.9268,
+      "hist_divergence_signed": -0.927,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.0287,
+      "wacc_sensitivity": 0.029,
       "rank_score": 28.935,
       "valuation_suspended": false,
       "wacc_qc": 0.0882,
-      "wacc_valuation": 0.148,
+      "wacc_valuation": 0.1472,
       "iv_band_basis": "bear_bull"
     },
     {
@@ -1216,17 +1218,17 @@
       "q": 64.61,
       "v": 0.0,
       "g": 0.0,
-      "v_raw": 6.52,
-      "margin": -1.2171,
+      "v_raw": 6.72,
+      "margin": -1.1933,
       "v_penalties": 10.0,
-      "ev_ebit_percentile": 70.25,
+      "ev_ebit_percentile": 69.42,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 11,
-      "ev_ebit_window": "2016-12-08~2026-12-07",
+      "ev_ebit_window": "2016-12-09~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.5322,
+      "hist_divergence_signed": -0.5314,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.6685,
+      "wacc_sensitivity": 0.6774,
       "rank_score": 32.305,
       "valuation_suspended": false,
       "wacc_qc": 0.0491,
@@ -1240,16 +1242,16 @@
       "v": 0.0,
       "g": 0.0,
       "v_raw": 0.0,
-      "margin": -3.8088,
+      "margin": -3.8314,
       "v_penalties": 10.0,
-      "ev_ebit_percentile": 96.69,
+      "ev_ebit_percentile": 99.17,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 11,
-      "ev_ebit_window": "2016-12-08~2026-12-07",
+      "ev_ebit_window": "2016-12-09~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.5646,
+      "hist_divergence_signed": -0.5663,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.3861,
+      "wacc_sensitivity": 0.3925,
       "rank_score": 33.145,
       "valuation_suspended": false,
       "wacc_qc": 0.075,
@@ -1262,17 +1264,17 @@
       "q": 95.22,
       "v": 0.0,
       "g": 0.0,
-      "v_raw": 2.9,
-      "margin": -1.6518,
+      "v_raw": 2.86,
+      "margin": -1.6564,
       "v_penalties": 10.0,
-      "ev_ebit_percentile": 63.64,
+      "ev_ebit_percentile": 61.98,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 11,
-      "ev_ebit_window": "2016-12-08~2026-12-07",
+      "ev_ebit_window": "2016-12-09~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.5847,
+      "hist_divergence_signed": -0.588,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.5448,
+      "wacc_sensitivity": 0.5594,
       "rank_score": 47.61,
       "valuation_suspended": false,
       "wacc_qc": 0.072,
@@ -1286,16 +1288,16 @@
       "v": 0.0,
       "g": 0.0,
       "v_raw": 0.0,
-      "margin": -3.266,
+      "margin": -3.2975,
       "v_penalties": 10.0,
-      "ev_ebit_percentile": 88.43,
+      "ev_ebit_percentile": 90.08,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 11,
-      "ev_ebit_window": "2016-12-08~2026-12-07",
+      "ev_ebit_window": "2016-12-09~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.6502,
+      "hist_divergence_signed": -0.6475,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.6329,
+      "wacc_sensitivity": 0.6463,
       "rank_score": 39.375,
       "valuation_suspended": false,
       "wacc_qc": 0.0629,
@@ -1309,16 +1311,16 @@
       "v": 0.0,
       "g": 0.0,
       "v_raw": 0.0,
-      "margin": -3.7645,
+      "margin": -3.7173,
       "v_penalties": 10.0,
-      "ev_ebit_percentile": 82.64,
+      "ev_ebit_percentile": 80.17,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 10,
-      "ev_ebit_window": "2016-12-08~2026-12-07",
+      "ev_ebit_window": "2016-12-09~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.6513,
+      "hist_divergence_signed": -0.6551,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.3178,
+      "wacc_sensitivity": 0.3248,
       "rank_score": 39.065,
       "valuation_suspended": false,
       "wacc_qc": 0.084,
@@ -1331,17 +1333,17 @@
       "q": 80.69,
       "v": 0.0,
       "g": 0.0,
-      "v_raw": 0.54,
-      "margin": -1.935,
+      "v_raw": 0.55,
+      "margin": -1.9342,
       "v_penalties": 10.0,
       "ev_ebit_percentile": 42.15,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 11,
-      "ev_ebit_window": "2016-12-08~2026-12-07",
+      "ev_ebit_window": "2016-12-09~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.4053,
+      "hist_divergence_signed": -0.4029,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.5611,
+      "wacc_sensitivity": 0.5771,
       "rank_score": 40.345,
       "valuation_suspended": false,
       "wacc_qc": 0.0738,
@@ -1354,17 +1356,17 @@
       "q": 83.54,
       "v": 0.0,
       "g": 0.0,
-      "v_raw": 5.26,
-      "margin": -1.3692,
+      "v_raw": 5.15,
+      "margin": -1.3824,
       "v_penalties": 10.0,
-      "ev_ebit_percentile": 30.58,
+      "ev_ebit_percentile": 29.75,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 11,
-      "ev_ebit_window": "2016-12-08~2026-12-07",
+      "ev_ebit_window": "2016-12-09~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.5787,
+      "hist_divergence_signed": -0.5809,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.681,
+      "wacc_sensitivity": 0.7009,
       "rank_score": 41.77,
       "valuation_suspended": false,
       "wacc_qc": 0.0682,
@@ -1375,20 +1377,20 @@
       "ticker": "CVX",
       "sector": "Energy",
       "q": 66.9,
-      "v": 0.56,
+      "v": 0.53,
       "g": 0.0,
-      "v_raw": 10.56,
-      "margin": -0.7324,
+      "v_raw": 10.53,
+      "margin": -0.7359,
       "v_penalties": 10.0,
       "ev_ebit_percentile": 71.13,
       "ev_ebit_samples": 97,
       "ev_ebit_years": 9,
-      "ev_ebit_window": "2016-12-08~2026-12-07",
+      "ev_ebit_window": "2016-12-09~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.2793,
+      "hist_divergence_signed": -0.2874,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.3891,
-      "rank_score": 33.618,
+      "wacc_sensitivity": 0.3975,
+      "rank_score": 33.609,
       "valuation_suspended": false,
       "wacc_qc": 0.0802,
       "wacc_valuation": 0.08,
@@ -1399,19 +1401,19 @@
       "sector": "Industrials",
       "q": 76.35,
       "v": 0.0,
-      "g": 25.31,
+      "g": 25.36,
       "v_raw": 0.0,
-      "margin": -2.2181,
+      "margin": -2.2164,
       "v_penalties": 10.0,
       "ev_ebit_percentile": 72.73,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 11,
-      "ev_ebit_window": "2016-12-08~2026-12-07",
+      "ev_ebit_window": "2016-12-09~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.6152,
+      "hist_divergence_signed": -0.6183,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.3215,
-      "rank_score": 43.237,
+      "wacc_sensitivity": 0.3242,
+      "rank_score": 43.247,
       "valuation_suspended": false,
       "wacc_qc": 0.0587,
       "wacc_valuation": 0.08,
@@ -1424,12 +1426,12 @@
       "v": 0.0,
       "g": 0.0,
       "v_raw": 0.0,
-      "margin": -2.1833,
+      "margin": -2.2033,
       "v_penalties": 0.0,
       "ev_ebit_percentile": null,
       "ev_ebit_samples": 23,
       "ev_ebit_years": 2,
-      "ev_ebit_window": "2025-02-18~2026-12-07",
+      "ev_ebit_window": "2025-02-19~2026-12-08",
       "ev_ebit_reason": "insufficient_history",
       "hist_divergence_signed": null,
       "growth_clipped_to_zero": false,
@@ -1444,20 +1446,20 @@
       "ticker": "UPS",
       "sector": "Industrials",
       "q": 60.02,
-      "v": 3.36,
+      "v": 3.51,
       "g": 0.0,
-      "v_raw": 13.36,
-      "margin": -0.3973,
+      "v_raw": 13.51,
+      "margin": -0.379,
       "v_penalties": 10.0,
-      "ev_ebit_percentile": 49.59,
+      "ev_ebit_percentile": 47.11,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 11,
-      "ev_ebit_window": "2016-12-08~2026-12-07",
+      "ev_ebit_window": "2016-12-09~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.3996,
+      "hist_divergence_signed": -0.4046,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.4243,
-      "rank_score": 31.018,
+      "wacc_sensitivity": 0.4302,
+      "rank_score": 31.063,
       "valuation_suspended": false,
       "wacc_qc": 0.0602,
       "wacc_valuation": 0.08,
@@ -1468,19 +1470,19 @@
       "sector": "Materials",
       "q": 69.84,
       "v": 0.0,
-      "g": 51.34,
+      "g": 52.11,
       "v_raw": 0.0,
-      "margin": -2.9422,
+      "margin": -2.9063,
       "v_penalties": 10.0,
-      "ev_ebit_percentile": 44.09,
+      "ev_ebit_percentile": 43.01,
       "ev_ebit_samples": 93,
       "ev_ebit_years": 8,
-      "ev_ebit_window": "2019-04-12~2026-12-07",
+      "ev_ebit_window": "2019-04-15~2026-12-08",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.7274,
+      "hist_divergence_signed": -0.7324,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.7444,
-      "rank_score": 45.188,
+      "wacc_sensitivity": 0.7694,
+      "rank_score": 45.342,
       "valuation_suspended": false,
       "wacc_qc": 0.0698,
       "wacc_valuation": 0.08,
@@ -1510,7 +1512,7 @@
       },
       "yahoo_news": {
         "status": "ok",
-        "detail": "사용 42종목 · 빈 응답 1종목"
+        "detail": "사용 43종목 · 빈 응답 0종목"
       },
       "yfinance_meta": {
         "status": "ok",
@@ -1539,12 +1541,12 @@
     "macro_ingest": {
       "policy": "cutoff_vintage_point_query",
       "mode": "live",
-      "data_cutoff_at": "2026-12-07T22:00:00Z",
-      "inputs_ingested_at": "2026-12-08T07:25:40.137445Z",
-      "lag_seconds": 33940.1,
-      "after_cutoff": true,
+      "data_cutoff_at": "2026-12-09T12:50:00Z",
+      "inputs_ingested_at": "2026-12-08T23:50:19.307808Z",
+      "lag_seconds": -46780.7,
+      "after_cutoff": false,
       "available_at_source": "vintage_point_query",
-      "vintage": "2026-12-06",
+      "vintage": "2026-12-08",
       "cutoff_filter": "available_at <= data_cutoff_at",
       "series_dropped": [],
       "replay": false
@@ -1552,7 +1554,7 @@
     "meta_missing": [],
     "wacc_risk_free": {
       "source": "FRED:DGS10",
-      "value": 0.0508,
+      "value": 0.0501,
       "fallback": false,
       "note_ko": null
     },
@@ -5729,24 +5731,23 @@
       "regime": "neutral",
       "n": 0,
       "min_n": 30,
-      "matured_as_of": "2026-12-08",
+      "matured_as_of": "2026-12-09",
       "horizon": "3m",
       "reason": null,
       "counts": {
-        "records": 161,
+        "records": 164,
         "matured": 0,
         "duplicate": 0,
         "no_regime": 28,
-        "not_matured": 133,
+        "not_matured": 136,
         "no_price": 0
       }
     },
     "snapshot": {
-      "id": "sha256:f8f553b40b59e1c64cb853675588d34f01de99ae48157f82a156fe90de8f2954",
+      "id": "sha256:8bb3c7bd6b68f567e3388d9ef7a5e81517650bb34f83d06c13a95387cf19a6d8",
       "state": "created",
-      "inputs_hash": "sha256:64eff275b18a013141cef854bf0c6b41356d179733f216664c5aa49ab05c818d"
-    },
-    "supersession_cancellations": 0
+      "inputs_hash": "sha256:a913ebf6e3656295ea055985ffe60032fd23c33845bc11dcbde6d3a1b08ed123"
+    }
   },
   "charts": {
     "AAPL": {
@@ -5857,7 +5858,7 @@
         125.173,
         131.012,
         126.382,
-        127.694
+        129.371
       ],
       "dma50": [
         98.483,
@@ -5911,7 +5912,7 @@
         124.898,
         125.507,
         125.954,
-        126.015
+        126.129
       ],
       "dma200": [
         84.011,
@@ -5965,7 +5966,7 @@
         110.805,
         111.381,
         112.19,
-        112.345
+        112.505
       ]
     },
     "MSFT": {
@@ -6076,7 +6077,7 @@
         99.712,
         101.426,
         92.608,
-        94.372
+        98.14
       ],
       "dma50": [
         102.953,
@@ -6130,7 +6131,7 @@
         106.98,
         106.901,
         106.343,
-        106.106
+        105.973
       ],
       "dma200": [
         97.552,
@@ -6184,7 +6185,7 @@
         91.297,
         91.646,
         92.015,
-        92.078
+        92.173
       ]
     },
     "NVDA": {
@@ -6295,7 +6296,7 @@
         69.357,
         83.148,
         76.695,
-        72.308
+        71.75
       ],
       "dma50": [
         102.576,
@@ -6349,7 +6350,7 @@
         114.371,
         111.762,
         107.581,
-        106.54
+        105.446
       ],
       "dma200": [
         87.055,
@@ -6403,7 +6404,7 @@
         112.352,
         111.982,
         111.484,
-        111.321
+        111.151
       ]
     },
     "ADBE": {
@@ -6514,7 +6515,7 @@
         61.179,
         65.978,
         61.429,
-        60.392
+        61.985
       ],
       "dma50": [
         94.737,
@@ -6568,7 +6569,7 @@
         68.493,
         67.915,
         67.31,
-        67.195
+        67.136
       ],
       "dma200": [
         102.553,
@@ -6622,7 +6623,7 @@
         69.231,
         69.043,
         68.761,
-        68.7
+        68.663
       ]
     },
     "CSCO": {
@@ -6733,7 +6734,7 @@
         115.583,
         123.744,
         139.582,
-        141.086
+        149.209
       ],
       "dma50": [
         94.902,
@@ -6787,7 +6788,7 @@
         135.491,
         134.061,
         133.524,
-        133.625
+        133.887
       ],
       "dma200": [
         85.535,
@@ -6841,7 +6842,7 @@
         130.94,
         131.186,
         132.043,
-        132.243
+        132.494
       ]
     },
     "GOOGL": {
@@ -6952,7 +6953,7 @@
         86.369,
         89.517,
         92.912,
-        93.681
+        92.639
       ],
       "dma50": [
         93.608,
@@ -7006,7 +7007,7 @@
         104.929,
         103.136,
         101.365,
-        101.0
+        100.621
       ],
       "dma200": [
         69.082,
@@ -7060,7 +7061,7 @@
         109.706,
         109.433,
         109.337,
-        109.293
+        109.249
       ]
     },
     "META": {
@@ -7171,7 +7172,7 @@
         85.134,
         95.475,
         94.98,
-        98.76
+        100.281
       ],
       "dma50": [
         100.369,
@@ -7225,7 +7226,7 @@
         102.715,
         101.91,
         100.439,
-        100.132
+        99.965
       ],
       "dma200": [
         101.896,
@@ -7279,7 +7280,7 @@
         95.419,
         95.228,
         95.201,
-        95.197
+        95.215
       ]
     },
     "DIS": {
@@ -7390,7 +7391,7 @@
         106.059,
         114.383,
         116.891,
-        119.507
+        119.624
       ],
       "dma50": [
         98.278,
@@ -7444,7 +7445,7 @@
         99.413,
         100.64,
         102.998,
-        103.48
+        103.974
       ],
       "dma200": [
         98.568,
@@ -7498,7 +7499,7 @@
         93.554,
         93.831,
         94.391,
-        94.514
+        94.643
       ]
     },
     "TSLA": {
@@ -7609,7 +7610,7 @@
         71.866,
         83.126,
         85.339,
-        76.5
+        75.79
       ],
       "dma50": [
         91.379,
@@ -7663,7 +7664,7 @@
         78.062,
         78.521,
         79.443,
-        79.426
+        79.456
       ],
       "dma200": [
         72.964,
@@ -7717,7 +7718,7 @@
         79.315,
         79.178,
         79.209,
-        79.164
+        79.127
       ]
     },
     "HD": {
@@ -7828,7 +7829,7 @@
         98.272,
         104.971,
         103.417,
-        102.087
+        100.994
       ],
       "dma50": [
         106.031,
@@ -7882,7 +7883,7 @@
         91.293,
         92.463,
         94.127,
-        94.469
+        94.808
       ],
       "dma200": [
         108.314,
@@ -7936,7 +7937,7 @@
         96.138,
         95.959,
         95.745,
-        95.701
+        95.66
       ]
     },
     "WMT": {
@@ -8047,7 +8048,7 @@
         111.884,
         116.413,
         110.843,
-        109.934
+        110.449
       ],
       "dma50": [
         93.961,
@@ -8101,7 +8102,7 @@
         101.998,
         103.668,
         105.32,
-        105.63
+        105.937
       ],
       "dma200": [
         86.728,
@@ -8155,7 +8156,7 @@
         104.05,
         104.099,
         104.051,
-        104.063
+        104.065
       ]
     },
     "PG": {
@@ -8266,7 +8267,7 @@
         117.244,
         119.659,
         121.75,
-        122.366
+        122.581
       ],
       "dma50": [
         102.007,
@@ -8320,7 +8321,7 @@
         108.573,
         109.969,
         111.859,
-        112.282
+        112.67
       ],
       "dma200": [
         108.742,
@@ -8374,7 +8375,7 @@
         104.014,
         104.196,
         104.453,
-        104.508
+        104.549
       ]
     },
     "KO": {
@@ -8485,7 +8486,7 @@
         138.438,
         139.024,
         136.626,
-        137.511
+        138.524
       ],
       "dma50": [
         100.1,
@@ -8539,7 +8540,7 @@
         131.04,
         132.025,
         133.021,
-        133.265
+        133.547
       ],
       "dma200": [
         99.795,
@@ -8593,7 +8594,7 @@
         119.732,
         120.275,
         120.841,
-        120.959
+        121.077
       ]
     },
     "COST": {
@@ -8704,7 +8705,7 @@
         128.813,
         128.306,
         129.151,
-        128.18
+        126.909
       ],
       "dma50": [
         106.395,
@@ -8758,7 +8759,7 @@
         115.324,
         117.115,
         119.342,
-        119.749
+        120.13
       ],
       "dma200": [
         111.377,
@@ -8812,7 +8813,7 @@
         114.419,
         114.668,
         114.922,
-        114.987
+        115.046
       ]
     },
     "JNJ": {
@@ -8923,7 +8924,7 @@
         131.061,
         133.503,
         130.004,
-        129.82
+        129.786
       ],
       "dma50": [
         95.824,
@@ -8977,7 +8978,7 @@
         129.587,
         129.828,
         129.717,
-        129.685
+        129.645
       ],
       "dma200": [
         83.552,
@@ -9031,7 +9032,7 @@
         121.543,
         121.877,
         122.153,
-        122.214
+        122.268
       ]
     },
     "MRK": {
@@ -9142,7 +9143,7 @@
         132.278,
         139.796,
         143.001,
-        141.508
+        142.299
       ],
       "dma50": [
         91.951,
@@ -9196,7 +9197,7 @@
         143.71,
         143.274,
         142.679,
-        142.566
+        142.47
       ],
       "dma200": [
         84.281,
@@ -9250,7 +9251,7 @@
         127.825,
         128.233,
         128.765,
-        128.868
+        128.967
       ]
     },
     "CVX": {
@@ -9361,7 +9362,7 @@
         141.029,
         143.79,
         143.695,
-        143.499
+        143.79
       ],
       "dma50": [
         103.081,
@@ -9415,7 +9416,7 @@
         145.774,
         145.574,
         146.105,
-        146.207
+        146.289
       ],
       "dma200": [
         101.815,
@@ -9469,7 +9470,7 @@
         133.075,
         133.436,
         133.946,
-        134.041
+        134.134
       ]
     },
     "CAT": {
@@ -9580,7 +9581,7 @@
         88.586,
         97.487,
         101.774,
-        97.825
+        97.775
       ],
       "dma50": [
         97.382,
@@ -9634,7 +9635,7 @@
         123.948,
         120.631,
         116.744,
-        115.849
+        114.959
       ],
       "dma200": [
         73.981,
@@ -9688,7 +9689,7 @@
         139.541,
         138.854,
         138.091,
-        137.921
+        137.753
       ]
     },
     "HON": {
@@ -9799,7 +9800,7 @@
         101.829,
         109.415,
         111.455,
-        110.262
+        110.957
       ],
       "dma50": [
         98.103,
@@ -9853,7 +9854,7 @@
         102.914,
         103.693,
         104.835,
-        105.005
+        105.198
       ],
       "dma200": [
         101.555,
@@ -9907,7 +9908,7 @@
         110.056,
         109.79,
         109.56,
-        109.499
+        109.443
       ]
     },
     "UPS": {
@@ -10018,7 +10019,7 @@
         104.219,
         110.508,
         116.856,
-        113.883
+        112.392
       ],
       "dma50": [
         91.932,
@@ -10072,7 +10073,7 @@
         99.612,
         100.391,
         102.497,
-        102.931
+        103.329
       ],
       "dma200": [
         93.907,
@@ -10126,7 +10127,7 @@
         102.737,
         102.587,
         102.589,
-        102.586
+        102.583
       ]
     },
     "LIN": {
@@ -10237,7 +10238,7 @@
         119.315,
         126.382,
         125.506,
-        123.902
+        122.772
       ],
       "dma50": [
         100.46,
@@ -10291,7 +10292,7 @@
         117.378,
         118.532,
         120.02,
-        120.269
+        120.484
       ],
       "dma200": [
         107.781,
@@ -10345,18 +10346,18 @@
         118.151,
         118.457,
         118.722,
-        118.752
+        118.775
       ]
     }
   },
-  "next_trading_day": "2026-12-09",
+  "next_trading_day": "2026-12-10",
   "watchlist_source": "data/watchlist/current.json",
-  "run_started_at": "2026-12-08T07:25:18Z",
-  "inputs_hash": "sha256:64eff275b18a013141cef854bf0c6b41356d179733f216664c5aa49ab05c818d",
+  "run_started_at": "2026-12-08T23:49:34Z",
+  "inputs_hash": "sha256:a913ebf6e3656295ea055985ffe60032fd23c33845bc11dcbde6d3a1b08ed123",
   "ledger_summary": {
     "schema_version": 1,
-    "as_of": "2026-12-08",
-    "n_signals": 75,
+    "as_of": "2026-12-09",
+    "n_signals": 78,
     "n_graded_3m": 0,
     "accuracy": {
       "label_ko": "신호 정확도",
@@ -10379,13 +10380,13 @@
     "horizons": {
       "1w": {
         "horizon": "1w",
-        "n": 23,
-        "agreement": 35.56,
-        "agreement_mean": 38.4,
-        "ic": 0.4437,
-        "win_rate": 0.4783,
-        "mean_excess": -0.000242,
-        "profit_factor": 0.9918
+        "n": 25,
+        "agreement": 34.98,
+        "agreement_mean": 37.21,
+        "ic": 0.4946,
+        "win_rate": 0.44,
+        "mean_excess": -0.005561,
+        "profit_factor": 0.8282
       },
       "1m": {
         "horizon": "1m",
@@ -10567,7 +10568,7 @@
       "verdict": "보류",
       "reason_ko": "지표 2개 계산 불가(net_after_cost, tail_loss) — 판정 보류(4.7.3)",
       "n_eff": 0,
-      "n_records": 164,
+      "n_records": 167,
       "n_eligible": 0,
       "metrics": [
         {
@@ -10576,7 +10577,7 @@
           "value": 0,
           "threshold": "≥ 15",
           "pass": false,
-          "note_ko": "체결·3개월 만기 0개(발행 신호 164건 중 유효 0건)"
+          "note_ko": "체결·3개월 만기 0개(발행 신호 167건 중 유효 0건)"
         },
         {
           "key": "net_after_cost",
@@ -10619,14 +10620,14 @@
     ],
     "signal_history": [],
     "benchmark_trailing": {
-      "1w": -0.01607265259018431,
-      "1m": -0.016180061871163054,
-      "3m": -0.05617689412938698,
-      "6m": -0.0195162209183396
+      "1w": -0.01987687258513482,
+      "1m": -0.014864873726559646,
+      "3m": -0.047535834236005936,
+      "6m": -0.012238740330597797
     },
     "holdout": {
-      "holdout_start": "2026-09-08",
-      "holdout_end": "2026-12-07",
+      "holdout_start": "2026-09-09",
+      "holdout_end": "2026-12-08",
       "months": 3,
       "locked": true,
       "evaluations": 0,
@@ -10635,8 +10636,8 @@
       "note_ko": "홀드아웃은 분기 1회만 열립니다 — 다음 개봉 2027-01-01"
     },
     "calibration_window": {
-      "holdout_start": "2026-09-08",
-      "holdout_end": "2026-12-07",
+      "holdout_start": "2026-09-09",
+      "holdout_end": "2026-12-08",
       "months": 3,
       "note_ko": "Paper 채점은 홀드아웃을 보지 않는다 — 이 창은 보정 코퍼스 적격에만 쓴다."
     },
@@ -10701,7 +10702,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -10715,7 +10716,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -10729,7 +10730,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -10801,7 +10802,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -10815,7 +10816,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -10829,7 +10830,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -10901,7 +10902,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -10915,7 +10916,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -10929,7 +10930,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11001,7 +11002,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11015,7 +11016,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11029,7 +11030,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11101,7 +11102,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11115,7 +11116,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11129,7 +11130,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11201,7 +11202,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11215,7 +11216,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11229,7 +11230,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11301,7 +11302,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11315,7 +11316,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11329,7 +11330,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11401,7 +11402,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11415,7 +11416,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11429,7 +11430,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11501,7 +11502,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11515,7 +11516,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11529,7 +11530,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11601,7 +11602,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11615,7 +11616,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11629,7 +11630,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11701,7 +11702,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11715,7 +11716,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11729,7 +11730,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11801,7 +11802,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11815,7 +11816,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11829,7 +11830,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11901,7 +11902,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11915,7 +11916,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -11929,7 +11930,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12001,7 +12002,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12015,7 +12016,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12029,7 +12030,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12101,7 +12102,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12115,7 +12116,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12129,7 +12130,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12201,7 +12202,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12215,7 +12216,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12229,7 +12230,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12301,7 +12302,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12315,7 +12316,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12329,7 +12330,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 10,
+            "observed_days": 11,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12401,7 +12402,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 9,
+            "observed_days": 10,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12415,7 +12416,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 9,
+            "observed_days": 10,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12429,7 +12430,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 9,
+            "observed_days": 10,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12501,7 +12502,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 9,
+            "observed_days": 10,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12515,7 +12516,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 9,
+            "observed_days": 10,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12529,7 +12530,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 9,
+            "observed_days": 10,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12601,7 +12602,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 9,
+            "observed_days": 10,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12615,7 +12616,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 9,
+            "observed_days": 10,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -12629,7 +12630,7 @@
             "truncated": false,
             "matured": false,
             "complete": false,
-            "observed_days": 9,
+            "observed_days": 10,
             "status": "not_matured",
             "agreement": null,
             "return": null,
@@ -13396,7 +13397,7 @@
     },
     "debate": {
       "status": "ok",
-      "generated_at": "2026-12-08T07:26:19Z",
+      "generated_at": "2026-12-08T23:50:56Z",
       "counts": {
         "reports": 67,
         "eligible": 67,
@@ -13444,36 +13445,36 @@
       "retry_pending": [],
       "events": [
         {
-          "event_key": "debate_recommended:2026-12-08-MSFT-WATCH-002",
+          "event_key": "debate_recommended:2026-12-09-MSFT-WATCH-001",
           "type": "debate_recommended",
           "severity": "info",
           "message_ko": "MSFT 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
           "ticker": "MSFT",
-          "signal_id": "2026-12-08-MSFT-WATCH-002"
+          "signal_id": "2026-12-09-MSFT-WATCH-001"
         },
         {
-          "event_key": "debate_recommended:2026-12-08-NVDA-WATCH-002",
+          "event_key": "debate_recommended:2026-12-09-NVDA-WATCH-001",
           "type": "debate_recommended",
           "severity": "info",
           "message_ko": "NVDA 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
           "ticker": "NVDA",
-          "signal_id": "2026-12-08-NVDA-WATCH-002"
+          "signal_id": "2026-12-09-NVDA-WATCH-001"
         },
         {
-          "event_key": "debate_recommended:2026-12-08-GOOGL-WATCH-002",
+          "event_key": "debate_recommended:2026-12-09-GOOGL-WATCH-001",
           "type": "debate_recommended",
           "severity": "info",
           "message_ko": "GOOGL 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
           "ticker": "GOOGL",
-          "signal_id": "2026-12-08-GOOGL-WATCH-002"
+          "signal_id": "2026-12-09-GOOGL-WATCH-001"
         }
       ]
     }
   },
-  "target_session": "2026-12-08",
-  "signal_published_planned_at": "2026-12-07T22:02:11Z",
+  "target_session": "2026-12-09",
+  "signal_published_planned_at": "2026-12-09T12:52:11Z",
   "portfolio": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "cash_pct": 1.0,
     "invested_pct": 0.0,
     "avg_exposure": 0.0,
@@ -13482,7 +13483,7 @@
   },
   "debate": {
     "status": "ok",
-    "generated_at": "2026-12-08T07:26:19Z",
+    "generated_at": "2026-12-08T23:50:56Z",
     "counts": {
       "reports": 67,
       "eligible": 67,
@@ -13500,17 +13501,17 @@
     "positions_open": 0,
     "tranches_pending": 0,
     "data_status": "ok",
-    "last_attempt_at": "2026-12-08T07:26:27Z",
-    "last_success_at": "2026-12-08T07:26:27Z",
-    "data_cutoff_at": "2026-12-07T22:00:00Z",
-    "target_session": "2026-12-08",
+    "last_attempt_at": "2026-12-08T23:51:11Z",
+    "last_success_at": "2026-12-08T23:51:11Z",
+    "data_cutoff_at": "2026-12-09T12:50:00Z",
+    "target_session": "2026-12-09",
     "outage_id": null
   },
   "pilot_eval": {
     "verdict": "보류",
     "reason_ko": "지표 2개 계산 불가(net_after_cost, tail_loss) — 판정 보류(4.7.3)",
     "n_eff": 0,
-    "n_records": 164,
+    "n_records": 167,
     "n_eligible": 0,
     "metrics": [
       {
@@ -13519,7 +13520,7 @@
         "value": 0,
         "threshold": "≥ 15",
         "pass": false,
-        "note_ko": "체결·3개월 만기 0개(발행 신호 164건 중 유효 0건)"
+        "note_ko": "체결·3개월 만기 0개(발행 신호 167건 중 유효 0건)"
       },
       {
         "key": "net_after_cost",
@@ -13547,8 +13548,8 @@
       }
     ]
   },
-  "prices_as_of": "2026-12-07",
-  "publish_lag_seconds": 8.5,
+  "prices_as_of": "2026-12-08",
+  "publish_lag_seconds": -46859.2,
   "published_after_order_cutoff": false,
   "notifications": {
     "n_new": 3,
@@ -13558,28 +13559,28 @@
     "retry_pending": [],
     "events": [
       {
-        "event_key": "debate_recommended:2026-12-08-MSFT-WATCH-002",
+        "event_key": "debate_recommended:2026-12-09-MSFT-WATCH-001",
         "type": "debate_recommended",
         "severity": "info",
         "message_ko": "MSFT 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
         "ticker": "MSFT",
-        "signal_id": "2026-12-08-MSFT-WATCH-002"
+        "signal_id": "2026-12-09-MSFT-WATCH-001"
       },
       {
-        "event_key": "debate_recommended:2026-12-08-NVDA-WATCH-002",
+        "event_key": "debate_recommended:2026-12-09-NVDA-WATCH-001",
         "type": "debate_recommended",
         "severity": "info",
         "message_ko": "NVDA 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
         "ticker": "NVDA",
-        "signal_id": "2026-12-08-NVDA-WATCH-002"
+        "signal_id": "2026-12-09-NVDA-WATCH-001"
       },
       {
-        "event_key": "debate_recommended:2026-12-08-GOOGL-WATCH-002",
+        "event_key": "debate_recommended:2026-12-09-GOOGL-WATCH-001",
         "type": "debate_recommended",
         "severity": "info",
         "message_ko": "GOOGL 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
         "ticker": "GOOGL",
-        "signal_id": "2026-12-08-GOOGL-WATCH-002"
+        "signal_id": "2026-12-09-GOOGL-WATCH-001"
       }
     ]
   }
