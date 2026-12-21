@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T17:33:10.111509Z",
-  "data_cutoff_at": "2026-12-21T12:50:00Z",
-  "signal_published_at": "2026-12-21T12:52:11Z",
+  "generated_at": "2026-12-21T00:56:12.037809Z",
+  "data_cutoff_at": "2026-12-20T22:00:00Z",
+  "signal_published_at": "2026-12-21T00:56:08Z",
   "order_cutoff_at": "2026-12-21T14:25:00Z",
   "as_of": "2026-12-21",
   "params_version": "params_v001",
-  "snapshot_id": "sha256:d799624e625031511bc57a15a1ebe3df9923b3ad7a42749ddef65442b1488065",
-  "code_commit": "c8da625",
+  "snapshot_id": "sha256:c1518296b20255e4f40ccbca1ac05ae401d0dc0073b212fde7092154cc153288",
+  "code_commit": "60efdb7",
   "status": "normal",
-  "mode": "premarket",
+  "mode": "postclose",
   "source": "live",
   "regime": {
     "regime": "neutral",
@@ -53,23 +53,23 @@
       }
     },
     "counts": {
-      "records": 238,
+      "records": 241,
       "matured": 0,
       "duplicate": 0,
       "no_regime": 28,
-      "not_matured": 210,
+      "not_matured": 213,
       "no_price": 0
     }
   },
   "ingest": {
     "policy": "cutoff_vintage_point_query",
     "mode": "live",
-    "data_cutoff_at": "2026-12-21T12:50:00Z",
-    "inputs_ingested_at": "2026-12-20T17:32:33.937601Z",
-    "lag_seconds": -69446.1,
-    "after_cutoff": false,
+    "data_cutoff_at": "2026-12-20T22:00:00Z",
+    "inputs_ingested_at": "2026-12-21T00:55:24.807387Z",
+    "lag_seconds": 10524.8,
+    "after_cutoff": true,
     "available_at_source": "vintage_point_query",
-    "vintage": "2026-12-20",
+    "vintage": "2026-12-19",
     "cutoff_filter": "available_at <= data_cutoff_at",
     "series_dropped": [],
     "replay": false
@@ -77,15 +77,15 @@
   "signals": [
     {
       "schema_version": 1,
-      "signal_id": "2026-12-21-MSFT-WATCH-001",
+      "signal_id": "2026-12-21-MSFT-WATCH-002",
       "ticker": "MSFT",
       "type": "WATCH",
       "grade": "C",
       "entry_score": 55.03,
       "as_of": "2026-12-21",
-      "data_cutoff_at": "2026-12-21T12:50:00Z",
-      "signal_published_at": "2026-12-21T12:52:11Z",
-      "signal_published_planned_at": "2026-12-21T12:52:11Z",
+      "data_cutoff_at": "2026-12-20T22:00:00Z",
+      "signal_published_at": "2026-12-21T00:56:08Z",
+      "signal_published_planned_at": "2026-12-20T22:02:11Z",
       "order_cutoff_at": "2026-12-21T14:25:00Z",
       "target_session": "2026-12-21",
       "generated_price": 452.1499938964844,
@@ -172,11 +172,11 @@
       "track": "quant_only",
       "veto": [],
       "params_version": "params_v001",
-      "snapshot_id": "sha256:d799624e625031511bc57a15a1ebe3df9923b3ad7a42749ddef65442b1488065",
-      "code_commit": "c8da625",
-      "revision": 1,
-      "supersedes": null,
-      "inputs_hash": "sha256:ab13ec8ba57aae6ff6f5057ec6b6680692693d17b60eed118067128efe8bf07d",
+      "snapshot_id": "sha256:c1518296b20255e4f40ccbca1ac05ae401d0dc0073b212fde7092154cc153288",
+      "code_commit": "60efdb7",
+      "revision": 2,
+      "supersedes": "2026-12-21-MSFT-WATCH-001",
+      "inputs_hash": "sha256:1e76db5b4a636f10e220d3dd4e8ebd2e992dd0ada86f5097ba7f3c342da00ff7",
       "trade_grade": "WATCH",
       "components": {
         "quality": 82.43,
@@ -257,46 +257,46 @@
       "news_state": "not_read",
       "news": [
         {
-          "headline": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
-          "source": "Yahoo",
-          "published_at": "2026-12-20T09:30:10Z",
-          "url": "https://finnhub.io/api/news?id=422678756a36b455feccb73411dfee608ee3aa3f1161ee167d53a952a4240daa",
-          "impact": null,
-          "durability": null,
-          "quote_verified": null
-        },
-        {
-          "headline": "Microsoft (MSFT) Faces Lawsuit From Four States Over AI Safety",
-          "source": "Yahoo",
-          "published_at": "2026-12-18T13:11:04Z",
-          "url": "https://finnhub.io/api/news?id=a0dfbf4e36dcecfc2843bb00dd0ec51f7bbd8e7705c9a666fc63dc23f7065604",
-          "impact": null,
-          "durability": null,
-          "quote_verified": null
-        },
-        {
-          "headline": "MSFT Stock In 2027: Is A Rebound To $625 Realistic?",
-          "source": "Yahoo",
-          "published_at": "2026-12-18T11:02:59Z",
-          "url": "https://finnhub.io/api/news?id=865b28e6e8f5c9f952dc23400c8a9cecd3e30827cc13e06b6366a268e77a10bf",
+          "headline": "$1,000 in IREN Stock at Its Peak Is Now Worth About $174. Its $9.7 Billion Microsoft Deal Explains Why Bulls Haven’t Given Up.",
+          "source": "Barchart",
+          "published_at": "2026-12-20T16:30:03Z",
+          "url": "https://www.barchart.com/story/news/9371879/1-000-in-iren-stock-at-its-peak-is-now-worth-about-174-its-9-7-billion-microsoft-deal-explains-why-bulls-havent-given-up",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
           "headline": "Bill Ackman Calls Stocks “Stupid Cheap” Yet Passed on Nvidia. So Are Its Margins Safe?",
-          "source": "Yahoo",
+          "source": "TIKR",
           "published_at": "2026-12-20T13:53:12Z",
-          "url": "https://finnhub.io/api/news?id=c5acf477db7808b8a52d865c4d0b99312e22086774cb2aa508bf94419bdb7043",
+          "url": "https://www.tikr.com/blog/bill-ackman-calls-stocks-stupid-cheap-yet-passed-on-nvidia-so-are-its-margins-safe?ref=yahoofinance&tlnk=yf-261220-jg336m53",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
-          "headline": "Pinterest Just Gained 12% in a Month on Takeover Talk: Take Profits, or Buy More?",
-          "source": "Yahoo",
-          "published_at": "2026-12-20T09:21:52Z",
-          "url": "https://finnhub.io/api/news?id=a6cf9cab78d609e7630adcb7856c839582f8daa9386455f37164eb360f6f9d45",
+          "headline": "CrowdStrike leads a stock rally few saw coming",
+          "source": "TheStreet",
+          "published_at": "2026-12-20T18:17:00Z",
+          "url": "https://www.thestreet.com/investing/stocks/crowdstrike-leads-a-stock-rally-few-saw-coming",
+          "impact": null,
+          "durability": null,
+          "quote_verified": null
+        },
+        {
+          "headline": "Constellation at $242 or Vistra at $129: Which Power Stock Could Turn $1,000 Into More Money by 2036?",
+          "source": "Motley Fool",
+          "published_at": "2026-12-20T17:35:02Z",
+          "url": "https://www.fool.com/investing/2026/12/20/constellation-at-usd242-or-vistra-at-usd129-which-power-stock-could-turn-usd1-000-into-more-money-by-2036/",
+          "impact": null,
+          "durability": null,
+          "quote_verified": null
+        },
+        {
+          "headline": "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock.",
+          "source": "24/7 Wall St.",
+          "published_at": "2026-12-20T17:13:12Z",
+          "url": "https://247wallst.com/investing/2026/12/20/cloudflare-cfo-says-its-network-will-have-post-quantum-encryption-by-march-2027-ai-is-accelerating-the-race-against-the-clock/",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -367,15 +367,15 @@
     },
     {
       "schema_version": 1,
-      "signal_id": "2026-12-21-ADBE-WATCH-001",
+      "signal_id": "2026-12-21-ADBE-WATCH-002",
       "ticker": "ADBE",
       "type": "WATCH",
       "grade": "B",
       "entry_score": 60.14,
       "as_of": "2026-12-21",
-      "data_cutoff_at": "2026-12-21T12:50:00Z",
-      "signal_published_at": "2026-12-21T12:52:11Z",
-      "signal_published_planned_at": "2026-12-21T12:52:11Z",
+      "data_cutoff_at": "2026-12-20T22:00:00Z",
+      "signal_published_at": "2026-12-21T00:56:08Z",
+      "signal_published_planned_at": "2026-12-20T22:02:11Z",
       "order_cutoff_at": "2026-12-21T14:25:00Z",
       "target_session": "2026-12-21",
       "generated_price": 205.08999633789062,
@@ -476,11 +476,11 @@
       "track": "quant_only",
       "veto": [],
       "params_version": "params_v001",
-      "snapshot_id": "sha256:d799624e625031511bc57a15a1ebe3df9923b3ad7a42749ddef65442b1488065",
-      "code_commit": "c8da625",
-      "revision": 1,
-      "supersedes": null,
-      "inputs_hash": "sha256:ab13ec8ba57aae6ff6f5057ec6b6680692693d17b60eed118067128efe8bf07d",
+      "snapshot_id": "sha256:c1518296b20255e4f40ccbca1ac05ae401d0dc0073b212fde7092154cc153288",
+      "code_commit": "60efdb7",
+      "revision": 2,
+      "supersedes": "2026-12-21-ADBE-WATCH-001",
+      "inputs_hash": "sha256:1e76db5b4a636f10e220d3dd4e8ebd2e992dd0ada86f5097ba7f3c342da00ff7",
       "trade_grade": "WATCH",
       "components": {
         "quality": 85.0,
@@ -563,45 +563,45 @@
       "news": [
         {
           "headline": "Adobe's AI-First Revenues Top $450M: Can ADBE Double It in FY27?",
-          "source": "Yahoo",
+          "source": "Zacks",
           "published_at": "2026-12-18T12:54:00Z",
-          "url": "https://finnhub.io/api/news?id=9e62207ee159217e8f72f699848bd370281bc7e7bf82290e87ca2aa376771b78",
+          "url": "https://finance.yahoo.com/technology/ai/articles/adobes-ai-first-revenues-top-125400791.html",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
           "headline": "Adobe’s Chances of Success? “A 0% Chance. It’s Too Late,” per Jason Lemkin. Adobe Holders Should Hope He’s Wrong",
-          "source": "Yahoo",
+          "source": "TIKR",
           "published_at": "2026-12-18T20:33:54Z",
-          "url": "https://finnhub.io/api/news?id=4bf5c1b3b45872f4b3f01bdc44ae81267c5a04c7d9837acff9fe44ad8659e27f",
+          "url": "https://www.tikr.com/blog/adobes-chances-of-success-a-0-chance-its-too-late-per-jason-lemkin-adobe-holders-should-hope-hes-wrong?ref=yahoofinance&tlnk=yf-261218-q8mgvwh8",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
           "headline": "“What’s the Catalyst for Adobe to Ever Return to Growth?” Asks Jason Lemkin. Salesforce Holders Should Ask Too",
-          "source": "Yahoo",
+          "source": "TIKR",
           "published_at": "2026-12-18T20:07:10Z",
-          "url": "https://finnhub.io/api/news?id=e8afab3ad6c5a9ee5aeb8b83db9fe3fcfb6734d6f250db71e05ee5d2c32cc2f9",
+          "url": "https://www.tikr.com/blog/whats-the-catalyst-for-adobe-to-ever-return-to-growth-asks-jason-lemkin-salesforce-holders-should-ask-too?ref=yahoofinance&tlnk=yf-261218-x364r5mq",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
           "headline": "Adobe Stock: Executive Chair Just Sold 41% of His Shares",
-          "source": "Yahoo",
+          "source": "24/7 Wall St.",
           "published_at": "2026-12-18T13:18:14Z",
-          "url": "https://finnhub.io/api/news?id=5fac7e5a452d4062b4e183a7ec6ef63be2106c0e425f7897b5431e9c4e0b61fa",
+          "url": "https://247wallst.com/investing/2026/12/18/adobe-stock-executive-chair-just-sold-41-of-his-shares/",
           "impact": null,
           "durability": null,
           "quote_verified": null
         },
         {
           "headline": "The Bull Case for Adobe Stock May Come Down to One Question: AI Monetization",
-          "source": "Yahoo",
+          "source": "24/7 Wall St.",
           "published_at": "2026-12-18T13:17:32Z",
-          "url": "https://finnhub.io/api/news?id=54a5fe07aed76f901916fa57911c9fa95f794a76008ea123d0adc80c5764dd1e",
+          "url": "https://247wallst.com/investing/2026/12/18/the-bull-case-for-adobe-stock-may-come-down-to-one-question-ai-monetization/",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -674,15 +674,15 @@
     },
     {
       "schema_version": 1,
-      "signal_id": "2026-12-21-GOOGL-WATCH-001",
+      "signal_id": "2026-12-21-GOOGL-WATCH-002",
       "ticker": "GOOGL",
       "type": "WATCH",
       "grade": "C",
       "entry_score": 55.48,
       "as_of": "2026-12-21",
-      "data_cutoff_at": "2026-12-21T12:50:00Z",
-      "signal_published_at": "2026-12-21T12:52:11Z",
-      "signal_published_planned_at": "2026-12-21T12:52:11Z",
+      "data_cutoff_at": "2026-12-20T22:00:00Z",
+      "signal_published_at": "2026-12-21T00:56:08Z",
+      "signal_published_planned_at": "2026-12-20T22:02:11Z",
       "order_cutoff_at": "2026-12-21T14:25:00Z",
       "target_session": "2026-12-21",
       "generated_price": 282.489990234375,
@@ -769,11 +769,11 @@
       "track": "quant_only",
       "veto": [],
       "params_version": "params_v001",
-      "snapshot_id": "sha256:d799624e625031511bc57a15a1ebe3df9923b3ad7a42749ddef65442b1488065",
-      "code_commit": "c8da625",
-      "revision": 1,
-      "supersedes": null,
-      "inputs_hash": "sha256:ab13ec8ba57aae6ff6f5057ec6b6680692693d17b60eed118067128efe8bf07d",
+      "snapshot_id": "sha256:c1518296b20255e4f40ccbca1ac05ae401d0dc0073b212fde7092154cc153288",
+      "code_commit": "60efdb7",
+      "revision": 2,
+      "supersedes": "2026-12-21-GOOGL-WATCH-001",
+      "inputs_hash": "sha256:1e76db5b4a636f10e220d3dd4e8ebd2e992dd0ada86f5097ba7f3c342da00ff7",
       "trade_grade": "WATCH",
       "components": {
         "quality": 90.55,
@@ -854,37 +854,10 @@
       "news_state": "not_read",
       "news": [
         {
-          "headline": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
-          "source": "Yahoo",
-          "published_at": "2026-12-19T01:15:55Z",
-          "url": "https://finnhub.io/api/news?id=5950bf9c8cb8ca7d0297fe70c8599a761c5efa0a393e275b0fce7c3b1b9705a4",
-          "impact": null,
-          "durability": null,
-          "quote_verified": null
-        },
-        {
-          "headline": "Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlement",
-          "source": "Yahoo",
-          "published_at": "2026-12-17T13:14:12Z",
-          "url": "https://finnhub.io/api/news?id=3bf52fd3534528e683c1e6b2aa8083e9261983e608f6b305f07751a2f4711280",
-          "impact": null,
-          "durability": null,
-          "quote_verified": null
-        },
-        {
-          "headline": "How Alphabet Stacks Up Against Meta Platforms, Reddit And The Rest Of The Interactive Media And Services Sector",
-          "source": "Benzinga",
-          "published_at": "2026-12-18T11:30:26Z",
-          "url": "https://finnhub.io/api/news?id=91f420fa5986159e12a8ad1166863b694f796acbcc768394747fcb4ee1003c11",
-          "impact": null,
-          "durability": null,
-          "quote_verified": null
-        },
-        {
-          "headline": "Should A $1 Billion Settlement Stop You Buying Alphabet?",
-          "source": "Yahoo",
-          "published_at": "2026-12-17T13:15:43Z",
-          "url": "https://finnhub.io/api/news?id=4a8fd6acb8ecebb5d3bed29dd85c365bd032b7023b461c07b0d9faa1caf00baf",
+          "headline": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
+          "source": "24/7 Wall St.",
+          "published_at": "2026-12-20T17:28:27Z",
+          "url": "https://247wallst.com/investing/2026/12/20/waymo-wants-robotaxis-in-new-york-what-it-means-for-uber-stock/",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -894,6 +867,33 @@
           "source": "TIKR",
           "published_at": "2026-12-20T15:50:21Z",
           "url": "https://www.tikr.com/blog/opinion-what-youtube-did-to-netflix-meta-may-do-to-youtube-per-scott-galloway-thats-a-big-risk-for-alphabet?ref=yahoofinance&tlnk=yf-261220-qjc95gvh",
+          "impact": null,
+          "durability": null,
+          "quote_verified": null
+        },
+        {
+          "headline": "Waymo and Uber “Might Even Join Forces and Merge,” Predicts Jason Calacanis. Alphabet Needs a Fix for Its Robotaxi Gap",
+          "source": "TIKR",
+          "published_at": "2026-12-20T14:21:36Z",
+          "url": "https://www.tikr.com/blog/waymo-and-uber-might-even-join-forces-and-merge-predicts-jason-calacanis-alphabet-needs-a-fix-for-its-robotaxi-gap?ref=yahoofinance&tlnk=yf-261220-25mcxvcv",
+          "impact": null,
+          "durability": null,
+          "quote_verified": null
+        },
+        {
+          "headline": "Alphabet Stock Is Lagging, But Its AI Machine May Be Built to Win",
+          "source": "MarketBeat",
+          "published_at": "2026-12-20T13:50:00Z",
+          "url": "https://www.marketbeat.com/articles/alphabet-stock-is-lagging-but-its-ai-machine-may-be-built-to-win/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "impact": null,
+          "durability": null,
+          "quote_verified": null
+        },
+        {
+          "headline": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+          "source": "24/7 Wall St.",
+          "published_at": "2026-12-20T15:38:30Z",
+          "url": "https://247wallst.com/investing/2026/12/20/amazon-and-google-now-own-about-575-billion-of-anthropic-stock/",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -1503,12 +1503,12 @@
     "macro_ingest": {
       "policy": "cutoff_vintage_point_query",
       "mode": "live",
-      "data_cutoff_at": "2026-12-21T12:50:00Z",
-      "inputs_ingested_at": "2026-12-20T17:32:33.937601Z",
-      "lag_seconds": -69446.1,
-      "after_cutoff": false,
+      "data_cutoff_at": "2026-12-20T22:00:00Z",
+      "inputs_ingested_at": "2026-12-21T00:55:24.807387Z",
+      "lag_seconds": 10524.8,
+      "after_cutoff": true,
       "available_at_source": "vintage_point_query",
-      "vintage": "2026-12-20",
+      "vintage": "2026-12-19",
       "cutoff_filter": "available_at <= data_cutoff_at",
       "series_dropped": [],
       "replay": false
@@ -5697,19 +5697,20 @@
       "horizon": "3m",
       "reason": null,
       "counts": {
-        "records": 238,
+        "records": 241,
         "matured": 0,
         "duplicate": 0,
         "no_regime": 28,
-        "not_matured": 210,
+        "not_matured": 213,
         "no_price": 0
       }
     },
     "snapshot": {
-      "id": "sha256:d799624e625031511bc57a15a1ebe3df9923b3ad7a42749ddef65442b1488065",
+      "id": "sha256:c1518296b20255e4f40ccbca1ac05ae401d0dc0073b212fde7092154cc153288",
       "state": "created",
-      "inputs_hash": "sha256:ab13ec8ba57aae6ff6f5057ec6b6680692693d17b60eed118067128efe8bf07d"
-    }
+      "inputs_hash": "sha256:1e76db5b4a636f10e220d3dd4e8ebd2e992dd0ada86f5097ba7f3c342da00ff7"
+    },
+    "supersession_cancellations": 0
   },
   "charts": {
     "AAPL": {
@@ -10314,8 +10315,8 @@
   },
   "next_trading_day": "2026-12-22",
   "watchlist_source": "data/watchlist/current.json",
-  "run_started_at": "2026-12-20T17:32:04Z",
-  "inputs_hash": "sha256:ab13ec8ba57aae6ff6f5057ec6b6680692693d17b60eed118067128efe8bf07d",
+  "run_started_at": "2026-12-21T00:54:57Z",
+  "inputs_hash": "sha256:1e76db5b4a636f10e220d3dd4e8ebd2e992dd0ada86f5097ba7f3c342da00ff7",
   "ledger_summary": {
     "schema_version": 1,
     "as_of": "2026-12-21",
@@ -10530,7 +10531,7 @@
       "verdict": "보류",
       "reason_ko": "지표 2개 계산 불가(net_after_cost, tail_loss) — 판정 보류(4.7.3)",
       "n_eff": 0,
-      "n_records": 241,
+      "n_records": 244,
       "n_eligible": 0,
       "metrics": [
         {
@@ -10539,7 +10540,7 @@
           "value": 0,
           "threshold": "≥ 15",
           "pass": false,
-          "note_ko": "체결·3개월 만기 0개(발행 신호 241건 중 유효 0건)"
+          "note_ko": "체결·3개월 만기 0개(발행 신호 244건 중 유효 0건)"
         },
         {
           "key": "net_after_cost",
@@ -13572,7 +13573,7 @@
           "event": "superseded",
           "reason": "INTENT_SUPERSEDED",
           "superseded_by": "2026-12-19-ADBE-WATCH-002",
-          "frozen_at": "2026-12-20T00:30:10Z",
+          "frozen_at": "2026-12-21T00:56:08Z",
           "freeze_deadline_at": "2026-12-21T14:20:00Z"
         },
         {
@@ -13580,7 +13581,7 @@
           "event": "superseded",
           "reason": "INTENT_SUPERSEDED",
           "superseded_by": "2026-12-19-GOOGL-WATCH-002",
-          "frozen_at": "2026-12-20T00:30:10Z",
+          "frozen_at": "2026-12-21T00:56:08Z",
           "freeze_deadline_at": "2026-12-21T14:20:00Z"
         },
         {
@@ -13588,7 +13589,7 @@
           "event": "superseded",
           "reason": "INTENT_SUPERSEDED",
           "superseded_by": "2026-12-19-MSFT-WATCH-002",
-          "frozen_at": "2026-12-20T00:30:10Z",
+          "frozen_at": "2026-12-21T00:56:08Z",
           "freeze_deadline_at": "2026-12-21T14:20:00Z"
         },
         {
@@ -13596,7 +13597,7 @@
           "event": "superseded",
           "reason": "INTENT_SUPERSEDED",
           "superseded_by": "2026-12-20-ADBE-WATCH-002",
-          "frozen_at": "2026-12-20T00:30:10Z",
+          "frozen_at": "2026-12-21T00:56:08Z",
           "freeze_deadline_at": "2026-12-21T14:20:00Z"
         },
         {
@@ -13604,7 +13605,7 @@
           "event": "superseded",
           "reason": "INTENT_SUPERSEDED",
           "superseded_by": "2026-12-20-GOOGL-WATCH-002",
-          "frozen_at": "2026-12-20T00:30:10Z",
+          "frozen_at": "2026-12-21T00:56:08Z",
           "freeze_deadline_at": "2026-12-21T14:20:00Z"
         },
         {
@@ -13612,7 +13613,31 @@
           "event": "superseded",
           "reason": "INTENT_SUPERSEDED",
           "superseded_by": "2026-12-20-MSFT-WATCH-002",
-          "frozen_at": "2026-12-20T00:30:10Z",
+          "frozen_at": "2026-12-21T00:56:08Z",
+          "freeze_deadline_at": "2026-12-21T14:20:00Z"
+        },
+        {
+          "signal_id": "2026-12-21-ADBE-WATCH-001",
+          "event": "superseded",
+          "reason": "INTENT_SUPERSEDED",
+          "superseded_by": "2026-12-21-ADBE-WATCH-002",
+          "frozen_at": "2026-12-21T00:56:08Z",
+          "freeze_deadline_at": "2026-12-21T14:20:00Z"
+        },
+        {
+          "signal_id": "2026-12-21-GOOGL-WATCH-001",
+          "event": "superseded",
+          "reason": "INTENT_SUPERSEDED",
+          "superseded_by": "2026-12-21-GOOGL-WATCH-002",
+          "frozen_at": "2026-12-21T00:56:08Z",
+          "freeze_deadline_at": "2026-12-21T14:20:00Z"
+        },
+        {
+          "signal_id": "2026-12-21-MSFT-WATCH-001",
+          "event": "superseded",
+          "reason": "INTENT_SUPERSEDED",
+          "superseded_by": "2026-12-21-MSFT-WATCH-002",
+          "frozen_at": "2026-12-21T00:56:08Z",
           "freeze_deadline_at": "2026-12-21T14:20:00Z"
         }
       ],
@@ -13655,7 +13680,7 @@
     },
     "debate": {
       "status": "ok",
-      "generated_at": "2026-12-20T17:33:06Z",
+      "generated_at": "2026-12-21T00:56:08Z",
       "counts": {
         "reports": 95,
         "eligible": 81,
@@ -13703,34 +13728,34 @@
       "retry_pending": [],
       "events": [
         {
-          "event_key": "debate_recommended:2026-12-21-MSFT-WATCH-001",
+          "event_key": "debate_recommended:2026-12-21-MSFT-WATCH-002",
           "type": "debate_recommended",
           "severity": "info",
           "message_ko": "MSFT 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
           "ticker": "MSFT",
-          "signal_id": "2026-12-21-MSFT-WATCH-001"
+          "signal_id": "2026-12-21-MSFT-WATCH-002"
         },
         {
-          "event_key": "debate_recommended:2026-12-21-ADBE-WATCH-001",
+          "event_key": "debate_recommended:2026-12-21-ADBE-WATCH-002",
           "type": "debate_recommended",
           "severity": "info",
           "message_ko": "ADBE 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
           "ticker": "ADBE",
-          "signal_id": "2026-12-21-ADBE-WATCH-001"
+          "signal_id": "2026-12-21-ADBE-WATCH-002"
         },
         {
-          "event_key": "debate_recommended:2026-12-21-GOOGL-WATCH-001",
+          "event_key": "debate_recommended:2026-12-21-GOOGL-WATCH-002",
           "type": "debate_recommended",
           "severity": "info",
           "message_ko": "GOOGL 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
           "ticker": "GOOGL",
-          "signal_id": "2026-12-21-GOOGL-WATCH-001"
+          "signal_id": "2026-12-21-GOOGL-WATCH-002"
         }
       ]
     }
   },
   "target_session": "2026-12-21",
-  "signal_published_planned_at": "2026-12-21T12:52:11Z",
+  "signal_published_planned_at": "2026-12-20T22:02:11Z",
   "portfolio": {
     "as_of": "2026-12-21",
     "cash_pct": 1.0,
@@ -13741,7 +13766,7 @@
   },
   "debate": {
     "status": "ok",
-    "generated_at": "2026-12-20T17:33:06Z",
+    "generated_at": "2026-12-21T00:56:08Z",
     "counts": {
       "reports": 95,
       "eligible": 81,
@@ -13759,9 +13784,9 @@
     "positions_open": 0,
     "tranches_pending": 0,
     "data_status": "ok",
-    "last_attempt_at": "2026-12-20T17:33:20Z",
-    "last_success_at": "2026-12-20T17:33:20Z",
-    "data_cutoff_at": "2026-12-21T12:50:00Z",
+    "last_attempt_at": "2026-12-21T00:56:23Z",
+    "last_success_at": "2026-12-21T00:56:23Z",
+    "data_cutoff_at": "2026-12-20T22:00:00Z",
     "target_session": "2026-12-21",
     "outage_id": null
   },
@@ -13769,7 +13794,7 @@
     "verdict": "보류",
     "reason_ko": "지표 2개 계산 불가(net_after_cost, tail_loss) — 판정 보류(4.7.3)",
     "n_eff": 0,
-    "n_records": 241,
+    "n_records": 244,
     "n_eligible": 0,
     "metrics": [
       {
@@ -13778,7 +13803,7 @@
         "value": 0,
         "threshold": "≥ 15",
         "pass": false,
-        "note_ko": "체결·3개월 만기 0개(발행 신호 241건 중 유효 0건)"
+        "note_ko": "체결·3개월 만기 0개(발행 신호 244건 중 유효 0건)"
       },
       {
         "key": "net_after_cost",
@@ -13807,7 +13832,7 @@
     ]
   },
   "prices_as_of": "2026-12-18",
-  "publish_lag_seconds": -69530.8,
+  "publish_lag_seconds": 15.2,
   "published_after_order_cutoff": false,
   "notifications": {
     "n_new": 3,
@@ -13817,28 +13842,28 @@
     "retry_pending": [],
     "events": [
       {
-        "event_key": "debate_recommended:2026-12-21-MSFT-WATCH-001",
+        "event_key": "debate_recommended:2026-12-21-MSFT-WATCH-002",
         "type": "debate_recommended",
         "severity": "info",
         "message_ko": "MSFT 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
         "ticker": "MSFT",
-        "signal_id": "2026-12-21-MSFT-WATCH-001"
+        "signal_id": "2026-12-21-MSFT-WATCH-002"
       },
       {
-        "event_key": "debate_recommended:2026-12-21-ADBE-WATCH-001",
+        "event_key": "debate_recommended:2026-12-21-ADBE-WATCH-002",
         "type": "debate_recommended",
         "severity": "info",
         "message_ko": "ADBE 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
         "ticker": "ADBE",
-        "signal_id": "2026-12-21-ADBE-WATCH-001"
+        "signal_id": "2026-12-21-ADBE-WATCH-002"
       },
       {
-        "event_key": "debate_recommended:2026-12-21-GOOGL-WATCH-001",
+        "event_key": "debate_recommended:2026-12-21-GOOGL-WATCH-002",
         "type": "debate_recommended",
         "severity": "info",
         "message_ko": "GOOGL 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
         "ticker": "GOOGL",
-        "signal_id": "2026-12-21-GOOGL-WATCH-001"
+        "signal_id": "2026-12-21-GOOGL-WATCH-002"
       }
     ]
   }
