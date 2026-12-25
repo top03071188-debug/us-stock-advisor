@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T01:00:45+00:00",
+  "generated_at": "2026-12-25T00:58:13+00:00",
   "codex": {
     "version": "cloud-agent",
     "model": "default"
   },
   "inputs": {
-    "quant_signals_commit": "00f253e",
-    "as_of": "2026-12-20",
-    "context_hash": "sha256:28f949a1b6d8c5037c507d286c54c1425d18bf7c2a7613c6b8e0ce6429e82b4b",
+    "quant_signals_commit": "3ea5945",
+    "as_of": "2026-12-25",
+    "context_hash": "sha256:3171952bd310eeb59c89e47f873533a7493f516784a8a2f8d448d5df04a6836e",
     "prompt_hash": "sha256:eb3cb870df062ab365c3b95ff30736edb7413be0450dcddede589296c3fb7d64",
-    "quant_signals_sha256": "sha256:f0e41a54ce11a616a8ada14ce5a85f7deec88142383084d0230bd4da1e7a8b6a",
+    "quant_signals_sha256": "sha256:e6ebe549dff92a211f3bf0c748590dffa7d25564b0efeb55a0b1870b92f2957e",
     "reports_provenance": {
       "2026-11-21-GOOGL-debate-01": {
         "ticker": "GOOGL",
@@ -2079,11 +2079,33 @@
         "codex_version": "cloud-agent",
         "context_origin": "재사용",
         "assembled_at": "2026-12-20T01:00:45.169572+00:00"
+      },
+      "2026-12-25-ADBE-debate-01": {
+        "ticker": "ADBE",
+        "as_of": "2026-12-25",
+        "context_sha256": "sha256:3171952bd310eeb59c89e47f873533a7493f516784a8a2f8d448d5df04a6836e",
+        "quant_signal_id": "2026-12-25-ADBE-WATCH-001",
+        "snapshot_id": "sha256:7a54ad19aad9ecd962a6203c59764ac8191784a37b0a50476c281b3578876f59",
+        "round_hashes": {
+          "round1_buffett.json": "sha256:00254040b53b9b8d61abdf9015f0243ee8b11eb905f554eba4959bce877bbc0a",
+          "round1_lynch.json": "sha256:a7eec28468a511c458d684d58458e8d6d156ded39d9ada3680390fe12b8adf0b",
+          "round1_druckenmiller.json": "sha256:8f76256ca93653171130dd9532187424158a369e6fe57ceb61de1a9a31dd6835",
+          "round1_gates_13f.json": "sha256:c08ea92604003d086b31ff9f67877345b1d86f6cdd1cd242251d118a55f65b3e",
+          "round2_buffett.json": "sha256:7eab83daf1fe927958145390a93031185e1b9f42396644cae307b5f2f8190838",
+          "round2_lynch.json": "sha256:b45717cbf2633486f554b12c65d67a68f3320078e3eeb5f3d24917aad0ff093e",
+          "round2_druckenmiller.json": "sha256:e7621336bd6d64383928c648c9b8d35be2d0b0a014a55c2d8bd2108c09f882ec",
+          "round2_gates_13f.json": "sha256:a1e0297f3f3721dd8efea39d26fe0a0ce869b02f04041a8c815acca535dfbd09",
+          "round3_guard.json": "sha256:e645e042f89f89208f51c3660647062468b90c3872ca49726df112e21d649440",
+          "round3_chair.json": "sha256:58939993598b932c319b26988bfaf5d819146d16f52f4140ff3e2a7edbb64f95"
+        },
+        "codex_version": "cloud-agent",
+        "context_origin": "재사용",
+        "assembled_at": "2026-12-25T00:58:13.698211+00:00"
       }
     },
     "context_hash_by_ticker": {
       "GOOGL": "sha256:0049e389b8b22418fd6efcd3ff737182e3c13a7b25ecd740a4e1ef30ef6fb5b9",
-      "ADBE": "sha256:3b2a134864ac271b5353e879b4444b910e9d9a5779b59fe959ae4945abfe15f9",
+      "ADBE": "sha256:3171952bd310eeb59c89e47f873533a7493f516784a8a2f8d448d5df04a6836e",
       "META": "sha256:6791b1e53f954fdb4b22f4c402773c6b25a3eddbf87f30e0ccfc7a27906dc551",
       "NVDA": "sha256:2206eef7393b1afb126bb33de8e50a759642b8e880947c0aa866d22bf122a18f",
       "MSFT": "sha256:28f949a1b6d8c5037c507d286c54c1425d18bf7c2a7613c6b8e0ce6429e82b4b"
@@ -60319,6 +60341,639 @@
       "prompt_hash": "sha256:eb3cb870df062ab365c3b95ff30736edb7413be0450dcddede589296c3fb7d64",
       "provider": "codex",
       "context_sha256": "sha256:28f949a1b6d8c5037c507d286c54c1425d18bf7c2a7613c6b8e0ce6429e82b4b"
+    },
+    {
+      "report_id": "2026-12-25-ADBE-debate-01",
+      "ticker": "ADBE",
+      "signal_id": "2026-12-25-ADBE-WATCH-001",
+      "snapshot_id": "sha256:7a54ad19aad9ecd962a6203c59764ac8191784a37b0a50476c281b3578876f59",
+      "as_of": "2026-12-25",
+      "data_cutoff_at": "2026-12-25T12:50:00Z",
+      "signal_published_at": "2026-12-25T12:52:11Z",
+      "order_cutoff_at": "2026-12-28T14:25:00Z",
+      "completed_at": "2026-12-25T00:58:13.698211+00:00",
+      "late": false,
+      "invalid": true,
+      "status": "complete",
+      "round1": [
+        {
+          "skill": "buffett",
+          "score": -65.0,
+          "stance": "hold",
+          "confidence": 0.4,
+          "reasons": [
+            "현재가 209.3가 내재가치 상단의 허용 참조값 182.46를 웃돌아 안전마진이 부족하다.",
+            "품질 점수는 85.0다. 상거래 신기능이 지속적인 현금을 만드는지 확인할 현금전환과 자본수익 자료가 비어 있다."
+          ],
+          "news_read": [
+            {
+              "news_id": "news-2bedfeebdb68",
+              "durability": "structural",
+              "impact": "positive",
+              "severity": 43.0,
+              "quote_sha256": "902865d08f7297ee9c9b36c12ac745f2e0993ed024ea9456abc6a14304e8f2ea",
+              "quote_verified": true,
+              "quote_chars": 134,
+              "rationale_ko": "기업용 도구가 개인 쇼핑 에이전트를 지원하도록 확대됐다는 기사다. 결제 과정 개선이 실제 유료 이용과 매출로 이어졌다는 자료는 없다."
+            },
+            {
+              "news_id": "news-72021c268036",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 13.0,
+              "quote_sha256": "3d6a20a3b037a633619ed2ce1a39ad97e8cf8d515318a73fa511cbfe2dddec94",
+              "quote_verified": true,
+              "quote_chars": 121,
+              "rationale_ko": "기존 사업과 과거 실적을 비교한다. 과거 수익성과 이용자 규모를 새로운 가이던스나 성장률로 쓰지 않는다."
+            },
+            {
+              "news_id": "news-4047d7223cd3",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 15.0,
+              "quote_sha256": "14dab8446e1049dbc4b566c26b1942a3c1c4a6cad2c7ae16a4f3f6bb97e71882",
+              "quote_verified": true,
+              "quote_chars": 71,
+              "rationale_ko": "피그마 주가 하락 기사로 과거 거래를 회고했다. 새 인수나 어도비 제품의 수요 변화는 확인되지 않는다."
+            },
+            {
+              "news_id": "news-0e448bde3af7",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 10.0,
+              "quote_sha256": "8ccf39004148fe4a62ae32c22480ea1738cc55b1d4883812e62326dfbfa22824",
+              "quote_verified": true,
+              "quote_chars": 119,
+              "rationale_ko": "세일즈포스의 가격과 보유 집중을 다룬다. 확보된 본문에서 어도비의 실적이나 수요 변화는 확인되지 않는다."
+            },
+            {
+              "news_id": "news-f47a43fac8ed",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 15.0,
+              "quote_sha256": "46b6027184fe481f4ca1bc255672c475e6b3bc551308b5cd82e7d64b90489564",
+              "quote_verified": true,
+              "quote_chars": 168,
+              "rationale_ko": "동종 종목의 가격 하락을 비교하며 좌석 수요에 대한 시장 우려를 소개했다. 어도비의 실제 유료 좌석 감소는 보도하지 않는다."
+            }
+          ]
+        },
+        {
+          "skill": "lynch",
+          "score": 9.0,
+          "stance": "hold",
+          "confidence": 0.36,
+          "reasons": [
+            "성장 점수는 100.0다. PEG와 PEGY 및 장기 성장률 자료가 비어 성장 대비 가격은 확인되지 않는다.",
+            "쇼핑 도구는 제품의 사용처를 넓히지만 유료 도입과 장기 매출 기여를 입증하는 자료는 없다."
+          ],
+          "news_read": [
+            {
+              "news_id": "news-2bedfeebdb68",
+              "durability": "structural",
+              "impact": "positive",
+              "severity": 43.0,
+              "quote_sha256": "902865d08f7297ee9c9b36c12ac745f2e0993ed024ea9456abc6a14304e8f2ea",
+              "quote_verified": true,
+              "quote_chars": 134,
+              "rationale_ko": "기업용 도구가 개인 쇼핑 에이전트를 지원하도록 확대됐다는 기사다. 결제 과정 개선이 실제 유료 이용과 매출로 이어졌다는 자료는 없다."
+            },
+            {
+              "news_id": "news-72021c268036",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 13.0,
+              "quote_sha256": "3d6a20a3b037a633619ed2ce1a39ad97e8cf8d515318a73fa511cbfe2dddec94",
+              "quote_verified": true,
+              "quote_chars": 121,
+              "rationale_ko": "기존 사업과 과거 실적을 비교한다. 과거 수익성과 이용자 규모를 새로운 가이던스나 성장률로 쓰지 않는다."
+            },
+            {
+              "news_id": "news-4047d7223cd3",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 15.0,
+              "quote_sha256": "14dab8446e1049dbc4b566c26b1942a3c1c4a6cad2c7ae16a4f3f6bb97e71882",
+              "quote_verified": true,
+              "quote_chars": 71,
+              "rationale_ko": "피그마 주가 하락 기사로 과거 거래를 회고했다. 새 인수나 어도비 제품의 수요 변화는 확인되지 않는다."
+            },
+            {
+              "news_id": "news-0e448bde3af7",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 10.0,
+              "quote_sha256": "8ccf39004148fe4a62ae32c22480ea1738cc55b1d4883812e62326dfbfa22824",
+              "quote_verified": true,
+              "quote_chars": 119,
+              "rationale_ko": "세일즈포스의 가격과 보유 집중을 다룬다. 확보된 본문에서 어도비의 실적이나 수요 변화는 확인되지 않는다."
+            },
+            {
+              "news_id": "news-f47a43fac8ed",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 15.0,
+              "quote_sha256": "46b6027184fe481f4ca1bc255672c475e6b3bc551308b5cd82e7d64b90489564",
+              "quote_verified": true,
+              "quote_chars": 168,
+              "rationale_ko": "동종 종목의 가격 하락을 비교하며 좌석 수요에 대한 시장 우려를 소개했다. 어도비의 실제 유료 좌석 감소는 보도하지 않는다."
+            }
+          ]
+        },
+        {
+          "skill": "druckenmiller",
+          "score": -14.0,
+          "stance": "hold",
+          "confidence": 0.38,
+          "reasons": [
+            "중립 레짐 점수는 50.0다. 상대강도와 금리 및 신용 지표는 비어 있다.",
+            "RSI는 43.8872다. 가격은 장단기 이동평균 아래에 있어 새 제품 관련 소식으로 추세가 회복됐다고 판단하기 어렵다."
+          ],
+          "news_read": [
+            {
+              "news_id": "news-2bedfeebdb68",
+              "durability": "structural",
+              "impact": "positive",
+              "severity": 43.0,
+              "quote_sha256": "902865d08f7297ee9c9b36c12ac745f2e0993ed024ea9456abc6a14304e8f2ea",
+              "quote_verified": true,
+              "quote_chars": 134,
+              "rationale_ko": "기업용 도구가 개인 쇼핑 에이전트를 지원하도록 확대됐다는 기사다. 결제 과정 개선이 실제 유료 이용과 매출로 이어졌다는 자료는 없다."
+            },
+            {
+              "news_id": "news-72021c268036",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 13.0,
+              "quote_sha256": "3d6a20a3b037a633619ed2ce1a39ad97e8cf8d515318a73fa511cbfe2dddec94",
+              "quote_verified": true,
+              "quote_chars": 121,
+              "rationale_ko": "기존 사업과 과거 실적을 비교한다. 과거 수익성과 이용자 규모를 새로운 가이던스나 성장률로 쓰지 않는다."
+            },
+            {
+              "news_id": "news-4047d7223cd3",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 15.0,
+              "quote_sha256": "14dab8446e1049dbc4b566c26b1942a3c1c4a6cad2c7ae16a4f3f6bb97e71882",
+              "quote_verified": true,
+              "quote_chars": 71,
+              "rationale_ko": "피그마 주가 하락 기사로 과거 거래를 회고했다. 새 인수나 어도비 제품의 수요 변화는 확인되지 않는다."
+            },
+            {
+              "news_id": "news-0e448bde3af7",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 10.0,
+              "quote_sha256": "8ccf39004148fe4a62ae32c22480ea1738cc55b1d4883812e62326dfbfa22824",
+              "quote_verified": true,
+              "quote_chars": 119,
+              "rationale_ko": "세일즈포스의 가격과 보유 집중을 다룬다. 확보된 본문에서 어도비의 실적이나 수요 변화는 확인되지 않는다."
+            },
+            {
+              "news_id": "news-f47a43fac8ed",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 15.0,
+              "quote_sha256": "46b6027184fe481f4ca1bc255672c475e6b3bc551308b5cd82e7d64b90489564",
+              "quote_verified": true,
+              "quote_chars": 168,
+              "rationale_ko": "동종 종목의 가격 하락을 비교하며 좌석 수요에 대한 시장 우려를 소개했다. 어도비의 실제 유료 좌석 감소는 보도하지 않는다."
+            }
+          ]
+        },
+        {
+          "skill": "gates_13f",
+          "score": 0.0,
+          "stance": "hold",
+          "confidence": 0.24,
+          "reasons": [
+            "13F는 분기말 기준이며 제출 기한은 45일이다. 기관 보유 변화 입력이 없어 분기 간 주식 수 변화와 업종 동조를 확인할 수 없다."
+          ],
+          "news_read": [
+            {
+              "news_id": "news-2bedfeebdb68",
+              "durability": "structural",
+              "impact": "positive",
+              "severity": 43.0,
+              "quote_sha256": "902865d08f7297ee9c9b36c12ac745f2e0993ed024ea9456abc6a14304e8f2ea",
+              "quote_verified": true,
+              "quote_chars": 134,
+              "rationale_ko": "기업용 도구가 개인 쇼핑 에이전트를 지원하도록 확대됐다는 기사다. 결제 과정 개선이 실제 유료 이용과 매출로 이어졌다는 자료는 없다."
+            },
+            {
+              "news_id": "news-72021c268036",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 13.0,
+              "quote_sha256": "3d6a20a3b037a633619ed2ce1a39ad97e8cf8d515318a73fa511cbfe2dddec94",
+              "quote_verified": true,
+              "quote_chars": 121,
+              "rationale_ko": "기존 사업과 과거 실적을 비교한다. 과거 수익성과 이용자 규모를 새로운 가이던스나 성장률로 쓰지 않는다."
+            },
+            {
+              "news_id": "news-4047d7223cd3",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 15.0,
+              "quote_sha256": "14dab8446e1049dbc4b566c26b1942a3c1c4a6cad2c7ae16a4f3f6bb97e71882",
+              "quote_verified": true,
+              "quote_chars": 71,
+              "rationale_ko": "피그마 주가 하락 기사로 과거 거래를 회고했다. 새 인수나 어도비 제품의 수요 변화는 확인되지 않는다."
+            },
+            {
+              "news_id": "news-0e448bde3af7",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 10.0,
+              "quote_sha256": "8ccf39004148fe4a62ae32c22480ea1738cc55b1d4883812e62326dfbfa22824",
+              "quote_verified": true,
+              "quote_chars": 119,
+              "rationale_ko": "세일즈포스의 가격과 보유 집중을 다룬다. 확보된 본문에서 어도비의 실적이나 수요 변화는 확인되지 않는다."
+            },
+            {
+              "news_id": "news-f47a43fac8ed",
+              "durability": "transient",
+              "impact": "neutral",
+              "severity": 15.0,
+              "quote_sha256": "46b6027184fe481f4ca1bc255672c475e6b3bc551308b5cd82e7d64b90489564",
+              "quote_verified": true,
+              "quote_chars": 168,
+              "rationale_ko": "동종 종목의 가격 하락을 비교하며 좌석 수요에 대한 시장 우려를 소개했다. 어도비의 실제 유료 좌석 감소는 보도하지 않는다."
+            }
+          ]
+        }
+      ],
+      "round2": [
+        {
+          "skill": "buffett",
+          "score": -66.0,
+          "changed": true,
+          "rebuttals": [
+            {
+              "target_skill": "lynch",
+              "point": "제품 기능을 출시했다는 정보만으로 반복 매출과 실제 유료 사용의 지속성을 판단하기 어렵다.",
+              "quote_or_number_ref": "100.0"
+            },
+            {
+              "target_skill": "druckenmiller",
+              "point": "이동평균 아래인 주가는 추세 약세의 단서지만 동종 종목의 가격 변화가 어도비 제품의 고객 이탈을 입증하지는 않는다.",
+              "quote_or_number_ref": "43.8872"
+            },
+            {
+              "target_skill": "gates_13f",
+              "point": "공시 시차를 감안하면 기관 자료 공백에는 판단 유보가 맞으며, 직접 확인 가능한 가격과 실적 단서는 별도로 평가할 수 있다.",
+              "quote_or_number_ref": "45"
+            }
+          ],
+          "conflict_points": [
+            "기업의 성장 단서를 어느 정도 현재 가격에 반영할 수 있는지에 차이가 있다."
+          ]
+        },
+        {
+          "skill": "lynch",
+          "score": 6.0,
+          "changed": true,
+          "rebuttals": [
+            {
+              "target_skill": "buffett",
+              "point": "안전마진이 좁아도 새 상거래 기능의 유료 판매나 현금 기여가 개선되는지는 별도로 확인할 필요가 있다.",
+              "quote_or_number_ref": "-0.3191"
+            },
+            {
+              "target_skill": "druckenmiller",
+              "point": "이동평균 아래인 주가는 추세 약세의 단서지만 동종 종목의 가격 변화가 어도비 제품의 고객 이탈을 입증하지는 않는다.",
+              "quote_or_number_ref": "43.8872"
+            },
+            {
+              "target_skill": "gates_13f",
+              "point": "공시 시차를 감안하면 기관 자료 공백에는 판단 유보가 맞으며, 직접 확인 가능한 가격과 실적 단서는 별도로 평가할 수 있다.",
+              "quote_or_number_ref": "45"
+            }
+          ],
+          "conflict_points": [
+            "성장 가능성과 성장 대비 가격 적정성을 함께 확인할 근거가 부족하다."
+          ]
+        },
+        {
+          "skill": "druckenmiller",
+          "score": -15.0,
+          "changed": true,
+          "rebuttals": [
+            {
+              "target_skill": "buffett",
+              "point": "안전마진이 좁아도 새 상거래 기능의 유료 판매나 현금 기여가 개선되는지는 별도로 확인할 필요가 있다.",
+              "quote_or_number_ref": "-0.3191"
+            },
+            {
+              "target_skill": "lynch",
+              "point": "제품 기능을 출시했다는 정보만으로 반복 매출과 실제 유료 사용의 지속성을 판단하기 어렵다.",
+              "quote_or_number_ref": "100.0"
+            },
+            {
+              "target_skill": "gates_13f",
+              "point": "공시 시차를 감안하면 기관 자료 공백에는 판단 유보가 맞으며, 직접 확인 가능한 가격과 실적 단서는 별도로 평가할 수 있다.",
+              "quote_or_number_ref": "45"
+            }
+          ],
+          "conflict_points": [
+            "시장 레짐과 종목 추세에 두는 비중이 다르다."
+          ]
+        },
+        {
+          "skill": "gates_13f",
+          "score": 0.0,
+          "changed": false,
+          "rebuttals": [
+            {
+              "target_skill": "buffett",
+              "point": "안전마진은 기관의 분기 간 보유 변화와 별개라 업종 동조를 설명하지 못한다.",
+              "quote_or_number_ref": "-0.3191"
+            },
+            {
+              "target_skill": "lynch",
+              "point": "성장 점수와 제품 뉴스에는 기관별 보유 수량이나 기간 정보가 없다.",
+              "quote_or_number_ref": "100.0"
+            },
+            {
+              "target_skill": "druckenmiller",
+              "point": "RSI의 추세 해석으로 특정 기관의 거래나 분기말 포트폴리오 변화를 확인할 수 없다.",
+              "quote_or_number_ref": "43.8872"
+            }
+          ],
+          "conflict_points": [
+            "기관 공시 자료의 공백으로 장기 수급의 확인이 어렵다."
+          ]
+        }
+      ],
+      "round3": {
+        "guard": {
+          "veto_codes": [],
+          "additional_blocks": [
+            "상거래 기능의 유료 도입과 반복 매출 기여 확인"
+          ],
+          "structural_risk": 43.0,
+          "reasoning": "상거래 제품 확대는 유료 고객의 실제 도입과 현금 기여를 확인해야 한다. 다른 소프트웨어 종목의 가격 하락과 좌석 감소 우려를 어도비의 실적 감소로 해석할 근거는 없다.",
+          "opinion": "caution"
+        },
+        "chair": {
+          "consensus": [
+            "상거래 기능의 유료 채택과 현금으로의 전환을 확인해야 한다.",
+            "장단기 이동평균 아래의 가격과 부족한 안전마진이 신규 진입에 불리하다."
+          ],
+          "dissent": [
+            "린치는 상거래 도구의 제품 확장을 긍정적 단서로 봤고 버핏은 가격의 안전마진을 우선했다."
+          ],
+          "grade_recommendation": "NONE",
+          "entry_plan_refs": [],
+          "exit_refs": [],
+          "conflict": true,
+          "one_line_ko": "상거래 기능의 유료 채택과 가격 추세 회복이 확인되기 전까지 권고를 낮춘다."
+        }
+      },
+      "scores": {
+        "buffett": {
+          "round1": -65.0,
+          "round2": -66.0
+        },
+        "lynch": {
+          "round1": 9.0,
+          "round2": 6.0
+        },
+        "druckenmiller": {
+          "round1": -14.0,
+          "round2": -15.0
+        },
+        "gates_13f": {
+          "round1": 0.0,
+          "round2": 0.0
+        }
+      },
+      "validation": {
+        "skills_in": 6,
+        "skills_kept": 6,
+        "quotes_checked": 20,
+        "quotes_dropped": 0,
+        "numbers_checked": 20,
+        "numbers_rejected": 0,
+        "refs_dropped": 0,
+        "drop_reasons": [],
+        "confidence_cap": null,
+        "report_validated_at": "2026-12-25T00:58:13.698211+00:00",
+        "resume_key": "sha256:00e07d740c17d48ec1d367f52a2d1ce43f1c84561e2ad096e5ce8982396edde0",
+        "injection_scope": null,
+        "injection_blocking": false,
+        "blocked_before_calls": false,
+        "blocked_reason": null,
+        "excluded_news": [],
+        "article_receipts": [
+          {
+            "article_id": "news-2bedfeebdb68",
+            "content_sha256": "sha256:764a2b95d99b058ab157a6da979a3150cf636f39ed8fcad38824c446235d65b0"
+          },
+          {
+            "article_id": "news-72021c268036",
+            "content_sha256": "sha256:e6a3db18d89983e50e4f43e04b5375615c0c57ddcde58397b0bb931e6613cbab"
+          },
+          {
+            "article_id": "news-4047d7223cd3",
+            "content_sha256": "sha256:ba6a0127b790d48bedde9a10bd4825bcb992e9051f151226d7b37dfca5dfc36b"
+          },
+          {
+            "article_id": "news-0e448bde3af7",
+            "content_sha256": "sha256:9d23e5e1abf5b7e0236c27d8d6ba893af6d09dbe151ddfa71c121b180d4f8b66"
+          },
+          {
+            "article_id": "news-f47a43fac8ed",
+            "content_sha256": "sha256:f9ff2c295129a1dab99c440e2c7677fd9b3ba858988287a156111f41e6cfdcbb"
+          }
+        ],
+        "round_state": {
+          "round1": [
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 5,
+                "quotes_dropped": 0,
+                "numbers_checked": 3,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {
+                "news_ids_in": [
+                  "news-2bedfeebdb68",
+                  "news-72021c268036",
+                  "news-4047d7223cd3",
+                  "news-0e448bde3af7",
+                  "news-f47a43fac8ed"
+                ],
+                "news_ids_dropped": []
+              }
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 5,
+                "quotes_dropped": 0,
+                "numbers_checked": 1,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {
+                "news_ids_in": [
+                  "news-2bedfeebdb68",
+                  "news-72021c268036",
+                  "news-4047d7223cd3",
+                  "news-0e448bde3af7",
+                  "news-f47a43fac8ed"
+                ],
+                "news_ids_dropped": []
+              }
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 5,
+                "quotes_dropped": 0,
+                "numbers_checked": 2,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {
+                "news_ids_in": [
+                  "news-2bedfeebdb68",
+                  "news-72021c268036",
+                  "news-4047d7223cd3",
+                  "news-0e448bde3af7",
+                  "news-f47a43fac8ed"
+                ],
+                "news_ids_dropped": []
+              }
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 5,
+                "quotes_dropped": 0,
+                "numbers_checked": 2,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {
+                "news_ids_in": [
+                  "news-2bedfeebdb68",
+                  "news-72021c268036",
+                  "news-4047d7223cd3",
+                  "news-0e448bde3af7",
+                  "news-f47a43fac8ed"
+                ],
+                "news_ids_dropped": []
+              }
+            }
+          ],
+          "round2": [
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 0,
+                "quotes_dropped": 0,
+                "numbers_checked": 3,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {}
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 0,
+                "quotes_dropped": 0,
+                "numbers_checked": 3,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {}
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 0,
+                "quotes_dropped": 0,
+                "numbers_checked": 3,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {}
+            },
+            {
+              "ok": true,
+              "reasons": [],
+              "counts": {
+                "quotes_checked": 0,
+                "quotes_dropped": 0,
+                "numbers_checked": 3,
+                "numbers_rejected": 0,
+                "sentences_removed": 0,
+                "refs_dropped": 0
+              },
+              "flags": {}
+            }
+          ],
+          "guard": {
+            "ok": true,
+            "reasons": [],
+            "counts": {
+              "quotes_checked": 0,
+              "quotes_dropped": 0,
+              "numbers_checked": 0,
+              "numbers_rejected": 0,
+              "sentences_removed": 0,
+              "refs_dropped": 0
+            },
+            "flags": {}
+          },
+          "chair": {
+            "ok": true,
+            "reasons": [],
+            "counts": {
+              "quotes_checked": 0,
+              "quotes_dropped": 0,
+              "numbers_checked": 0,
+              "numbers_rejected": 0,
+              "sentences_removed": 0,
+              "refs_dropped": 0
+            },
+            "flags": {}
+          }
+        },
+        "report_sha256": "sha256:33a9407e306731def31e7f4b072635255838a88c2c607c58e0e289e20a479257"
+      },
+      "quant_grade": "WATCH",
+      "display_grade": "WATCH",
+      "intent": "no_action",
+      "auto_downgrade_applied": false,
+      "track": "codex_debated",
+      "news_state": "read_done",
+      "structural_risk": 43.0,
+      "injection_detected": false,
+      "context_hash": "sha256:3171952bd310eeb59c89e47f873533a7493f516784a8a2f8d448d5df04a6836e",
+      "prompt_hash": "sha256:eb3cb870df062ab365c3b95ff30736edb7413be0450dcddede589296c3fb7d64",
+      "provider": "codex",
+      "context_sha256": "sha256:3171952bd310eeb59c89e47f873533a7493f516784a8a2f8d448d5df04a6836e"
     }
   ]
 }
