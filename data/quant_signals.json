@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T18:17:45.870365Z",
-  "data_cutoff_at": "2026-12-28T12:50:00Z",
-  "signal_published_at": "2026-12-28T12:52:11Z",
+  "generated_at": "2026-12-28T01:58:02.587378Z",
+  "data_cutoff_at": "2026-12-27T22:00:00Z",
+  "signal_published_at": "2026-12-28T01:57:59Z",
   "order_cutoff_at": "2026-12-28T14:25:00Z",
   "as_of": "2026-12-28",
   "params_version": "params_v001",
-  "snapshot_id": "sha256:53b1ccdfb4b132e02480617ff85a7f1feff3747c826d8e873334ec73c8ec0ef7",
-  "code_commit": "1d7c2c3",
+  "snapshot_id": "sha256:5715623e3c763a3275f8d9a8deae8cbd8bbdf6051e68b12b04ce16c7c0047c83",
+  "code_commit": "77daeea",
   "status": "normal",
-  "mode": "premarket",
+  "mode": "postclose",
   "source": "live",
   "regime": {
     "regime": "neutral",
@@ -53,23 +53,23 @@
       }
     },
     "counts": {
-      "records": 258,
+      "records": 259,
       "matured": 0,
       "duplicate": 0,
       "no_regime": 28,
-      "not_matured": 230,
+      "not_matured": 231,
       "no_price": 0
     }
   },
   "ingest": {
     "policy": "cutoff_vintage_point_query",
     "mode": "live",
-    "data_cutoff_at": "2026-12-28T12:50:00Z",
-    "inputs_ingested_at": "2026-12-27T18:17:03.725473Z",
-    "lag_seconds": -66776.3,
-    "after_cutoff": false,
+    "data_cutoff_at": "2026-12-27T22:00:00Z",
+    "inputs_ingested_at": "2026-12-28T01:57:18.377087Z",
+    "lag_seconds": 14238.4,
+    "after_cutoff": true,
     "available_at_source": "vintage_point_query",
-    "vintage": "2026-12-27",
+    "vintage": "2026-12-26",
     "cutoff_filter": "available_at <= data_cutoff_at",
     "series_dropped": [],
     "replay": false
@@ -77,15 +77,15 @@
   "signals": [
     {
       "schema_version": 1,
-      "signal_id": "2026-12-28-ADBE-WATCH-001",
+      "signal_id": "2026-12-28-ADBE-WATCH-002",
       "ticker": "ADBE",
       "type": "WATCH",
       "grade": "B",
       "entry_score": 58.23,
       "as_of": "2026-12-28",
-      "data_cutoff_at": "2026-12-28T12:50:00Z",
-      "signal_published_at": "2026-12-28T12:52:11Z",
-      "signal_published_planned_at": "2026-12-28T12:52:11Z",
+      "data_cutoff_at": "2026-12-27T22:00:00Z",
+      "signal_published_at": "2026-12-28T01:57:59Z",
+      "signal_published_planned_at": "2026-12-27T22:02:11Z",
       "order_cutoff_at": "2026-12-28T14:25:00Z",
       "target_session": "2026-12-28",
       "generated_price": 209.3000030517578,
@@ -186,11 +186,11 @@
       "track": "quant_only",
       "veto": [],
       "params_version": "params_v001",
-      "snapshot_id": "sha256:53b1ccdfb4b132e02480617ff85a7f1feff3747c826d8e873334ec73c8ec0ef7",
-      "code_commit": "1d7c2c3",
-      "revision": 1,
-      "supersedes": null,
-      "inputs_hash": "sha256:d61c6307237c2ab8f30fe1b590e2a6a29fee7298e0ad3cefc95ca7abdc99feee",
+      "snapshot_id": "sha256:5715623e3c763a3275f8d9a8deae8cbd8bbdf6051e68b12b04ce16c7c0047c83",
+      "code_commit": "77daeea",
+      "revision": 2,
+      "supersedes": "2026-12-28-ADBE-WATCH-001",
+      "inputs_hash": "sha256:5a948a65b50ec7cb3dd2090d38895458f82ecfc437992f9d44fcc80a72a09a3b",
       "trade_grade": "WATCH",
       "components": {
         "quality": 85.0,
@@ -281,24 +281,6 @@
           "quote_verified": null
         },
         {
-          "headline": "Adobe vs. Okta: Which Stock Is a Better Buy for 2027?",
-          "source": "Yahoo",
-          "published_at": "2026-12-23T20:50:01Z",
-          "url": "https://finnhub.io/api/news?id=0ebcc37cacd6218fae0a9f666b03ec113680a80bb19508fbbe2036cfbad651fa",
-          "impact": null,
-          "durability": null,
-          "quote_verified": null
-        },
-        {
-          "headline": "Figma Stock Went From $122 to $14 in Under 17 Months",
-          "source": "Yahoo",
-          "published_at": "2026-12-23T15:38:47Z",
-          "url": "https://finnhub.io/api/news?id=4294e2d7187584305e58172ab80ed907df02054625f87708f9e081524f5fc7c5",
-          "impact": null,
-          "durability": null,
-          "quote_verified": null
-        },
-        {
           "headline": "Apple Will Be “Eventually Swallowed by the Digital Singularity,” per Naval Ravikant. Can Its Premium Survive?",
           "source": "Yahoo",
           "published_at": "2026-12-27T13:02:18Z",
@@ -312,6 +294,24 @@
           "source": "Yahoo",
           "published_at": "2026-12-24T12:24:16Z",
           "url": "https://finnhub.io/api/news?id=79724b79441914a7636e15ea70198f92954197f13423d576108e5f56f9fd6879",
+          "impact": null,
+          "durability": null,
+          "quote_verified": null
+        },
+        {
+          "headline": "Intuit, Adobe, Salesforce Stocks Crashed on SaaSpocalypse Fears: Can They Rebound?",
+          "source": "Benzinga",
+          "published_at": "2026-12-26T10:30:07Z",
+          "url": "https://finnhub.io/api/news?id=4f2e500ec4681ef197995f299b92625ea6fa06cf6db701fd1b76678052d6b62c",
+          "impact": null,
+          "durability": null,
+          "quote_verified": null
+        },
+        {
+          "headline": "Salesforce’s 15% One Month Drop Caps a Volatile Year: Guggenheim Predicts 90% Returns in 12 Months",
+          "source": "Yahoo",
+          "published_at": "2026-12-25T12:15:52Z",
+          "url": "https://finnhub.io/api/news?id=8c74a4f652be1096d347728b257551944e22735b674e8673d62a3eea86ed9850",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -921,12 +921,12 @@
     "macro_ingest": {
       "policy": "cutoff_vintage_point_query",
       "mode": "live",
-      "data_cutoff_at": "2026-12-28T12:50:00Z",
-      "inputs_ingested_at": "2026-12-27T18:17:03.725473Z",
-      "lag_seconds": -66776.3,
-      "after_cutoff": false,
+      "data_cutoff_at": "2026-12-27T22:00:00Z",
+      "inputs_ingested_at": "2026-12-28T01:57:18.377087Z",
+      "lag_seconds": 14238.4,
+      "after_cutoff": true,
       "available_at_source": "vintage_point_query",
-      "vintage": "2026-12-27",
+      "vintage": "2026-12-26",
       "cutoff_filter": "available_at <= data_cutoff_at",
       "series_dropped": [],
       "replay": false
@@ -5115,19 +5115,20 @@
       "horizon": "3m",
       "reason": null,
       "counts": {
-        "records": 258,
+        "records": 259,
         "matured": 0,
         "duplicate": 0,
         "no_regime": 28,
-        "not_matured": 230,
+        "not_matured": 231,
         "no_price": 0
       }
     },
     "snapshot": {
-      "id": "sha256:53b1ccdfb4b132e02480617ff85a7f1feff3747c826d8e873334ec73c8ec0ef7",
+      "id": "sha256:5715623e3c763a3275f8d9a8deae8cbd8bbdf6051e68b12b04ce16c7c0047c83",
       "state": "created",
-      "inputs_hash": "sha256:d61c6307237c2ab8f30fe1b590e2a6a29fee7298e0ad3cefc95ca7abdc99feee"
-    }
+      "inputs_hash": "sha256:5a948a65b50ec7cb3dd2090d38895458f82ecfc437992f9d44fcc80a72a09a3b"
+    },
+    "supersession_cancellations": 0
   },
   "charts": {
     "AAPL": {
@@ -9732,8 +9733,8 @@
   },
   "next_trading_day": "2026-12-29",
   "watchlist_source": "data/watchlist/current.json",
-  "run_started_at": "2026-12-27T18:16:35Z",
-  "inputs_hash": "sha256:d61c6307237c2ab8f30fe1b590e2a6a29fee7298e0ad3cefc95ca7abdc99feee",
+  "run_started_at": "2026-12-28T01:56:56Z",
+  "inputs_hash": "sha256:5a948a65b50ec7cb3dd2090d38895458f82ecfc437992f9d44fcc80a72a09a3b",
   "ledger_summary": {
     "schema_version": 1,
     "as_of": "2026-12-28",
@@ -9948,7 +9949,7 @@
       "verdict": "보류",
       "reason_ko": "지표 2개 계산 불가(net_after_cost, tail_loss) — 판정 보류(4.7.3)",
       "n_eff": 0,
-      "n_records": 259,
+      "n_records": 260,
       "n_eligible": 0,
       "metrics": [
         {
@@ -9957,7 +9958,7 @@
           "value": 0,
           "threshold": "≥ 15",
           "pass": false,
-          "note_ko": "체결·3개월 만기 0개(발행 신호 259건 중 유효 0건)"
+          "note_ko": "체결·3개월 만기 0개(발행 신호 260건 중 유효 0건)"
         },
         {
           "key": "net_after_cost",
@@ -13526,7 +13527,7 @@
           "event": "superseded",
           "reason": "INTENT_SUPERSEDED",
           "superseded_by": "2026-12-25-ADBE-WATCH-002",
-          "frozen_at": "2026-12-27T01:12:17Z",
+          "frozen_at": "2026-12-28T01:57:59Z",
           "freeze_deadline_at": "2026-12-28T14:20:00Z"
         },
         {
@@ -13534,7 +13535,7 @@
           "event": "superseded",
           "reason": "INTENT_SUPERSEDED",
           "superseded_by": "2026-12-26-ADBE-WATCH-002",
-          "frozen_at": "2026-12-27T01:12:17Z",
+          "frozen_at": "2026-12-28T01:57:59Z",
           "freeze_deadline_at": "2026-12-28T14:20:00Z"
         },
         {
@@ -13542,7 +13543,15 @@
           "event": "superseded",
           "reason": "INTENT_SUPERSEDED",
           "superseded_by": "2026-12-27-ADBE-WATCH-002",
-          "frozen_at": "2026-12-27T01:12:17Z",
+          "frozen_at": "2026-12-28T01:57:59Z",
+          "freeze_deadline_at": "2026-12-28T14:20:00Z"
+        },
+        {
+          "signal_id": "2026-12-28-ADBE-WATCH-001",
+          "event": "superseded",
+          "reason": "INTENT_SUPERSEDED",
+          "superseded_by": "2026-12-28-ADBE-WATCH-002",
+          "frozen_at": "2026-12-28T01:57:59Z",
           "freeze_deadline_at": "2026-12-28T14:20:00Z"
         }
       ],
@@ -13585,7 +13594,7 @@
     },
     "debate": {
       "status": "ok",
-      "generated_at": "2026-12-27T18:17:42Z",
+      "generated_at": "2026-12-28T01:57:59Z",
       "counts": {
         "reports": 95,
         "eligible": 81,
@@ -13633,18 +13642,18 @@
       "retry_pending": [],
       "events": [
         {
-          "event_key": "debate_recommended:2026-12-28-ADBE-WATCH-001",
+          "event_key": "debate_recommended:2026-12-28-ADBE-WATCH-002",
           "type": "debate_recommended",
           "severity": "info",
           "message_ko": "ADBE 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
           "ticker": "ADBE",
-          "signal_id": "2026-12-28-ADBE-WATCH-001"
+          "signal_id": "2026-12-28-ADBE-WATCH-002"
         }
       ]
     }
   },
   "target_session": "2026-12-28",
-  "signal_published_planned_at": "2026-12-28T12:52:11Z",
+  "signal_published_planned_at": "2026-12-27T22:02:11Z",
   "portfolio": {
     "as_of": "2026-12-28",
     "cash_pct": 1.0,
@@ -13655,7 +13664,7 @@
   },
   "debate": {
     "status": "ok",
-    "generated_at": "2026-12-27T18:17:42Z",
+    "generated_at": "2026-12-28T01:57:59Z",
     "counts": {
       "reports": 95,
       "eligible": 81,
@@ -13673,9 +13682,9 @@
     "positions_open": 0,
     "tranches_pending": 0,
     "data_status": "ok",
-    "last_attempt_at": "2026-12-27T18:17:56Z",
-    "last_success_at": "2026-12-27T18:17:56Z",
-    "data_cutoff_at": "2026-12-28T12:50:00Z",
+    "last_attempt_at": "2026-12-28T01:58:10Z",
+    "last_success_at": "2026-12-28T01:58:10Z",
+    "data_cutoff_at": "2026-12-27T22:00:00Z",
     "target_session": "2026-12-28",
     "outage_id": null
   },
@@ -13683,7 +13692,7 @@
     "verdict": "보류",
     "reason_ko": "지표 2개 계산 불가(net_after_cost, tail_loss) — 판정 보류(4.7.3)",
     "n_eff": 0,
-    "n_records": 259,
+    "n_records": 260,
     "n_eligible": 0,
     "metrics": [
       {
@@ -13692,7 +13701,7 @@
         "value": 0,
         "threshold": "≥ 15",
         "pass": false,
-        "note_ko": "체결·3개월 만기 0개(발행 신호 259건 중 유효 0건)"
+        "note_ko": "체결·3개월 만기 0개(발행 신호 260건 중 유효 0건)"
       },
       {
         "key": "net_after_cost",
@@ -13721,7 +13730,7 @@
     ]
   },
   "prices_as_of": "2026-12-24",
-  "publish_lag_seconds": -66854.6,
+  "publish_lag_seconds": 11.9,
   "published_after_order_cutoff": false,
   "notifications": {
     "n_new": 1,
@@ -13731,12 +13740,12 @@
     "retry_pending": [],
     "events": [
       {
-        "event_key": "debate_recommended:2026-12-28-ADBE-WATCH-001",
+        "event_key": "debate_recommended:2026-12-28-ADBE-WATCH-002",
         "type": "debate_recommended",
         "severity": "info",
         "message_ko": "ADBE 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
         "ticker": "ADBE",
-        "signal_id": "2026-12-28-ADBE-WATCH-001"
+        "signal_id": "2026-12-28-ADBE-WATCH-002"
       }
     ]
   }
