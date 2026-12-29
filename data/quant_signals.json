@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T23:04:40.016538Z",
-  "data_cutoff_at": "2026-12-29T12:50:00Z",
-  "signal_published_at": "2026-12-29T12:52:11Z",
+  "generated_at": "2026-12-29T04:08:53.236408Z",
+  "data_cutoff_at": "2026-12-28T22:00:00Z",
+  "signal_published_at": "2026-12-29T04:08:50Z",
   "order_cutoff_at": "2026-12-29T14:25:00Z",
   "as_of": "2026-12-29",
   "params_version": "params_v001",
-  "snapshot_id": "sha256:bdb2978598613cb35907ddeb3dcda9722b315bdc68d6a54d4a4e1d951fb15f6b",
-  "code_commit": "75f263e",
+  "snapshot_id": "sha256:e370c50fe92d69daeda44a5fe0fb45703105f9b90ab2d7e0bcaacfac5bc4e557",
+  "code_commit": "2874e33",
   "status": "normal",
-  "mode": "premarket",
+  "mode": "postclose",
   "source": "live",
   "regime": {
     "regime": "neutral",
@@ -18,10 +18,10 @@
       "t10y2y": "risk_on",
       "credit": "neutral",
       "volatility": "risk_on",
-      "dollar": "neutral"
+      "dollar": "risk_off"
     },
     "votes_risk_on": 2,
-    "votes_risk_off": 1,
+    "votes_risk_off": 2,
     "inputs_missing": [],
     "verified": true,
     "extreme": false,
@@ -53,23 +53,23 @@
       }
     },
     "counts": {
-      "records": 260,
+      "records": 261,
       "matured": 0,
       "duplicate": 0,
       "no_regime": 28,
-      "not_matured": 232,
+      "not_matured": 233,
       "no_price": 0
     }
   },
   "ingest": {
     "policy": "cutoff_vintage_point_query",
     "mode": "live",
-    "data_cutoff_at": "2026-12-29T12:50:00Z",
-    "inputs_ingested_at": "2026-12-28T23:03:58.844734Z",
-    "lag_seconds": -49561.2,
-    "after_cutoff": false,
+    "data_cutoff_at": "2026-12-28T22:00:00Z",
+    "inputs_ingested_at": "2026-12-29T04:08:10.943592Z",
+    "lag_seconds": 22090.9,
+    "after_cutoff": true,
     "available_at_source": "vintage_point_query",
-    "vintage": "2026-12-28",
+    "vintage": "2026-12-27",
     "cutoff_filter": "available_at <= data_cutoff_at",
     "series_dropped": [],
     "replay": false
@@ -77,15 +77,15 @@
   "signals": [
     {
       "schema_version": 1,
-      "signal_id": "2026-12-29-ADBE-WATCH-001",
+      "signal_id": "2026-12-29-ADBE-WATCH-002",
       "ticker": "ADBE",
       "type": "WATCH",
       "grade": "B",
       "entry_score": 58.67,
       "as_of": "2026-12-29",
-      "data_cutoff_at": "2026-12-29T12:50:00Z",
-      "signal_published_at": "2026-12-29T12:52:11Z",
-      "signal_published_planned_at": "2026-12-29T12:52:11Z",
+      "data_cutoff_at": "2026-12-28T22:00:00Z",
+      "signal_published_at": "2026-12-29T04:08:50Z",
+      "signal_published_planned_at": "2026-12-28T22:02:11Z",
       "order_cutoff_at": "2026-12-29T14:25:00Z",
       "target_session": "2026-12-29",
       "generated_price": 207.25,
@@ -186,11 +186,11 @@
       "track": "quant_only",
       "veto": [],
       "params_version": "params_v001",
-      "snapshot_id": "sha256:bdb2978598613cb35907ddeb3dcda9722b315bdc68d6a54d4a4e1d951fb15f6b",
-      "code_commit": "75f263e",
-      "revision": 1,
-      "supersedes": null,
-      "inputs_hash": "sha256:cd933285fc5ef0eeba17e0eb0707db1e52b05d11ccbf637b26cd445f49a894a4",
+      "snapshot_id": "sha256:e370c50fe92d69daeda44a5fe0fb45703105f9b90ab2d7e0bcaacfac5bc4e557",
+      "code_commit": "2874e33",
+      "revision": 2,
+      "supersedes": "2026-12-29-ADBE-WATCH-001",
+      "inputs_hash": "sha256:26f2df57bd603dae3244d703fd2da0162a1736db26205e9c05419b85f4071c05",
       "trade_grade": "WATCH",
       "components": {
         "quality": 85.0,
@@ -257,9 +257,9 @@
         "growth_clipped_to_zero": false,
         "effective_fcff_years": 5,
         "normalization_method": "adjusted",
-        "wacc_sensitivity": 0.3879,
-        "terminal_g_sensitivity": 0.1579,
-        "rate_sensitivity": 0.3879,
+        "wacc_sensitivity": 0.39,
+        "terminal_g_sensitivity": 0.1588,
+        "rate_sensitivity": 0.39,
         "hist_divergence_signed": -0.7659,
         "ev_ebit_current": 10.1207,
         "ev_ebit_samples": 121,
@@ -285,6 +285,15 @@
           "source": "Yahoo",
           "published_at": "2026-12-27T13:02:18Z",
           "url": "https://finnhub.io/api/news?id=ac965e2246b23fd37affba2b92ad6d5504729d4aceee067de373cbed0ad75c94",
+          "impact": null,
+          "durability": null,
+          "quote_verified": null
+        },
+        {
+          "headline": "If AI Breaks Everything, I'd Retire On These 2 Dividends",
+          "source": "SeekingAlpha",
+          "published_at": "2026-12-27T09:15:00Z",
+          "url": "https://finnhub.io/api/news?id=c70340074222cda33ac0a20f1f31adeb1dc88e7186cdffc6b9363087e01b943e",
           "impact": null,
           "durability": null,
           "quote_verified": null
@@ -374,7 +383,7 @@
       "ev_ebit_reason": null,
       "hist_divergence_signed": -0.5928,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.277,
+      "wacc_sensitivity": 0.2779,
       "rank_score": 42.5,
       "valuation_suspended": false,
       "wacc_qc": 0.0712,
@@ -388,20 +397,20 @@
       "v": 0.0,
       "g": 80.75,
       "v_raw": 0.0,
-      "margin": -2.5584,
+      "margin": -2.5519,
       "v_penalties": 10.0,
       "ev_ebit_percentile": 8.26,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 11,
       "ev_ebit_window": "2016-12-29~2026-12-28",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.6822,
+      "hist_divergence_signed": -0.6817,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.1347,
+      "wacc_sensitivity": 0.1351,
       "rank_score": 57.365,
       "valuation_suspended": false,
       "wacc_qc": 0.0878,
-      "wacc_valuation": 0.0962,
+      "wacc_valuation": 0.096,
       "iv_band_basis": "bear_bull"
     },
     {
@@ -420,7 +429,7 @@
       "ev_ebit_reason": null,
       "hist_divergence_signed": -0.8133,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.0762,
+      "wacc_sensitivity": 0.0763,
       "rank_score": 58.77,
       "valuation_suspended": false,
       "wacc_qc": 0.0895,
@@ -443,7 +452,7 @@
       "ev_ebit_reason": null,
       "hist_divergence_signed": -0.7659,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.3879,
+      "wacc_sensitivity": 0.39,
       "rank_score": 63.733,
       "valuation_suspended": false,
       "wacc_qc": 0.0741,
@@ -466,11 +475,11 @@
       "ev_ebit_reason": null,
       "hist_divergence_signed": -0.3853,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.1768,
+      "wacc_sensitivity": 0.1771,
       "rank_score": 48.065,
       "valuation_suspended": false,
       "wacc_qc": 0.0735,
-      "wacc_valuation": 0.0882,
+      "wacc_valuation": 0.0881,
       "iv_band_basis": "bear_bull"
     },
     {
@@ -480,20 +489,20 @@
       "v": 0.0,
       "g": 88.48,
       "v_raw": 0.0,
-      "margin": -3.64,
+      "margin": -3.6328,
       "v_penalties": 10.0,
       "ev_ebit_percentile": 42.98,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 9,
       "ev_ebit_window": "2016-12-29~2026-12-28",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.6902,
+      "hist_divergence_signed": -0.6897,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.1133,
+      "wacc_sensitivity": 0.1136,
       "rank_score": 62.971,
       "valuation_suspended": false,
       "wacc_qc": 0.0867,
-      "wacc_valuation": 0.103,
+      "wacc_valuation": 0.1029,
       "iv_band_basis": "bear_bull"
     },
     {
@@ -503,20 +512,20 @@
       "v": 0.0,
       "g": 56.98,
       "v_raw": 0.0,
-      "margin": -3.5236,
+      "margin": -3.5165,
       "v_penalties": 10.0,
       "ev_ebit_percentile": 42.15,
       "ev_ebit_samples": 121,
       "ev_ebit_years": 11,
       "ev_ebit_window": "2016-12-29~2026-12-28",
       "ev_ebit_reason": null,
-      "hist_divergence_signed": -0.6437,
+      "hist_divergence_signed": -0.6431,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.1334,
+      "wacc_sensitivity": 0.1338,
       "rank_score": 56.281,
       "valuation_suspended": false,
       "wacc_qc": 0.0809,
-      "wacc_valuation": 0.0956,
+      "wacc_valuation": 0.0954,
       "iv_band_basis": "bear_bull"
     },
     {
@@ -535,7 +544,7 @@
       "ev_ebit_reason": null,
       "hist_divergence_signed": -0.2767,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.3738,
+      "wacc_sensitivity": 0.3755,
       "rank_score": 50.026,
       "valuation_suspended": false,
       "wacc_qc": 0.0777,
@@ -558,11 +567,11 @@
       "ev_ebit_reason": null,
       "hist_divergence_signed": -0.9233,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.032,
+      "wacc_sensitivity": 0.0321,
       "rank_score": 28.935,
       "valuation_suspended": false,
       "wacc_qc": 0.0882,
-      "wacc_valuation": 0.14,
+      "wacc_valuation": 0.1398,
       "iv_band_basis": "bear_bull"
     },
     {
@@ -581,7 +590,7 @@
       "ev_ebit_reason": null,
       "hist_divergence_signed": -0.5296,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.6735,
+      "wacc_sensitivity": 0.6756,
       "rank_score": 32.305,
       "valuation_suspended": false,
       "wacc_qc": 0.0491,
@@ -604,7 +613,7 @@
       "ev_ebit_reason": null,
       "hist_divergence_signed": -0.564,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.3898,
+      "wacc_sensitivity": 0.3916,
       "rank_score": 33.145,
       "valuation_suspended": false,
       "wacc_qc": 0.075,
@@ -627,7 +636,7 @@
       "ev_ebit_reason": null,
       "hist_divergence_signed": -0.5859,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.5531,
+      "wacc_sensitivity": 0.5573,
       "rank_score": 47.61,
       "valuation_suspended": false,
       "wacc_qc": 0.072,
@@ -650,7 +659,7 @@
       "ev_ebit_reason": null,
       "hist_divergence_signed": -0.6499,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.6405,
+      "wacc_sensitivity": 0.6444,
       "rank_score": 39.375,
       "valuation_suspended": false,
       "wacc_qc": 0.0629,
@@ -673,7 +682,7 @@
       "ev_ebit_reason": null,
       "hist_divergence_signed": -0.6583,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.3218,
+      "wacc_sensitivity": 0.3238,
       "rank_score": 39.065,
       "valuation_suspended": false,
       "wacc_qc": 0.084,
@@ -696,7 +705,7 @@
       "ev_ebit_reason": null,
       "hist_divergence_signed": -0.4097,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.5701,
+      "wacc_sensitivity": 0.5748,
       "rank_score": 40.345,
       "valuation_suspended": false,
       "wacc_qc": 0.0738,
@@ -719,7 +728,7 @@
       "ev_ebit_reason": null,
       "hist_divergence_signed": -0.5765,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.6922,
+      "wacc_sensitivity": 0.698,
       "rank_score": 41.77,
       "valuation_suspended": false,
       "wacc_qc": 0.0682,
@@ -742,7 +751,7 @@
       "ev_ebit_reason": null,
       "hist_divergence_signed": -0.3134,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.3939,
+      "wacc_sensitivity": 0.3963,
       "rank_score": 33.594,
       "valuation_suspended": false,
       "wacc_qc": 0.0802,
@@ -765,7 +774,7 @@
       "ev_ebit_reason": null,
       "hist_divergence_signed": -0.5972,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.33,
+      "wacc_sensitivity": 0.3308,
       "rank_score": 42.345,
       "valuation_suspended": false,
       "wacc_qc": 0.0587,
@@ -811,7 +820,7 @@
       "ev_ebit_reason": null,
       "hist_divergence_signed": -0.3992,
       "growth_clipped_to_zero": true,
-      "wacc_sensitivity": 0.4188,
+      "wacc_sensitivity": 0.4201,
       "rank_score": 31.036,
       "valuation_suspended": false,
       "wacc_qc": 0.0602,
@@ -834,7 +843,7 @@
       "ev_ebit_reason": null,
       "hist_divergence_signed": -0.7232,
       "growth_clipped_to_zero": false,
-      "wacc_sensitivity": 0.7584,
+      "wacc_sensitivity": 0.7657,
       "rank_score": 45.574,
       "valuation_suspended": false,
       "wacc_qc": 0.0698,
@@ -894,12 +903,12 @@
     "macro_ingest": {
       "policy": "cutoff_vintage_point_query",
       "mode": "live",
-      "data_cutoff_at": "2026-12-29T12:50:00Z",
-      "inputs_ingested_at": "2026-12-28T23:03:58.844734Z",
-      "lag_seconds": -49561.2,
-      "after_cutoff": false,
+      "data_cutoff_at": "2026-12-28T22:00:00Z",
+      "inputs_ingested_at": "2026-12-29T04:08:10.943592Z",
+      "lag_seconds": 22090.9,
+      "after_cutoff": true,
       "available_at_source": "vintage_point_query",
-      "vintage": "2026-12-28",
+      "vintage": "2026-12-27",
       "cutoff_filter": "available_at <= data_cutoff_at",
       "series_dropped": [],
       "replay": false
@@ -907,7 +916,7 @@
     "meta_missing": [],
     "wacc_risk_free": {
       "source": "FRED:DGS10",
-      "value": 0.0504,
+      "value": 0.050199999999999995,
       "fallback": false,
       "note_ko": null
     },
@@ -5088,19 +5097,20 @@
       "horizon": "3m",
       "reason": null,
       "counts": {
-        "records": 260,
+        "records": 261,
         "matured": 0,
         "duplicate": 0,
         "no_regime": 28,
-        "not_matured": 232,
+        "not_matured": 233,
         "no_price": 0
       }
     },
     "snapshot": {
-      "id": "sha256:bdb2978598613cb35907ddeb3dcda9722b315bdc68d6a54d4a4e1d951fb15f6b",
+      "id": "sha256:e370c50fe92d69daeda44a5fe0fb45703105f9b90ab2d7e0bcaacfac5bc4e557",
       "state": "created",
-      "inputs_hash": "sha256:cd933285fc5ef0eeba17e0eb0707db1e52b05d11ccbf637b26cd445f49a894a4"
-    }
+      "inputs_hash": "sha256:26f2df57bd603dae3244d703fd2da0162a1736db26205e9c05419b85f4071c05"
+    },
+    "supersession_cancellations": 0
   },
   "charts": {
     "AAPL": {
@@ -9705,8 +9715,8 @@
   },
   "next_trading_day": "2026-12-30",
   "watchlist_source": "data/watchlist/current.json",
-  "run_started_at": "2026-12-28T23:03:31Z",
-  "inputs_hash": "sha256:cd933285fc5ef0eeba17e0eb0707db1e52b05d11ccbf637b26cd445f49a894a4",
+  "run_started_at": "2026-12-29T04:07:47Z",
+  "inputs_hash": "sha256:26f2df57bd603dae3244d703fd2da0162a1736db26205e9c05419b85f4071c05",
   "ledger_summary": {
     "schema_version": 1,
     "as_of": "2026-12-29",
@@ -9921,7 +9931,7 @@
       "verdict": "보류",
       "reason_ko": "지표 2개 계산 불가(net_after_cost, tail_loss) — 판정 보류(4.7.3)",
       "n_eff": 0,
-      "n_records": 261,
+      "n_records": 262,
       "n_eligible": 0,
       "metrics": [
         {
@@ -9930,7 +9940,7 @@
           "value": 0,
           "threshold": "≥ 15",
           "pass": false,
-          "note_ko": "체결·3개월 만기 0개(발행 신호 261건 중 유효 0건)"
+          "note_ko": "체결·3개월 만기 0개(발행 신호 262건 중 유효 0건)"
         },
         {
           "key": "net_after_cost",
@@ -13525,6 +13535,14 @@
           "superseded_by": "2026-12-28-ADBE-WATCH-002",
           "frozen_at": "2026-12-28T01:57:59Z",
           "freeze_deadline_at": "2026-12-28T14:20:00Z"
+        },
+        {
+          "signal_id": "2026-12-29-ADBE-WATCH-001",
+          "event": "superseded",
+          "reason": "INTENT_SUPERSEDED",
+          "superseded_by": "2026-12-29-ADBE-WATCH-002",
+          "frozen_at": "2026-12-29T04:08:50Z",
+          "freeze_deadline_at": "2026-12-29T14:20:00Z"
         }
       ],
       "pending": [],
@@ -13566,7 +13584,7 @@
     },
     "debate": {
       "status": "ok",
-      "generated_at": "2026-12-28T23:04:35Z",
+      "generated_at": "2026-12-29T04:08:50Z",
       "counts": {
         "reports": 95,
         "eligible": 81,
@@ -13614,18 +13632,18 @@
       "retry_pending": [],
       "events": [
         {
-          "event_key": "debate_recommended:2026-12-29-ADBE-WATCH-001",
+          "event_key": "debate_recommended:2026-12-29-ADBE-WATCH-002",
           "type": "debate_recommended",
           "severity": "info",
           "message_ko": "ADBE 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
           "ticker": "ADBE",
-          "signal_id": "2026-12-29-ADBE-WATCH-001"
+          "signal_id": "2026-12-29-ADBE-WATCH-002"
         }
       ]
     }
   },
   "target_session": "2026-12-29",
-  "signal_published_planned_at": "2026-12-29T12:52:11Z",
+  "signal_published_planned_at": "2026-12-28T22:02:11Z",
   "portfolio": {
     "as_of": "2026-12-29",
     "cash_pct": 1.0,
@@ -13636,7 +13654,7 @@
   },
   "debate": {
     "status": "ok",
-    "generated_at": "2026-12-28T23:04:35Z",
+    "generated_at": "2026-12-29T04:08:50Z",
     "counts": {
       "reports": 95,
       "eligible": 81,
@@ -13654,9 +13672,9 @@
     "positions_open": 0,
     "tranches_pending": 0,
     "data_status": "ok",
-    "last_attempt_at": "2026-12-28T23:04:57Z",
-    "last_success_at": "2026-12-28T23:04:57Z",
-    "data_cutoff_at": "2026-12-29T12:50:00Z",
+    "last_attempt_at": "2026-12-29T04:09:01Z",
+    "last_success_at": "2026-12-29T04:09:01Z",
+    "data_cutoff_at": "2026-12-28T22:00:00Z",
     "target_session": "2026-12-29",
     "outage_id": null
   },
@@ -13664,7 +13682,7 @@
     "verdict": "보류",
     "reason_ko": "지표 2개 계산 불가(net_after_cost, tail_loss) — 판정 보류(4.7.3)",
     "n_eff": 0,
-    "n_records": 261,
+    "n_records": 262,
     "n_eligible": 0,
     "metrics": [
       {
@@ -13673,7 +13691,7 @@
         "value": 0,
         "threshold": "≥ 15",
         "pass": false,
-        "note_ko": "체결·3개월 만기 0개(발행 신호 261건 중 유효 0건)"
+        "note_ko": "체결·3개월 만기 0개(발행 신호 262건 중 유효 0건)"
       },
       {
         "key": "net_after_cost",
@@ -13702,7 +13720,7 @@
     ]
   },
   "prices_as_of": "2026-12-28",
-  "publish_lag_seconds": -49633.5,
+  "publish_lag_seconds": 11.9,
   "published_after_order_cutoff": false,
   "notifications": {
     "n_new": 1,
@@ -13712,12 +13730,12 @@
     "retry_pending": [],
     "events": [
       {
-        "event_key": "debate_recommended:2026-12-29-ADBE-WATCH-001",
+        "event_key": "debate_recommended:2026-12-29-ADBE-WATCH-002",
         "type": "debate_recommended",
         "severity": "info",
         "message_ko": "ADBE 후보(WATCH) — PC/Cloud 에서 토론을 돌리면 편입 자격(발행 후·주문 마감 전) 안에 붙일 수 있습니다",
         "ticker": "ADBE",
-        "signal_id": "2026-12-29-ADBE-WATCH-001"
+        "signal_id": "2026-12-29-ADBE-WATCH-002"
       }
     ]
   }
