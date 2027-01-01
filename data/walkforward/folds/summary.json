@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-11-21",
-  "holdout_start": "2026-08-21",
-  "holdout_end": "2026-11-20",
+  "as_of": "2027-01-01",
+  "holdout_start": "2026-10-01",
+  "holdout_end": "2026-12-31",
   "window_months": 12,
   "horizons": {
     "1m": {
@@ -9,43 +9,44 @@
       "eligible_folds": [
         "F1",
         "F2",
-        "F3"
+        "F3",
+        "F4"
       ],
-      "count": 3,
+      "count": 4,
       "min_folds": 3,
       "sufficient": true,
       "folds": [
         {
           "fold_id": "F1",
-          "start": "2025-11-19",
-          "maturity": "2025-12-19",
+          "start": "2025-10-20",
+          "maturity": "2025-11-18",
           "eligible": true,
           "truncated": false,
           "observed_days": 21
         },
         {
           "fold_id": "F2",
-          "start": "2026-02-19",
-          "maturity": "2026-03-20",
+          "start": "2026-01-20",
+          "maturity": "2026-02-19",
           "eligible": true,
           "truncated": false,
           "observed_days": 21
         },
         {
           "fold_id": "F3",
-          "start": "2026-05-19",
-          "maturity": "2026-06-18",
+          "start": "2026-04-20",
+          "maturity": "2026-05-19",
           "eligible": true,
           "truncated": false,
           "observed_days": 21
         },
         {
           "fold_id": "F4",
-          "start": "2026-08-19",
-          "maturity": "2026-09-18",
-          "eligible": false,
-          "truncated": true,
-          "observed_days": 1
+          "start": "2026-07-20",
+          "maturity": "2026-08-18",
+          "eligible": true,
+          "truncated": false,
+          "observed_days": 21
         }
       ]
     },
@@ -62,35 +63,35 @@
       "folds": [
         {
           "fold_id": "F1",
-          "start": "2025-11-19",
-          "maturity": "2026-02-23",
+          "start": "2025-10-20",
+          "maturity": "2026-01-21",
           "eligible": true,
           "truncated": false,
           "observed_days": 63
         },
         {
           "fold_id": "F2",
-          "start": "2026-02-19",
-          "maturity": "2026-05-20",
+          "start": "2026-01-20",
+          "maturity": "2026-04-21",
           "eligible": true,
           "truncated": false,
           "observed_days": 63
         },
         {
           "fold_id": "F3",
-          "start": "2026-05-19",
-          "maturity": "2026-08-19",
+          "start": "2026-04-20",
+          "maturity": "2026-07-21",
           "eligible": true,
           "truncated": false,
           "observed_days": 63
         },
         {
           "fold_id": "F4",
-          "start": "2026-08-19",
-          "maturity": "2026-11-17",
+          "start": "2026-07-20",
+          "maturity": "2026-10-16",
           "eligible": false,
           "truncated": true,
-          "observed_days": 1
+          "observed_days": 51
         }
       ]
     },
@@ -106,35 +107,35 @@
       "folds": [
         {
           "fold_id": "F1",
-          "start": "2025-11-19",
-          "maturity": "2026-05-22",
+          "start": "2025-10-20",
+          "maturity": "2026-04-22",
           "eligible": true,
           "truncated": false,
           "observed_days": 126
         },
         {
           "fold_id": "F2",
-          "start": "2026-02-19",
-          "maturity": "2026-08-20",
+          "start": "2026-01-20",
+          "maturity": "2026-07-22",
           "eligible": true,
           "truncated": false,
           "observed_days": 126
         },
         {
           "fold_id": "F3",
-          "start": "2026-05-19",
-          "maturity": "2026-11-17",
+          "start": "2026-04-20",
+          "maturity": "2026-10-19",
           "eligible": false,
           "truncated": true,
-          "observed_days": 64
+          "observed_days": 113
         },
         {
           "fold_id": "F4",
-          "start": "2026-08-19",
-          "maturity": "2027-02-19",
+          "start": "2026-07-20",
+          "maturity": "2027-01-19",
           "eligible": false,
           "truncated": true,
-          "observed_days": 1
+          "observed_days": 51
         }
       ]
     }

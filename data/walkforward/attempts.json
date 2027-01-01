@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-11-21",
-  "holdout_start": "2026-08-21",
+  "as_of": "2027-01-01",
+  "holdout_start": "2026-10-01",
   "kind": "plan",
   "min_folds": 3,
   "attempts": [
@@ -10,9 +10,10 @@
       "eligible_folds": [
         "F1",
         "F2",
-        "F3"
+        "F3",
+        "F4"
       ],
-      "count": 3,
+      "count": 4,
       "min_folds": 3,
       "sufficient": true,
       "action": "planned",
@@ -52,6 +53,22 @@
   "calibrations": [
     {
       "as_of": "2026-11-21",
+      "kind": "calibrate",
+      "accepted": false,
+      "reason": "INSUFFICIENT_FOLDS",
+      "n_folds": 0,
+      "params_version": "params_v001",
+      "gain": null,
+      "improved_folds": null,
+      "stress": {
+        "gate_passed": false,
+        "verified_all": false,
+        "stress_pass": null,
+        "reference_only": true
+      }
+    },
+    {
+      "as_of": "2027-01-01",
       "kind": "calibrate",
       "accepted": false,
       "reason": "INSUFFICIENT_FOLDS",
